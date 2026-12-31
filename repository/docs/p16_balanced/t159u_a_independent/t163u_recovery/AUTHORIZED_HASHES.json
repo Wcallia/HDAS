@@ -1,0 +1,10 @@
+{
+  "authorized_modified": {
+    "docs/p16_balanced/t159u_a_independent/run_eval_32.py": {
+      "e32230f_sha256": "0fb0ccc4224cee268a317c6de35c5b58658c9e4de3fdc8b12e3d6f43d207ac2c",
+      "t162u_08b86d9_sha256": "2de32a1f50a55d6c06ec062c34c490dfaf88c94f73f555d5e0b2cc2f15713fc4",
+      "t163u_sha256": "352a47442c8a639a3911bd6b078baec73ed631136e75e91a315b743a2181215d",
+      "note": "Authorized preflight-scope narrowing only. Do not claim prior hashes are unchanged."
+    }
+  }
+}

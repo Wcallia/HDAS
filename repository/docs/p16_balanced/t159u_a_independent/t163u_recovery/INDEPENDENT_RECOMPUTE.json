@@ -1,0 +1,620 @@
+{
+  "verdict": "FAIL",
+  "reasons": [
+    "holm_adjusted_p_not_all_le_0.05"
+  ],
+  "A_composite": "28584199253/42833831040",
+  "A_composite_float": 0.6673276370331408,
+  "composites": {
+    "A_s1": {
+      "composite": "53276405863/80313433200",
+      "composite_float": 0.6633561004711227,
+      "by_scenario": {
+        "C0": "1",
+        "slack3": "901631/1778400",
+        "ratio20": "118309/120120",
+        "stress": "1365421367/8454045600"
+      }
+    },
+    "A_s2": {
+      "composite": "84142720567/128501493120",
+      "composite_float": 0.654799555429477,
+      "by_scenario": {
+        "C0": "1",
+        "slack3": "1478069/3112200",
+        "ratio20": "71873/72800",
+        "stress": "94808713/603860400"
+      }
+    },
+    "A_s3": {
+      "composite": "47885000467/71389718400",
+      "composite_float": 0.6707548585455689,
+      "by_scenario": {
+        "C0": "1",
+        "slack3": "6563353/12448800",
+        "ratio20": "106601/107640",
+        "stress": "19426013/117417300"
+      }
+    },
+    "A_s4": {
+      "composite": "218581050619/321253732800",
+      "composite_float": 0.6804000336863946,
+      "by_scenario": {
+        "C0": "1",
+        "slack3": "6999677/12448800",
+        "ratio20": "235531/237600",
+        "stress": "710270021/4227022800"
+      }
+    },
+    "heft": {
+      "composite": "420889186031/642507465600",
+      "composite_float": 0.6550728334930027,
+      "by_scenario": {
+        "C0": "299/300",
+        "slack3": "6143153/12448800",
+        "ratio20": "1706753/1738800",
+        "stress": "628058177/4227022800"
+      }
+    },
+    "cloud_greedy": {
+      "composite": "225014652647/642507465600",
+      "composite_float": 0.35021328886330066,
+      "by_scenario": {
+        "C0": "15881/17100",
+        "slack3": "0",
+        "ratio20": "3991490597/8454045600",
+        "stress": "0"
+      }
+    },
+    "flat_s1": {
+      "composite": "54352787537/107084577600",
+      "composite_float": 0.5075687718545943,
+      "by_scenario": {
+        "C0": "152525/165984",
+        "slack3": "13157/106400",
+        "ratio20": "73750133/82882800",
+        "stress": "2998519/30630600"
+      }
+    },
+    "madqn_s1": {
+      "composite": "5877653489/13967553600",
+      "composite_float": 0.4208076558947302,
+      "by_scenario": {
+        "C0": "3407381/4149600",
+        "slack3": "43/2100",
+        "ratio20": "58150399/71042400",
+        "stress": "278053/12042800"
+      }
+    }
+  },
+  "comparisons": {
+    "heft": {
+      "A_minus_baseline": "1968450691/160626866400",
+      "A_strictly_greater": true,
+      "A": "28584199253/42833831040",
+      "baseline": "420889186031/642507465600"
+    },
+    "cloud_greedy": {
+      "A_minus_baseline": "428042723/1349805600",
+      "A_strictly_greater": true,
+      "A": "28584199253/42833831040",
+      "baseline": "225014652647/642507465600"
+    },
+    "flat_s1": {
+      "A_minus_baseline": "1629305771/10198531200",
+      "A_strictly_greater": true,
+      "A": "28584199253/42833831040",
+      "baseline": "54352787537/107084577600"
+    },
+    "madqn_s1": {
+      "A_minus_baseline": "158390928301/642507465600",
+      "A_strictly_greater": true,
+      "A": "28584199253/42833831040",
+      "baseline": "5877653489/13967553600"
+    }
+  },
+  "tests": {
+    "heft": {
+      "n": 20,
+      "mean": "1968450691/160626866400",
+      "mean_float": 0.01225480354013804,
+      "variance": "120214855067698853207/41281584335173518336000",
+      "t_statistic": 1.0155947821225855,
+      "df": 19,
+      "p_one_sided": 0.16129072716434079,
+      "ci95_low": -0.013000937276045545,
+      "ci95_high": 0.037510544356321625,
+      "zero_variance": false,
+      "assessable": true,
+      "note": "two_sided_95pct_t_interval_is_itemwise_not_simultaneous",
+      "p_raw": 0.16129072716434079,
+      "p_holm": 0.16129072716434079
+    },
+    "cloud_greedy": {
+      "n": 20,
+      "mean": "428042723/1349805600",
+      "mean_float": 0.3171143481698402,
+      "variance": "269596095666116267/142842852370842624000",
+      "t_statistic": 32.643998418702886,
+      "df": 19,
+      "p_one_sided": 0.0,
+      "ci95_low": 0.29678203623291766,
+      "ci95_high": 0.3374466601067627,
+      "zero_variance": false,
+      "assessable": true,
+      "note": "two_sided_95pct_t_interval_is_itemwise_not_simultaneous",
+      "p_raw": 0.0,
+      "p_holm": 0.0
+    },
+    "flat_s1": {
+      "n": 20,
+      "mean": "1629305771/10198531200",
+      "mean_float": 0.15975886517854648,
+      "variance": "45911493666603615377/4586842703908168704000",
+      "t_statistic": 7.141281903458301,
+      "df": 19,
+      "p_one_sided": 4.3353091183639947e-07,
+      "ci95_low": 0.11293545836670574,
+      "ci95_high": 0.20658227199038723,
+      "zero_variance": false,
+      "assessable": true,
+      "note": "two_sided_95pct_t_interval_is_itemwise_not_simultaneous",
+      "p_raw": 4.3353091183639947e-07,
+      "p_holm": 8.670618236727989e-07
+    },
+    "madqn_s1": {
+      "n": 20,
+      "mean": "158390928301/642507465600",
+      "mean_float": 0.24651998113841062,
+      "variance": "64946793719895091/5891477713026048000",
+      "t_statistic": 10.50026803761732,
+      "df": 19,
+      "p_one_sided": 1.1918859232906698e-09,
+      "ci95_low": 0.1973810212026748,
+      "ci95_high": 0.2956589410741464,
+      "zero_variance": false,
+      "assessable": true,
+      "note": "two_sided_95pct_t_interval_is_itemwise_not_simultaneous",
+      "p_raw": 1.1918859232906698e-09,
+      "p_holm": 3.5756577698720093e-09
+    }
+  },
+  "bootstrap_sensitivity": {
+    "heft": {
+      "p2.5": -0.010485624883910688,
+      "p97.5": 0.035476996298412715,
+      "replicates": 20000,
+      "seed": 20261119,
+      "bitgen": "PCG64",
+      "percentile_method": "linear"
+    },
+    "cloud_greedy": {
+      "p2.5": 0.2983538459043724,
+      "p97.5": 0.33583694633641004,
+      "replicates": 20000,
+      "seed": 20261119,
+      "bitgen": "PCG64",
+      "percentile_method": "linear"
+    },
+    "flat_s1": {
+      "p2.5": 0.11627316475294547,
+      "p97.5": 0.2009939232083045,
+      "replicates": 20000,
+      "seed": 20261119,
+      "bitgen": "PCG64",
+      "percentile_method": "linear"
+    },
+    "madqn_s1": {
+      "p2.5": 0.20673747747359053,
+      "p97.5": 0.29605147973875157,
+      "replicates": 20000,
+      "seed": 20261119,
+      "bitgen": "PCG64",
+      "percentile_method": "linear"
+    }
+  },
+  "input_consistency": {
+    "pass": true
+  },
+  "n_jobs": 32,
+  "n_episode_records": 640,
+  "descriptive_workflow_counts": {
+    "A_s1": {
+      "C0": {
+        "late": 0,
+        "failed": 0,
+        "unfinished": 0,
+        "success": 195,
+        "admitted": 195,
+        "AMS_mean_completed": 2.383768193824462,
+        "CDC_mean_completed": 3903.6731733792935
+      },
+      "slack3": {
+        "late": 83,
+        "failed": 2,
+        "unfinished": 14,
+        "success": 96,
+        "admitted": 195,
+        "AMS_mean_completed": 2.21249662047229,
+        "CDC_mean_completed": 3858.1685689559263
+      },
+      "ratio20": {
+        "late": 7,
+        "failed": 0,
+        "unfinished": 0,
+        "success": 393,
+        "admitted": 400,
+        "AMS_mean_completed": 3.09751286203091,
+        "CDC_mean_completed": 3861.6782502878245
+      },
+      "stress": {
+        "late": 194,
+        "failed": 2,
+        "unfinished": 145,
+        "success": 59,
+        "admitted": 400,
+        "AMS_mean_completed": 5.147026618980822,
+        "CDC_mean_completed": 6061.252535619691
+      }
+    },
+    "A_s2": {
+      "C0": {
+        "late": 0,
+        "failed": 0,
+        "unfinished": 0,
+        "success": 195,
+        "admitted": 195,
+        "AMS_mean_completed": 2.39177737439277,
+        "CDC_mean_completed": 3760.7580289850594
+      },
+      "slack3": {
+        "late": 91,
+        "failed": 0,
+        "unfinished": 14,
+        "success": 90,
+        "admitted": 195,
+        "AMS_mean_completed": 2.246439796894999,
+        "CDC_mean_completed": 3716.8405438639625
+      },
+      "ratio20": {
+        "late": 5,
+        "failed": 0,
+        "unfinished": 1,
+        "success": 394,
+        "admitted": 400,
+        "AMS_mean_completed": 3.1373765751334273,
+        "CDC_mean_completed": 3696.506995751971
+      },
+      "stress": {
+        "late": 193,
+        "failed": 0,
+        "unfinished": 147,
+        "success": 60,
+        "admitted": 400,
+        "AMS_mean_completed": 5.1462932369563985,
+        "CDC_mean_completed": 5891.123586762951
+      }
+    },
+    "A_s3": {
+      "C0": {
+        "late": 0,
+        "failed": 0,
+        "unfinished": 0,
+        "success": 195,
+        "admitted": 195,
+        "AMS_mean_completed": 2.3367393074300424,
+        "CDC_mean_completed": 3558.340109575187
+      },
+      "slack3": {
+        "late": 81,
+        "failed": 2,
+        "unfinished": 15,
+        "success": 97,
+        "admitted": 195,
+        "AMS_mean_completed": 2.2418999002274753,
+        "CDC_mean_completed": 3684.677087732448
+      },
+      "ratio20": {
+        "late": 5,
+        "failed": 0,
+        "unfinished": 0,
+        "success": 395,
+        "admitted": 400,
+        "AMS_mean_completed": 3.0547302765332462,
+        "CDC_mean_completed": 3798.3519922930946
+      },
+      "stress": {
+        "late": 191,
+        "failed": 0,
+        "unfinished": 146,
+        "success": 63,
+        "admitted": 400,
+        "AMS_mean_completed": 5.084858883967596,
+        "CDC_mean_completed": 5923.458609705729
+      }
+    },
+    "A_s4": {
+      "C0": {
+        "late": 0,
+        "failed": 0,
+        "unfinished": 0,
+        "success": 195,
+        "admitted": 195,
+        "AMS_mean_completed": 2.2097988237508686,
+        "CDC_mean_completed": 3738.207763820888
+      },
+      "slack3": {
+        "late": 73,
+        "failed": 6,
+        "unfinished": 11,
+        "success": 105,
+        "admitted": 195,
+        "AMS_mean_completed": 2.1216873553241657,
+        "CDC_mean_completed": 3878.5732071534985
+      },
+      "ratio20": {
+        "late": 4,
+        "failed": 0,
+        "unfinished": 0,
+        "success": 396,
+        "admitted": 400,
+        "AMS_mean_completed": 2.9999845662754416,
+        "CDC_mean_completed": 3724.856783769092
+      },
+      "stress": {
+        "late": 190,
+        "failed": 1,
+        "unfinished": 147,
+        "success": 62,
+        "admitted": 400,
+        "AMS_mean_completed": 5.089323636954785,
+        "CDC_mean_completed": 5866.923985011496
+      }
+    },
+    "heft": {
+      "C0": {
+        "late": 0,
+        "failed": 0,
+        "unfinished": 1,
+        "success": 194,
+        "admitted": 195,
+        "AMS_mean_completed": 2.300117372255273,
+        "CDC_mean_completed": 3714.761178014093
+      },
+      "slack3": {
+        "late": 92,
+        "failed": 4,
+        "unfinished": 8,
+        "success": 91,
+        "admitted": 195,
+        "AMS_mean_completed": 2.1675220245460833,
+        "CDC_mean_completed": 3756.6036869993504
+      },
+      "ratio20": {
+        "late": 8,
+        "failed": 0,
+        "unfinished": 0,
+        "success": 392,
+        "admitted": 400,
+        "AMS_mean_completed": 3.0567881530170533,
+        "CDC_mean_completed": 3764.5499205571846
+      },
+      "stress": {
+        "late": 194,
+        "failed": 0,
+        "unfinished": 151,
+        "success": 55,
+        "admitted": 400,
+        "AMS_mean_completed": 5.128479422101526,
+        "CDC_mean_completed": 5693.412721309945
+      }
+    },
+    "cloud_greedy": {
+      "C0": {
+        "late": 16,
+        "failed": 0,
+        "unfinished": 6,
+        "success": 173,
+        "admitted": 195,
+        "AMS_mean_completed": 4.394081372848468,
+        "CDC_mean_completed": 6749.541821170434
+      },
+      "slack3": {
+        "late": 103,
+        "failed": 31,
+        "unfinished": 61,
+        "success": 0,
+        "admitted": 195,
+        "AMS_mean_completed": 4.127277880102853,
+        "CDC_mean_completed": 6809.844040241929
+      },
+      "ratio20": {
+        "late": 120,
+        "failed": 0,
+        "unfinished": 100,
+        "success": 180,
+        "admitted": 400,
+        "AMS_mean_completed": 6.66643393231548,
+        "CDC_mean_completed": 6701.147825049554
+      },
+      "stress": {
+        "late": 122,
+        "failed": 0,
+        "unfinished": 278,
+        "success": 0,
+        "admitted": 400,
+        "AMS_mean_completed": 7.66012236737661,
+        "CDC_mean_completed": 9722.977920135676
+      }
+    },
+    "flat_s1": {
+      "C0": {
+        "late": 5,
+        "failed": 10,
+        "unfinished": 2,
+        "success": 178,
+        "admitted": 195,
+        "AMS_mean_completed": 4.4159473993836205,
+        "CDC_mean_completed": 3231.1790112525928
+      },
+      "slack3": {
+        "late": 24,
+        "failed": 146,
+        "unfinished": 5,
+        "success": 20,
+        "admitted": 195,
+        "AMS_mean_completed": 2.3973924650834717,
+        "CDC_mean_completed": 3817.006295993802
+      },
+      "ratio20": {
+        "late": 10,
+        "failed": 37,
+        "unfinished": 0,
+        "success": 353,
+        "admitted": 400,
+        "AMS_mean_completed": 4.483056896718982,
+        "CDC_mean_completed": 2927.844158555722
+      },
+      "stress": {
+        "late": 79,
+        "failed": 239,
+        "unfinished": 46,
+        "success": 36,
+        "admitted": 400,
+        "AMS_mean_completed": 4.868867507334743,
+        "CDC_mean_completed": 5487.958491771468
+      }
+    },
+    "madqn_s1": {
+      "C0": {
+        "late": 22,
+        "failed": 17,
+        "unfinished": 0,
+        "success": 156,
+        "admitted": 195,
+        "AMS_mean_completed": 5.462165729930024,
+        "CDC_mean_completed": 2864.284315113535
+      },
+      "slack3": {
+        "late": 9,
+        "failed": 181,
+        "unfinished": 1,
+        "success": 4,
+        "admitted": 195,
+        "AMS_mean_completed": 2.69798963301984,
+        "CDC_mean_completed": 3367.224658767753
+      },
+      "ratio20": {
+        "late": 38,
+        "failed": 32,
+        "unfinished": 2,
+        "success": 328,
+        "admitted": 400,
+        "AMS_mean_completed": 5.443913212196151,
+        "CDC_mean_completed": 2584.4379064653394
+      },
+      "stress": {
+        "late": 23,
+        "failed": 353,
+        "unfinished": 15,
+        "success": 9,
+        "admitted": 400,
+        "AMS_mean_completed": 5.284026736713201,
+        "CDC_mean_completed": 5224.491437841688
+      }
+    }
+  },
+  "block_differences": {
+    "heft": [
+      "-1/36",
+      "1/40",
+      "-19/240",
+      "-7/160",
+      "3/272",
+      "7/3680",
+      "17/252",
+      "5/384",
+      "69/1120",
+      "29/432",
+      "-7/160",
+      "-9/320",
+      "-109/7904",
+      "1/16",
+      "-89/1408",
+      "209/1456",
+      "-1/80",
+      "121/3360",
+      "43/880",
+      "11/576"
+    ],
+    "cloud_greedy": [
+      "47/180",
+      "39/110",
+      "179/720",
+      "49/160",
+      "5/16",
+      "1159/3680",
+      "43/126",
+      "379/1152",
+      "377/1120",
+      "721/2160",
+      "7/20",
+      "109/320",
+      "3359/7904",
+      "25/112",
+      "383/1408",
+      "449/1456",
+      "77/240",
+      "205/672",
+      "303/880",
+      "181/576"
+    ],
+    "flat_s1": [
+      "1/15",
+      "61/220",
+      "43/720",
+      "21/160",
+      "-15/136",
+      "919/3680",
+      "47/168",
+      "239/1152",
+      "377/1120",
+      "41/240",
+      "21/160",
+      "27/320",
+      "791/7904",
+      "27/112",
+      "255/1408",
+      "859/4368",
+      "5/48",
+      "111/1120",
+      "163/880",
+      "13/64"
+    ],
+    "madqn_s1": [
+      "29/180",
+      "13/88",
+      "11/48",
+      "43/160",
+      "37/272",
+      "99/736",
+      "37/126",
+      "27/128",
+      "673/1120",
+      "409/2160",
+      "37/160",
+      "67/320",
+      "1643/7904",
+      "23/112",
+      "391/1408",
+      "457/1456",
+      "19/80",
+      "19/96",
+      "31/80",
+      "167/576"
+    ]
+  },
+  "numpy_version": "1.26.4",
+  "stats_script": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\t159u_a_independent\\stats.py",
+  "stats_sha256": "7ee38f8c6d2e4781c047384817f50639d5ba31ce77ca8e2d50fb86d0025b3fbe"
+}

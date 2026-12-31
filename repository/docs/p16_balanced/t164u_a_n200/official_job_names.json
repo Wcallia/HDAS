@@ -1,0 +1,296 @@
+{
+  "protocol_commit": "430df62004d8b2e1cf1e064113461b9aef02bb89",
+  "job_name_rule": "common.job_name(arm, seed, sc) = f\"{arm}_s{seed}_{sc}\" if seed else f\"{arm}_{sc}\"",
+  "jobs_spec": "learned = (\"A\", 1..4); controls = (\"heft\", 0), (\"cloud_greedy\", 0), (\"flat\", 1), (\"madqn\", 1); crossed with scenes C0, slack3, ratio20, stress",
+  "note": "heft and cloud_greedy use checkpoint_seed 0 (falsy), so official dirs are heft_C0 / cloud_greedy_C0, NOT heft_s0_C0 / cloud_greedy_s0_C0. Do not invent A_s1_s1_* names; arm is \"A\" with seed 1.",
+  "official_index_32": [
+    {
+      "job": "A_s1_C0",
+      "arm": "A",
+      "checkpoint_seed": 1,
+      "scenario": "C0",
+      "source": "original_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_C0",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s1_slack3",
+      "arm": "A",
+      "checkpoint_seed": 1,
+      "scenario": "slack3",
+      "source": "original_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_slack3",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s1_ratio20",
+      "arm": "A",
+      "checkpoint_seed": 1,
+      "scenario": "ratio20",
+      "source": "original_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_ratio20",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s1_stress",
+      "arm": "A",
+      "checkpoint_seed": 1,
+      "scenario": "stress",
+      "source": "original_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_stress",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s2_C0",
+      "arm": "A",
+      "checkpoint_seed": 2,
+      "scenario": "C0",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s2_C0",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s2_slack3",
+      "arm": "A",
+      "checkpoint_seed": 2,
+      "scenario": "slack3",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s2_slack3",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s2_ratio20",
+      "arm": "A",
+      "checkpoint_seed": 2,
+      "scenario": "ratio20",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s2_ratio20",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s2_stress",
+      "arm": "A",
+      "checkpoint_seed": 2,
+      "scenario": "stress",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s2_stress",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s3_C0",
+      "arm": "A",
+      "checkpoint_seed": 3,
+      "scenario": "C0",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s3_C0",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s3_slack3",
+      "arm": "A",
+      "checkpoint_seed": 3,
+      "scenario": "slack3",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s3_slack3",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s3_ratio20",
+      "arm": "A",
+      "checkpoint_seed": 3,
+      "scenario": "ratio20",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s3_ratio20",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s3_stress",
+      "arm": "A",
+      "checkpoint_seed": 3,
+      "scenario": "stress",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s3_stress",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s4_C0",
+      "arm": "A",
+      "checkpoint_seed": 4,
+      "scenario": "C0",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s4_C0",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s4_slack3",
+      "arm": "A",
+      "checkpoint_seed": 4,
+      "scenario": "slack3",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s4_slack3",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s4_ratio20",
+      "arm": "A",
+      "checkpoint_seed": 4,
+      "scenario": "ratio20",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s4_ratio20",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "A_s4_stress",
+      "arm": "A",
+      "checkpoint_seed": 4,
+      "scenario": "stress",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s4_stress",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "heft_C0",
+      "arm": "heft",
+      "checkpoint_seed": 0,
+      "scenario": "C0",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\heft_C0",
+      "wrong_monitor_name_if_any": "heft_s0_C0"
+    },
+    {
+      "job": "heft_slack3",
+      "arm": "heft",
+      "checkpoint_seed": 0,
+      "scenario": "slack3",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\heft_slack3",
+      "wrong_monitor_name_if_any": "heft_s0_slack3"
+    },
+    {
+      "job": "heft_ratio20",
+      "arm": "heft",
+      "checkpoint_seed": 0,
+      "scenario": "ratio20",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\heft_ratio20",
+      "wrong_monitor_name_if_any": "heft_s0_ratio20"
+    },
+    {
+      "job": "heft_stress",
+      "arm": "heft",
+      "checkpoint_seed": 0,
+      "scenario": "stress",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\heft_stress",
+      "wrong_monitor_name_if_any": "heft_s0_stress"
+    },
+    {
+      "job": "cloud_greedy_C0",
+      "arm": "cloud_greedy",
+      "checkpoint_seed": 0,
+      "scenario": "C0",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\cloud_greedy_C0",
+      "wrong_monitor_name_if_any": "cloud_greedy_s0_C0"
+    },
+    {
+      "job": "cloud_greedy_slack3",
+      "arm": "cloud_greedy",
+      "checkpoint_seed": 0,
+      "scenario": "slack3",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\cloud_greedy_slack3",
+      "wrong_monitor_name_if_any": "cloud_greedy_s0_slack3"
+    },
+    {
+      "job": "cloud_greedy_ratio20",
+      "arm": "cloud_greedy",
+      "checkpoint_seed": 0,
+      "scenario": "ratio20",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\cloud_greedy_ratio20",
+      "wrong_monitor_name_if_any": "cloud_greedy_s0_ratio20"
+    },
+    {
+      "job": "cloud_greedy_stress",
+      "arm": "cloud_greedy",
+      "checkpoint_seed": 0,
+      "scenario": "stress",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\cloud_greedy_stress",
+      "wrong_monitor_name_if_any": "cloud_greedy_s0_stress"
+    },
+    {
+      "job": "flat_s1_C0",
+      "arm": "flat",
+      "checkpoint_seed": 1,
+      "scenario": "C0",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\flat_s1_C0",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "flat_s1_slack3",
+      "arm": "flat",
+      "checkpoint_seed": 1,
+      "scenario": "slack3",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\flat_s1_slack3",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "flat_s1_ratio20",
+      "arm": "flat",
+      "checkpoint_seed": 1,
+      "scenario": "ratio20",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\flat_s1_ratio20",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "flat_s1_stress",
+      "arm": "flat",
+      "checkpoint_seed": 1,
+      "scenario": "stress",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\flat_s1_stress",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "madqn_s1_C0",
+      "arm": "madqn",
+      "checkpoint_seed": 1,
+      "scenario": "C0",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\madqn_s1_C0",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "madqn_s1_slack3",
+      "arm": "madqn",
+      "checkpoint_seed": 1,
+      "scenario": "slack3",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\madqn_s1_slack3",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "madqn_s1_ratio20",
+      "arm": "madqn",
+      "checkpoint_seed": 1,
+      "scenario": "ratio20",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\madqn_s1_ratio20",
+      "wrong_monitor_name_if_any": null
+    },
+    {
+      "job": "madqn_s1_stress",
+      "arm": "madqn",
+      "checkpoint_seed": 1,
+      "scenario": "stress",
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\madqn_s1_stress",
+      "wrong_monitor_name_if_any": null
+    }
+  ]
+}

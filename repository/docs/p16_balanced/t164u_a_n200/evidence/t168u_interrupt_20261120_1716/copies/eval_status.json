@@ -1,0 +1,61 @@
+{
+  "jobs": [
+    {
+      "name": "A_s1_slack3",
+      "seconds": 4479.857745409012,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s1_stress",
+      "seconds": 6117.69979262352,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s1_C0",
+      "seconds": 6268.847292661667,
+      "exit_code": 0
+    }
+  ],
+  "failed": {
+    "job": [
+      "A",
+      2,
+      "ratio20"
+    ],
+    "error": "EVAL FAIL A_s2_ratio20 exit=4294967295"
+  },
+  "resume_states": {
+    "A_s1_C0": "absent",
+    "A_s1_slack3": "absent",
+    "A_s1_ratio20": "absent",
+    "A_s1_stress": "absent",
+    "A_s2_C0": "absent",
+    "A_s2_slack3": "absent",
+    "A_s2_ratio20": "absent",
+    "A_s2_stress": "absent",
+    "A_s3_C0": "absent",
+    "A_s3_slack3": "absent",
+    "A_s3_ratio20": "absent",
+    "A_s3_stress": "absent",
+    "A_s4_C0": "absent",
+    "A_s4_slack3": "absent",
+    "A_s4_ratio20": "absent",
+    "A_s4_stress": "absent",
+    "heft_C0": "absent",
+    "heft_slack3": "absent",
+    "heft_ratio20": "absent",
+    "heft_stress": "absent",
+    "cloud_greedy_C0": "absent",
+    "cloud_greedy_slack3": "absent",
+    "cloud_greedy_ratio20": "absent",
+    "cloud_greedy_stress": "absent",
+    "flat_s1_C0": "absent",
+    "flat_s1_slack3": "absent",
+    "flat_s1_ratio20": "absent",
+    "flat_s1_stress": "absent",
+    "madqn_s1_C0": "absent",
+    "madqn_s1_slack3": "absent",
+    "madqn_s1_ratio20": "absent",
+    "madqn_s1_stress": "absent"
+  }
+}

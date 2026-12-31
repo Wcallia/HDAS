@@ -1,0 +1,21 @@
+{
+  "python": "3.10.9 (tags/v3.10.9:1dd9be6, Dec  6 2022, 20:01:21) [MSC v.1934 64 bit (AMD64)]",
+  "executable": "D:\\python\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "torch": "2.7.0+cu128",
+  "torch_cuda": "12.8",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "numpy": "1.26.4",
+  "gym": "0.26.2",
+  "scipy": "1.15.3",
+  "matplotlib": "3.10.9",
+  "cpu": "AMD Ryzen 7 9800X3D (16 logical cores)",
+  "ram_GB": 47.1,
+  "gpu_memory_GB": 16.0,
+  "repo": "code/c0_r1_p0_20261103",
+  "base_commit": "3166905",
+  "implementation_commit": "b8b5355",
+  "harness_note": "PYTHONPATH=repo;repo/tools;HDAS_20261021/.venv_hdas/Lib/site-packages; KMP_DUPLICATE_LIB_OK=TRUE; torch threads=1"
+}

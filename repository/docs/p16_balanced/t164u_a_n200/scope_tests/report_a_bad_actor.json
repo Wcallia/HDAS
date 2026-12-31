@@ -1,0 +1,168 @@
+{
+  "ok": false,
+  "errors": [
+    "hash mismatch: D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent0.pt expected=eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe actual=59223528945687293953de692ea8709f73356133387e190c60ba10e82301dcdd",
+    "torch.load failed: D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent0.pt: UnpicklingError('Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\\nPlease file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: Unsupported operand 175\\n\\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.')"
+  ],
+  "n_jobs": 1,
+  "jobs": [
+    "A_s1_C0"
+  ],
+  "job_specs": [
+    {
+      "name": "A_s1_C0",
+      "arm": "A",
+      "seed": 1,
+      "scenario": "C0",
+      "settings": {
+        "deadline_slack": 10,
+        "dag_num_tasks": 8,
+        "dag_ratio": 10
+      },
+      "dest": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\output\\eval\\A_s1_C0",
+      "models": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000",
+      "source": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor",
+      "traces": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\input\\traces\\C0\\settingC_26001-26200",
+      "cmd": [
+        "D:\\python\\python.exe",
+        "-B",
+        "-u",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\tools\\revision_experiment.py",
+        "evaluate",
+        "--output",
+        "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\output\\eval\\A_s1_C0",
+        "--eval_episodes",
+        "200",
+        "--eval_seed_base",
+        "26001",
+        "--evaluation_dirname",
+        "evaluation",
+        "--workflow_trace_dir",
+        "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\input\\traces\\C0\\settingC_26001-26200",
+        "--device",
+        "cuda"
+      ]
+    }
+  ],
+  "input_root": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\input",
+  "output_root": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\output",
+  "eval_subprocesses_started": 0,
+  "fixture": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\t164u_a_n200\\scope_tests\\fixture_a_bad_actor.json",
+  "seed_traces": 0,
+  "load_checks": [
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent0.pt",
+      "file": "actor_agent0.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": false,
+      "error": "UnpicklingError('Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\\nPlease file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: Unsupported operand 175\\n\\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.')"
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent1.pt",
+      "file": "actor_agent1.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent2.pt",
+      "file": "actor_agent2.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent3.pt",
+      "file": "actor_agent3.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent4.pt",
+      "file": "actor_agent4.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent5.pt",
+      "file": "actor_agent5.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent6.pt",
+      "file": "actor_agent6.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent7.pt",
+      "file": "actor_agent7.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent8.pt",
+      "file": "actor_agent8.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent9.pt",
+      "file": "actor_agent9.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\meta_controller.pt",
+      "file": "meta_controller.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    }
+  ],
+  "load_check_count": 11,
+  "load_check_files": [
+    "actor_agent0.pt",
+    "actor_agent1.pt",
+    "actor_agent2.pt",
+    "actor_agent3.pt",
+    "actor_agent4.pt",
+    "actor_agent5.pt",
+    "actor_agent6.pt",
+    "actor_agent7.pt",
+    "actor_agent8.pt",
+    "actor_agent9.pt",
+    "meta_controller.pt"
+  ]
+}

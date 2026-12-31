@@ -1,0 +1,2 @@
+# Current revision runtime; historical pins retained separately.
+-r requirements_revision.txt

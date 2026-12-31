@@ -1,0 +1,20 @@
+{
+  "jobs": [
+    [
+      "A",
+      1,
+      "C0"
+    ]
+  ],
+  "scenarios": [
+    "C0"
+  ],
+  "input_root": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\input",
+  "output_root": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\output",
+  "a_checkpoint": {
+    "1": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000"
+  },
+  "a_source": {
+    "1": "D:\\hdas_t164u\\t164u_negtest\\a_missing"
+  }
+}

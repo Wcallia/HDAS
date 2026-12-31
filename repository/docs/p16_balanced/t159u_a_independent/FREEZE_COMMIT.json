@@ -1,0 +1,26 @@
+{
+  "freeze_commit": "e32230ff5af12298a7a3b96eef12f693115966ed",
+  "parent_commit": "78d9c3c569338d4373b4b5545736199d26ec883d",
+  "time_asia_shanghai": "2026-11-19 17:21:59",
+  "timezone": "Asia/Shanghai",
+  "file_sha256_at_freeze_commit": {
+    "BASELINE_SEED_SELECTION.md": "bbebb92fd4fce0476832bf95bc822c8c89c08ff8b4d117a9d27fa1eee67a7e10",
+    "build_freeze.py": "64b3a07b16bd4ec47fc015c9cef83956046feb667175767b0663c309f72fff76",
+    "common.py": "4675135cdf7223cabd7975df70bc9a75a37b6706fed98551f847c87948ae3c3e",
+    "evidence/_identity_audit_rerun.py": "fbab0153be027dde961ae32d9fabf41deaa85a7eaaa909077295829bbc615d43",
+    "evidence/SCAN_EVIDENCE.json": "bb80c5f2bf470c3c2a66cf7e673f877544dd5b4d7c043dcf1f0901737be1dd01",
+    "evidence/unexpected_identity.json": "34bb45728a2f9d5afd7e905972688602ca06f343f7e29ec8c378b9ea4fd24e0b",
+    "FREEZE_MANIFEST.json": "0267f03600a6c51535d089e5231325200454c22a47a7bac8e334aaec3cf88380",
+    "FREEZE_MANIFEST.md": "5113c67e04738d277e0a2020b32b1ca59698904f8ef749b8be20e286c1a9f51a",
+    "generate_traces.py": "8b42e53d7533bd8d0ae20bd7f8e3a3211f8a945d10d302ad93baffaf168bfae3",
+    "HASH_ERRATA_UNTRACKED_DRAFT.md": "da9895f79de0d5e7aad7ff120403ee87d7ec80007d9720a26e2f59d1adabff25",
+    "independent_recompute.py": "75603f4da90a18cbcbb59f62401a6260a87e9fe51220bb6a73fb7d2b12005de6",
+    "PROTOCOL.md": "7ba77dbb7f5674963a22a872353dbbba8eb352b1ddfeb41efdbf2b1bdbd49a7d",
+    "run_eval_32.py": "0fb0ccc4224cee268a317c6de35c5b58658c9e4de3fdc8b12e3d6f43d207ac2c",
+    "SCAN_REPORT.md": "aa689502f5d0ff58a915cac0558c95e98b886b880bb3c8a4eb842c4c908dab0a",
+    "stats.py": "7ee38f8c6d2e4781c047384817f50639d5ba31ce77ca8e2d50fb86d0025b3fbe",
+    "test_stats_synthetic.py": "6ebf0610636b12f8a1ff9c5e554da5712a03ac722ccff038746b74206592171d"
+  },
+  "synthetic_tests": "11 tests OK (test_stats_synthetic.py)",
+  "note": "This file records the freeze commit SHA after that commit; 25001 traces are not generated before this record is also committed."
+}

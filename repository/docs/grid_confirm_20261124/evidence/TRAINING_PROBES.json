@@ -1,0 +1,115 @@
+{
+  "flat": {
+    "complete": {
+      "seconds": 9.472565200179815,
+      "steps": 400,
+      "meta_max_parameter_delta": null,
+      "checkpoint_sha256": {
+        "actor_agent0.pt": "4cc40915a209600d663408e49ca6ad342f7934e90d00e539bb0b242331116f94",
+        "actor_agent1.pt": "9fee9e07a545d330370ba099b1f97f0e1327fd51f1d521c65148b0b9c1e95314",
+        "actor_agent2.pt": "054b8dd031a2f38c8d85a55d2e85e63cc36559cbf99d3db759923e9c70ad3888",
+        "actor_agent3.pt": "ec9331162c169f0da09b63c03e77e56a626b5a0f04149806b9c36534a6e82bc0",
+        "actor_agent4.pt": "c0698608940332960d265dfe788019e9d02d1b725d2093939d70cd1ed8a58a01",
+        "actor_agent5.pt": "5885ce4917e0ddfedf8e8d02cdf9d3d304758053c0f889ccbe571669c1e5ccff",
+        "actor_agent6.pt": "32c7b94dbd7804f8625798824ad762fa24b46734cf99118a1e11d9284ba0af2a",
+        "actor_agent7.pt": "963235d969f60b635602e407511680fbdb5c7d2c8620d5a42e9f7255763eeee4",
+        "actor_agent8.pt": "6a0e6fa983f57d07cd7ea24e93ad74b78a1d1b89a55e7af07c7c1f49c0bdf342",
+        "actor_agent9.pt": "10a6329db3d709a93fb0db1bc382f7eed66c262c87f4e6ece900936fc55a466b",
+        "critic_agent0.pt": "e62231ac04feb90f0e401d002534822984359b5c29650f5123f9c6280745b2e0",
+        "critic_agent1.pt": "cb1a602dedebadc78eac55d165b34980c1969f6e4ca4940524dd50aede75abb3",
+        "critic_agent2.pt": "18028bd5cadb36adfab9644c052cf72141bdb1169e697c3eb3517907a23ba6e6",
+        "critic_agent3.pt": "b8d6e29d5f758e33759733e7ff458771c584394266b51a32af47671d7dbfd7f5",
+        "critic_agent4.pt": "f35d4bd1261b5450b758337b910e1facc09134eb833d1855ac9b1602c3cff1bd",
+        "critic_agent5.pt": "cbb2ff94c5f85b6e1ea6b94cd0f9ca8cc0b0ce8f690b03c5191d24c0a633539a",
+        "critic_agent6.pt": "906908fe13294d613103506aca2f16907cd73075c4c9a3422fd43bfe61dda237",
+        "critic_agent7.pt": "bd18739ca911287aea32721c3b629a754e64b8014b8bc43bf405e1876431ee8e",
+        "critic_agent8.pt": "d7c79d7d5521649c212ffecdf55dbeeab24d5ad4d1200609847a034973e0497c",
+        "critic_agent9.pt": "7224c49dff2825004971c985a6d2e5ccae1b4b3a2c300874bc0044b6acfadba3",
+        "training_state.pt": "e48d566ee8af5d32b123940749a2ae44ac6caa69fa07a2e5005af5874e8a3604",
+        "vnrom_agent0.pt": "a89c516bc2ae6cea953740be3de40bc98687cf7540ec06baa4fdf0c36a9ee993",
+        "vnrom_agent1.pt": "b8c42aba41ac23bd20509278101af657854c0ea065b1654581f0f887d1b7a6a3",
+        "vnrom_agent2.pt": "188b79dc40f975aa6b6a0392ffdb816d79845a87f593ad636bb1b5c1b6c66f20",
+        "vnrom_agent3.pt": "bbc7d262040b1a873aa52568c23479dcde85fff02dd2da2cdfa08a6f026dc1ea",
+        "vnrom_agent4.pt": "a5bcaa4428afd430b9b56469936ef9f3529fed292f5bb9723570e1c6fddfb127",
+        "vnrom_agent5.pt": "23192ae902cabdecce7962e246c6e027cac2da789709fb3bb916d335d269052c",
+        "vnrom_agent6.pt": "bc4f56b472f949abdf2167b971bbafb23eec76be8f54a68e147d7960168b831b",
+        "vnrom_agent7.pt": "63b07fa17ce342b3fc631fb7e43e8e08fb12c201046d38bb7322428f00d5fc0c",
+        "vnrom_agent8.pt": "b6c52a50ed24fb3aac17e18ccfdd214e2736c9385e664b9dbfca13a515c3e33e",
+        "vnrom_agent9.pt": "3ef042e316ec40801fd4de473f91a90aa05fc4ad76b97ffee5a73eb01ac525dc"
+      }
+    },
+    "exposure": {
+      "total_slots": 400,
+      "cells": {
+        "n8_M4": {
+          "slots": 165,
+          "completed_episodes": 0,
+          "started_episodes": 1,
+          "dag_first_placements": 81
+        },
+        "n8_M8": {
+          "slots": 0,
+          "completed_episodes": 0,
+          "started_episodes": 0,
+          "dag_first_placements": 0
+        },
+        "n20_M4": {
+          "slots": 0,
+          "completed_episodes": 0,
+          "started_episodes": 0,
+          "dag_first_placements": 0
+        },
+        "n20_M8": {
+          "slots": 235,
+          "completed_episodes": 1,
+          "started_episodes": 1,
+          "dag_first_placements": 220
+        }
+      },
+      "tail_complete": false
+    },
+    "full_32k_linear_seconds": 757.8052160143852
+  },
+  "madqn": {
+    "complete": {
+      "steps": 400,
+      "seconds": 1.4059999999590218,
+      "updates": 145,
+      "checkpoint_sha256": {
+        "madqn.pt": "8acf92a323c1b76c88aa1c00131c5380918b3793891b7567aaadbdf8ee0f60d5"
+      },
+      "meta_updates": 0
+    },
+    "exposure": {
+      "total_slots": 400,
+      "cells": {
+        "n8_M4": {
+          "slots": 78,
+          "completed_episodes": 0,
+          "started_episodes": 1,
+          "dag_first_placements": 24
+        },
+        "n8_M8": {
+          "slots": 0,
+          "completed_episodes": 0,
+          "started_episodes": 0,
+          "dag_first_placements": 0
+        },
+        "n20_M4": {
+          "slots": 322,
+          "completed_episodes": 1,
+          "started_episodes": 1,
+          "dag_first_placements": 200
+        },
+        "n20_M8": {
+          "slots": 0,
+          "completed_episodes": 0,
+          "started_episodes": 0,
+          "dag_first_placements": 0
+        }
+      },
+      "tail_complete": false
+    },
+    "full_32k_linear_seconds": 112.47999999672174
+  }
+}

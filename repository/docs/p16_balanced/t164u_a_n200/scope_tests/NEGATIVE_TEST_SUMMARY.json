@@ -1,0 +1,24 @@
+{
+  "intact": {
+    "rc": 0,
+    "ok": true
+  },
+  "bad_actor": {
+    "rc": 1,
+    "ok": false,
+    "errors": [
+      "hash mismatch: D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent0.pt expected=eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe actual=59223528945687293953de692ea8709f73356133387e190c60ba10e82301dcdd",
+      "torch.load failed: D:\\hdas_t164u\\t164u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent0.pt: UnpicklingError('Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\\nPlease file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: Unsupported operand 175\\n\\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.')"
+    ]
+  },
+  "missing": {
+    "rc": 1,
+    "ok": false,
+    "errors": [
+      "missing required file: D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent1.pt",
+      "torch.load failed: D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent1.pt: FileNotFoundError(2, 'No such file or directory')"
+    ]
+  },
+  "official_unchanged": true,
+  "pass": true
+}

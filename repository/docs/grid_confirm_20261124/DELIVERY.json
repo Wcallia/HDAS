@@ -1,0 +1,9 @@
+{
+  "final_commit": "275317885e33844f98e297028a647774853a72f5",
+  "branch": "exp/grid-confirm-20261124",
+  "verdict": "PASS",
+  "report": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_confirm_20261124\\REPORT.md",
+  "evidence_index_sha256": "73fb442767fceadbb29f4123072cc6212797c08ed741247eb665224a495e9858",
+  "utc": 1795524824.7577095,
+  "receipt_outside_commit": "This receipt necessarily follows the commit it identifies; historical untracked files remain preserved."
+}

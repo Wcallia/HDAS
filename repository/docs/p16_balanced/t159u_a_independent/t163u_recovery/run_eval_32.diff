@@ -1,0 +1,174 @@
+diff --git a/docs/p16_balanced/t159u_a_independent/run_eval_32.py b/docs/p16_balanced/t159u_a_independent/run_eval_32.py
+index 5582fe8..69426f7 100644
+--- a/docs/p16_balanced/t159u_a_independent/run_eval_32.py
++++ b/docs/p16_balanced/t159u_a_independent/run_eval_32.py
+@@ -202,23 +202,77 @@ def verify_learned_checkpoint(arm: str, seed: int, models: Path, src: Path) -> d
+     return report["disk"]
+ 
+ 
+-def _load_weights_check(files: list[Path]) -> list[str]:
++def official_load_targets(arm: str, models: Path, device: str) -> list[tuple[Path, str, str]]:
++    """Files the official evaluate entry actually torch.loads.
++
++    A / Flat: tools/revision_experiment.py evaluate() uses
++    torch.load(..., map_location=cli.device, weights_only=True) for
++    actor_agent{i}.pt and, if runner.meta_controller, meta_controller.pt.
++    build() defaults include --use_meta_controller; Flat flags add
++    --no_meta_controller. model_dir is unset, so restore() does not load
++    critics, ValueNorm, or training_state.pt.
++
++    MADQN: train_adapted_madqn_settingA.evaluate_checkpoint loads only
++    madqn.pt with map_location=device (cpu) and weights_only=True.
++    """
++    if arm == "A":
++        names = [f"actor_agent{i}.pt" for i in range(10)] + ["meta_controller.pt"]
++    elif arm == "flat":
++        names = [f"actor_agent{i}.pt" for i in range(10)]
++    elif arm == "madqn":
++        names = ["madqn.pt"]
++    else:
++        return []
++    return [(models / name, device, arm) for name in names]
++
++
++def _load_weights_check(items: list[tuple[Path, str, str]]) -> tuple[list[str], list[dict]]:
++    """Load-check only official entry files, with the official torch.load settings.
++
++    Always uses weights_only=True. Does not fall back to unsafe unpickling,
++    and never opens training_state.pt.
++    """
+     errors = []
++    records = []
+     try:
+         import torch
+     except Exception as exc:
+-        return [f"torch import failed during preflight load check: {exc!r}"]
+-    for path in files:
++        return [f"torch import failed during preflight load check: {exc!r}"], []
++    for path, device, arm in items:
++        entry = (
++            "onpolicy/scripts/train/train_adapted_madqn_settingA.py:evaluate_checkpoint"
++            if arm == "madqn"
++            else "tools/revision_experiment.py:evaluate"
++        )
++        rec = {
++            "path": str(path),
++            "file": path.name,
++            "arm": arm,
++            "map_location": device,
++            "weights_only": True,
++            "entry": entry,
++        }
++        if path.name == TRAINING_STATE:
++            rec["ok"] = False
++            rec["error"] = "refusing to torch.load training_state.pt in preflight"
++            errors.append(rec["error"] + f": {path}")
++            records.append(rec)
++            continue
+         try:
+-            torch.load(path, map_location="cpu", weights_only=True)
+-        except TypeError:
+-            try:
+-                torch.load(path, map_location="cpu")
+-            except Exception as exc:
+-                errors.append(f"torch.load failed: {path}: {exc!r}")
++            obj = torch.load(path, map_location=device, weights_only=True)
++            rec["ok"] = True
++            del obj
+         except Exception as exc:
++            rec["ok"] = False
++            rec["error"] = repr(exc)
+             errors.append(f"torch.load failed: {path}: {exc!r}")
+-    return errors
++        records.append(rec)
++        if device == "cuda":
++            try:
++                torch.cuda.empty_cache()
++            except Exception:
++                pass
++    return errors, records
+ 
+ 
+ def _fixture(path: Path | None) -> dict | None:
+@@ -332,33 +386,17 @@ def preflight(report_path: Path | None = None, fixture_path: Path | None = None)
+             if not src.exists():
+                 errors.append(f"missing source dir for {name}: {src}")
+             if models.exists() and src.exists():
+-                if arm == "A" and fx and "expected_a_sha256" in fx:
+-                    # fixture-supplied official map (may be a mutated unofficial copy)
+-                    expected = fx["expected_a_sha256"][str(seed)]
+-                    disk = sha256_tree_pt(models)
+-                    if disk != expected:
+-                        for fn in sorted(set(expected) | set(disk)):
+-                            if fn not in disk:
+-                                errors.append(f"missing required file: {models / fn}")
+-                            elif fn not in expected:
+-                                errors.append(f"unexpected slot file: {models / fn}")
+-                            elif disk[fn] != expected[fn]:
+-                                errors.append(
+-                                    f"hash mismatch: {models / fn} expected={expected[fn]} actual={disk[fn]}"
+-                                )
+-                    # still check training complete.json if present
+-                    if (src / "complete.json").exists():
+-                        c = load(src / "complete.json")
+-                        if "checkpoint_sha256" not in c:
+-                            errors.append(f"{src / 'complete.json'} has no checkpoint_sha256")
+-                elif arm == "A":
++                if arm == "A":
+                     rep = verify_a_inventory(seed, src, models)
+                     errors.extend(rep["errors"])
+-                    load_files.extend(models / n for n in REQUIRED_A_PT if (models / n).exists())
+                 else:
+                     rep = verify_baseline_inventory(arm, seed, src, models)
+                     errors.extend(rep["errors"])
+-                    load_files.extend(models / n for n in sorted(rep.get("expected", {})) if (models / n).exists())
++                # Load-check only the files the official evaluate entry torch.loads.
++                # Inventory hash checks above still cover every frozen file,
++                # including Flat/A training_state.pt, which is never loaded here.
++                device = "cpu" if arm == "madqn" else "cuda"
++                load_files.extend(official_load_targets(arm, models, device))
+             if not (src / "manifest.json").exists() and seed and arm != "madqn":
+                 # madqn uses its own script; A/flat need manifest
+                 if arm != "madqn":
+@@ -388,17 +426,20 @@ def preflight(report_path: Path | None = None, fixture_path: Path | None = None)
+             # official run must not reuse leftover dests from a failed start
+             errors.append(f"existing eval output {dest}")
+ 
+-    if not fx:
+-        # non-blind weight load check (no episodes, no sealed/blind generation)
+-        # dedup files
+-        uniq = []
+-        seen = set()
+-        for p in load_files:
+-            rp = str(p.resolve())
+-            if rp not in seen:
+-                seen.add(rp)
+-                uniq.append(p)
+-        errors.extend(_load_weights_check(uniq))
++    # Non-blind official-entry load check (no episodes, no sealed/blind generation).
++    uniq = []
++    seen = set()
++    for item in load_files:
++        path, device, arm = item
++        key = (str(path.resolve()), device, arm)
++        if key not in seen:
++            seen.add(key)
++            uniq.append(item)
++    load_errors, load_records = _load_weights_check(uniq)
++    errors.extend(load_errors)
++    loaded_names = [r["file"] for r in load_records]
++    if TRAINING_STATE in loaded_names:
++        errors.append("preflight must not torch.load training_state.pt")
+ 
+     started_after = EVAL_SUBPROCESSES_STARTED
+     if started_after != started_before:
+@@ -415,6 +456,9 @@ def preflight(report_path: Path | None = None, fixture_path: Path | None = None)
+         "eval_subprocesses_started": started_after - started_before,
+         "fixture": str(fixture_path) if fixture_path else None,
+         "seed_traces": seed_count,
++        "load_checks": load_records,
++        "load_check_count": len(load_records),
++        "load_check_files": sorted(set(loaded_names)),
+     }
+     if report_path is not None:
+         dump(report_path, result)

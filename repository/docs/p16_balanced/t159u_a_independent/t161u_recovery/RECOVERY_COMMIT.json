@@ -1,0 +1,14 @@
+{
+  "recovery_commit": "ce2d06d0aecd971d920c468351391d8a8549b4b7",
+  "author_date_asia_shanghai": "2026-11-19 18:11:31 +08:00",
+  "parent": "1f467fa2a1f7342c7b7bd923435997e7c936e567",
+  "freeze_commit_unchanged": "e32230ff5af12298a7a3b96eef12f693115966ed",
+  "freeze_record_commit_unchanged": "1f467fa2a1f7342c7b7bd923435997e7c936e567",
+  "branch": "exp/p16-balanced-scenarios-20261117",
+  "environment": "PYTHONPATH + sys.path inject .venv_hdas/Lib/site-packages; interpreter D:\\python\\python.exe unchanged; no pip install into D:\\python",
+  "absl_py": "2.5.1",
+  "source": "requirements_revision.txt pin; .venv_hdas pip install; P16 worker.py path",
+  "new_out": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t161u_recover1",
+  "failure_site_preserved": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119",
+  "frozen_scripts_unedited": true
+}

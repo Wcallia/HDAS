@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "checks": {
+    "n8_M4_env_padding_parity_max_abs": 0.0,
+    "n8_M8_env_padding_parity_max_abs": 0.0,
+    "n20_M4_env_padding_parity_max_abs": 0.0,
+    "n20_M8_env_padding_parity_max_abs": 0.0,
+    "legacy_rejects_unapproved_dimensions": true,
+    "padded_DQN_update": {
+      "adapted_madqn/loss": 1.3212720155715942,
+      "adapted_madqn/q_mean": 0.02259817346930504,
+      "adapted_madqn/target_q_mean": 1.169136643409729,
+      "adapted_madqn/reward_mean": 1.0
+    }
+  },
+  "probe_seeds": [
+    91991,
+    91992
+  ],
+  "scope": "training/synthetic probes only; no final inputs; no U weight changes",
+  "git": "1322a96e104cd36964f29716ecba266852acd734"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "grid_flags_diff_v1",
+  "c0_reference": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_balanced_20261117\\train\\A_s1\\manifest.json",
+  "grid_reference": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\manifest.json",
+  "n_flags_c0": 56,
+  "n_flags_grid": 61,
+  "differences": {
+    "--max_servers": {
+      "c0_A_s1": null,
+      "grid_U_s1": "8"
+    },
+    "--num_env_steps": {
+      "c0_A_s1": "8000",
+      "grid_U_s1": "32000"
+    },
+    "--num_servers": {
+      "c0_A_s1": "4",
+      "grid_U_s1": "8"
+    },
+    "--train_grid_balanced": {
+      "c0_A_s1": null,
+      "grid_U_s1": true
+    },
+    "--train_grid_mix": {
+      "c0_A_s1": null,
+      "grid_U_s1": true
+    },
+    "--train_scenario_mix": {
+      "c0_A_s1": true,
+      "grid_U_s1": null
+    }
+  },
+  "interpretation": "Only the padded interface, the 4x budget, and the per-episode grid mix differ; method hyperparameters and C0 env values are unchanged."
+}

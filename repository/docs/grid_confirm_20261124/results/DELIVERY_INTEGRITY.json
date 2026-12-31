@@ -1,0 +1,794 @@
+{
+  "pass": true,
+  "model_checks": {
+    "hdas_s1": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 32
+    },
+    "hdas_s2": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 32
+    },
+    "hdas_s3": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 32
+    },
+    "hdas_s4": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 32
+    },
+    "flat_s1": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 31
+    },
+    "flat_s2": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 31
+    },
+    "flat_s3": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 31
+    },
+    "flat_s4": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 31
+    },
+    "madqn_s1": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 1
+    },
+    "madqn_s2": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 1
+    },
+    "madqn_s3": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 1
+    },
+    "madqn_s4": {
+      "hashes_pass": true,
+      "steps": 32000,
+      "file_count": 1
+    }
+  },
+  "ValueNorm_statistics": {
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent0.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.0214302409440279
+      ],
+      "running_mean_sq": [
+        0.02122274599969387
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent1.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.0219967532902956
+      ],
+      "running_mean_sq": [
+        0.021601995453238487
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent2.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.02143051102757454
+      ],
+      "running_mean_sq": [
+        0.021210579201579094
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent3.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.022121204063296318
+      ],
+      "running_mean_sq": [
+        0.021920129656791687
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent4.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021810175850987434
+      ],
+      "running_mean_sq": [
+        0.021459709852933884
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent5.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021940648555755615
+      ],
+      "running_mean_sq": [
+        0.02157573029398918
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent6.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.02252386137843132
+      ],
+      "running_mean_sq": [
+        0.02216986007988453
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent7.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021727390587329865
+      ],
+      "running_mean_sq": [
+        0.021800240501761436
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent8.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021571945399045944
+      ],
+      "running_mean_sq": [
+        0.021229442209005356
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s1\\models\\vnrom_agent9.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021861299872398376
+      ],
+      "running_mean_sq": [
+        0.021488908678293228
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent0.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.02158510684967041
+      ],
+      "running_mean_sq": [
+        0.0210538599640131
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent1.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.02115764282643795
+      ],
+      "running_mean_sq": [
+        0.02090361714363098
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent2.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021718861535191536
+      ],
+      "running_mean_sq": [
+        0.021339474245905876
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent3.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021840468049049377
+      ],
+      "running_mean_sq": [
+        0.021413709968328476
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent4.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021169686689972878
+      ],
+      "running_mean_sq": [
+        0.02087118849158287
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent5.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021231336519122124
+      ],
+      "running_mean_sq": [
+        0.021028641611337662
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent6.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021840354427695274
+      ],
+      "running_mean_sq": [
+        0.02142052911221981
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent7.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.02138456329703331
+      ],
+      "running_mean_sq": [
+        0.020831571891903877
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent8.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021972166374325752
+      ],
+      "running_mean_sq": [
+        0.021624738350510597
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s2\\models\\vnrom_agent9.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021338295191526413
+      ],
+      "running_mean_sq": [
+        0.020936166867613792
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent0.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021387752145528793
+      ],
+      "running_mean_sq": [
+        0.020953474566340446
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent1.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021464163437485695
+      ],
+      "running_mean_sq": [
+        0.020804470404982567
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent2.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021585313603281975
+      ],
+      "running_mean_sq": [
+        0.02103888988494873
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent3.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021074960008263588
+      ],
+      "running_mean_sq": [
+        0.02037947252392769
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent4.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021882327273488045
+      ],
+      "running_mean_sq": [
+        0.021494366228580475
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent5.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.02162037044763565
+      ],
+      "running_mean_sq": [
+        0.021123727783560753
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent6.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021296683698892593
+      ],
+      "running_mean_sq": [
+        0.020777015015482903
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent7.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.02105211839079857
+      ],
+      "running_mean_sq": [
+        0.020247984677553177
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent8.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.02157924510538578
+      ],
+      "running_mean_sq": [
+        0.020914481952786446
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s3\\models\\vnrom_agent9.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021839991211891174
+      ],
+      "running_mean_sq": [
+        0.021755170077085495
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent0.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021769985556602478
+      ],
+      "running_mean_sq": [
+        0.02124660089612007
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent1.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021387582644820213
+      ],
+      "running_mean_sq": [
+        0.021024642512202263
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent2.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021687103435397148
+      ],
+      "running_mean_sq": [
+        0.021169716492295265
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent3.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021718347445130348
+      ],
+      "running_mean_sq": [
+        0.021504605188965797
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent4.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021719371899962425
+      ],
+      "running_mean_sq": [
+        0.021365171298384666
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent5.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021574717015028
+      ],
+      "running_mean_sq": [
+        0.0213729627430439
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent6.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021027876064181328
+      ],
+      "running_mean_sq": [
+        0.020597830414772034
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent7.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.02162039279937744
+      ],
+      "running_mean_sq": [
+        0.0214727483689785
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent8.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021649155765771866
+      ],
+      "running_mean_sq": [
+        0.02145935595035553
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_20261121\\runs\\U_s4\\models\\vnrom_agent9.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021822741255164146
+      ],
+      "running_mean_sq": [
+        0.021439289674162865
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent0.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.020484479144215584
+      ],
+      "running_mean_sq": [
+        0.02231501042842865
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent1.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01872938685119152
+      ],
+      "running_mean_sq": [
+        0.01722055859863758
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent2.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.018382370471954346
+      ],
+      "running_mean_sq": [
+        0.016142718493938446
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent3.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.018837226554751396
+      ],
+      "running_mean_sq": [
+        0.016762681305408478
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent4.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.021318377926945686
+      ],
+      "running_mean_sq": [
+        0.02272169105708599
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent5.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.018670041114091873
+      ],
+      "running_mean_sq": [
+        0.016857732087373734
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent6.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01913045346736908
+      ],
+      "running_mean_sq": [
+        0.01892818510532379
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent7.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.019676879048347473
+      ],
+      "running_mean_sq": [
+        0.01934291422367096
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent8.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.018781863152980804
+      ],
+      "running_mean_sq": [
+        0.018138978630304337
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\models\\vnrom_agent9.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.018622521311044693
+      ],
+      "running_mean_sq": [
+        0.017459630966186523
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent0.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.012785706669092178
+      ],
+      "running_mean_sq": [
+        0.00808895006775856
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent1.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.014380685053765774
+      ],
+      "running_mean_sq": [
+        0.010255149565637112
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent2.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01296386681497097
+      ],
+      "running_mean_sq": [
+        0.00867430865764618
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent3.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.013986668549478054
+      ],
+      "running_mean_sq": [
+        0.009745356626808643
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent4.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.014011583290994167
+      ],
+      "running_mean_sq": [
+        0.009495381265878677
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent5.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.014654445461928844
+      ],
+      "running_mean_sq": [
+        0.010650008916854858
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent6.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01351719256490469
+      ],
+      "running_mean_sq": [
+        0.008883451111614704
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent7.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.014150317758321762
+      ],
+      "running_mean_sq": [
+        0.009613040834665298
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent8.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.014811554923653603
+      ],
+      "running_mean_sq": [
+        0.010680869221687317
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\models\\vnrom_agent9.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.014795432798564434
+      ],
+      "running_mean_sq": [
+        0.011076713912189007
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent0.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.016369234770536423
+      ],
+      "running_mean_sq": [
+        0.013216225430369377
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent1.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.016395695507526398
+      ],
+      "running_mean_sq": [
+        0.013428677804768085
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent2.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01745142601430416
+      ],
+      "running_mean_sq": [
+        0.014890305697917938
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent3.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01587834022939205
+      ],
+      "running_mean_sq": [
+        0.012551745399832726
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent4.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.016172293573617935
+      ],
+      "running_mean_sq": [
+        0.012768067419528961
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent5.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01723063923418522
+      ],
+      "running_mean_sq": [
+        0.014488810673356056
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent6.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.015430465340614319
+      ],
+      "running_mean_sq": [
+        0.011662802658975124
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent7.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.015603361651301384
+      ],
+      "running_mean_sq": [
+        0.011816668324172497
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent8.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.015564911998808384
+      ],
+      "running_mean_sq": [
+        0.011591085232794285
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\models\\vnrom_agent9.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.016475334763526917
+      ],
+      "running_mean_sq": [
+        0.012877773493528366
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent0.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01800965517759323
+      ],
+      "running_mean_sq": [
+        0.01530960202217102
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent1.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.014075329527258873
+      ],
+      "running_mean_sq": [
+        0.00983188021928072
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent2.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01709028147161007
+      ],
+      "running_mean_sq": [
+        0.013268745504319668
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent3.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.015936361625790596
+      ],
+      "running_mean_sq": [
+        0.012279537506401539
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent4.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.015588597394526005
+      ],
+      "running_mean_sq": [
+        0.012029570527374744
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent5.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.018369639292359352
+      ],
+      "running_mean_sq": [
+        0.015482082962989807
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent6.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01714339293539524
+      ],
+      "running_mean_sq": [
+        0.014171854592859745
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent7.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01728338748216629
+      ],
+      "running_mean_sq": [
+        0.014036295935511589
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent8.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.01661727949976921
+      ],
+      "running_mean_sq": [
+        0.01358542125672102
+      ]
+    },
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\models\\vnrom_agent9.pt": {
+      "debiasing_term": 0.023714203387498856,
+      "running_mean": [
+        0.016145680099725723
+      ],
+      "running_mean_sq": [
+        0.012407026253640652
+      ]
+    }
+  },
+  "frozen_source_files": 185,
+  "frozen_input_files": 400,
+  "jobs": 56,
+  "episodes": 11200,
+  "archive_compressed_hashes": true,
+  "archive_byte_equivalence_at_creation": true,
+  "utc": 1795524755.5801494
+}

@@ -1,0 +1,1280 @@
+[
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\c0_r1\\hdas_improvement_diagnosis_20261103\\tables\\terminal_event_audit.csv",
+    "n": 5,
+    "examples": [
+      {
+        "line": 1209,
+        "fields": [],
+        "tokens": [
+          "25019"
+        ],
+        "preview": "A_hdas_s1_k4000_all20,12018,wf-2,t3,False,step,56,75,5,5,False,False,1,55,112,5.583534843945554,56,E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\c0_r1\\hdas_improvement_diagnosis_20261103\\diagnostic_replays\\A_hdas"
+      },
+      {
+        "line": 2615,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "A_hdas_s2_k4000_all20,12017,wf-8,t1,False,step,204,228,5,5,False,False,1,203,119,5.936550806686814,204,E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\c0_r1\\hdas_improvement_diagnosis_20261103\\diagnostic_replays\\A_"
+      },
+      {
+        "line": 2616,
+        "fields": [],
+        "tokens": [
+          "25019"
+        ],
+        "preview": "A_hdas_s2_k4000_all20,12017,wf-7,t5,False,step,202,228,5,1,False,False,1,202,149,7.448112895604197,202,E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\c0_r1\\hdas_improvement_diagnosis_20261103\\diagnostic_replays\\A_"
+      },
+      {
+        "line": 4197,
+        "fields": [],
+        "tokens": [
+          "25002"
+        ],
+        "preview": "A_hdas_s3_k20000_all20,12019,wf-4,t4,False,step,69,92,5,5,False,False,1,68,137,6.816476297578571,60,E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\c0_r1\\hdas_improvement_diagnosis_20261103\\diagnostic_replays\\A_hda"
+      },
+      {
+        "line": 6925,
+        "fields": [],
+        "tokens": [
+          "25010"
+        ],
+        "preview": "A_cloud_greedy_s0_k0_all20,12017,wf-4,t4,False,step,128,149,5,5,False,False,1,127,173,8.600853191836558,128,E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\c0_r1\\hdas_improvement_diagnosis_20261103\\diagnostic_repla"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\c0_r1\\va_confirmation_20261102\\seed_search_inventory.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 5565,
+        "fields": [],
+        "tokens": [
+          "25017"
+        ],
+        "preview": "{\"path\": \"E:\\\\project\\\\504.74\\\\HDAS_20261021\\\\HDAS_20261021\\\\data\\\\optimization_runs_20261028\\\\stage1_hdas_outcome_seed1\\\\cohorts\\\\cohort_0022.json\", \"bytes\": 25017, \"sha256\": \"b8838b4b9c7aca632e99dee55da9e7f5912def961c38c1df3e9967b4d8b9bc4"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_14001-14020\\test_seed_14001.json",
+    "n": 1,
+    "examples": [
+      {
+        "line": 839,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "\"compute_workload\": 3920367708.25018,"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\heft_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 67,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"heft\", \"training_seed\": null, \"scenario\": \"C0\", \"slot\": 199, \"world_time\": 198.0, \"now\": 9.9, \"agent_id\": 5, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\":"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\heft_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 1"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\mixed_s1_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 65,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 1, \"scenario\": \"C0\", \"slot\": 213, \"world_time\": 212.0, \"now\": 10.600000000000001, \"agent_id\": 8, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agen"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\mixed_s1_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\mixed_s2_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 60,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 2, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 0, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\": "
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\mixed_s2_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 6"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\mixed_s3_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 65,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 3, \"scenario\": \"C0\", \"slot\": 197, \"world_time\": 196.0, \"now\": 9.8, \"agent_id\": 0, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\": 7"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\mixed_s3_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\mixed_s4_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 66,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 4, \"scenario\": \"C0\", \"slot\": 197, \"world_time\": 196.0, \"now\": 9.8, \"agent_id\": 0, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\": 7"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\mixed_s4_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 8"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\original_s1_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 61,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 1, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 3, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\original_s1_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\original_s2_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 66,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 2, \"scenario\": \"C0\", \"slot\": 220, \"world_time\": 219.0, \"now\": 10.950000000000001, \"agent_id\": 2, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_a"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\original_s2_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\original_s3_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 68,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 3, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 7, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\original_s3_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"active\", \"observation_end\": 18.5, \"completed\": false, \"success\": false, \"makespan\": nu"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\original_s4_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 63,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 4, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 3, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\evals\\original_s4_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\parity\\original_s1_C0_eps2_off\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\parity\\original_s1_C0_eps2_on\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 61,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 1, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 3, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\parity\\original_s1_C0_eps2_on\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\heft_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 67,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"heft\", \"training_seed\": null, \"scenario\": \"C0\", \"slot\": 199, \"world_time\": 198.0, \"now\": 9.9, \"agent_id\": 5, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\":"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\heft_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 1"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\mixed_s1_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 65,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 1, \"scenario\": \"C0\", \"slot\": 213, \"world_time\": 212.0, \"now\": 10.600000000000001, \"agent_id\": 8, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agen"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\mixed_s1_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\mixed_s2_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 58,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 2, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 0, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\": "
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\mixed_s2_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 6"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\mixed_s3_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 65,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 3, \"scenario\": \"C0\", \"slot\": 197, \"world_time\": 196.0, \"now\": 9.8, \"agent_id\": 0, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\": 7"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\mixed_s3_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\mixed_s4_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 66,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 4, \"scenario\": \"C0\", \"slot\": 197, \"world_time\": 196.0, \"now\": 9.8, \"agent_id\": 0, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\": 7"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\mixed_s4_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 8"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\original_s1_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 58,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 1, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 3, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\original_s1_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\original_s2_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 66,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 2, \"scenario\": \"C0\", \"slot\": 220, \"world_time\": 219.0, \"now\": 10.950000000000001, \"agent_id\": 2, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_a"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\original_s2_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\original_s3_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 68,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 3, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 7, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\original_s3_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"active\", \"observation_end\": 18.5, \"completed\": false, \"success\": false, \"makespan\": nu"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\original_s4_C0\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 61,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 4, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 3, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\original_s4_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\evals\\_failed\\mixed_s3_C0_20261109_121643\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 65,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 3, \"scenario\": \"C0\", \"slot\": 197, \"world_time\": 196.0, \"now\": 9.8, \"agent_id\": 0, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\": 7"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\parity\\heft_off\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 1"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\parity\\heft_on\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 67,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"heft\", \"training_seed\": null, \"scenario\": \"C0\", \"slot\": 199, \"world_time\": 198.0, \"now\": 9.9, \"agent_id\": 5, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred\":"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\parity\\heft_on\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 1"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\parity\\mixed_off\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\parity\\mixed_on\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 65,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"mixed\", \"training_seed\": 1, \"scenario\": \"C0\", \"slot\": 213, \"world_time\": 212.0, \"now\": 10.600000000000001, \"agent_id\": 8, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agen"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\parity\\mixed_on\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\parity\\original_off\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\parity\\original_on\\evaluation\\p10_decisions_seed14001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 58,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"category\": \"dag_first_submit\", \"test_seed\": 14001, \"method\": \"original\", \"training_seed\": 1, \"scenario\": \"C0\", \"slot\": 196, \"world_time\": 195.0, \"now\": 9.75, \"agent_id\": 3, \"workflow_id\": \"wf-8\", \"subtask_id\": \"t3\", \"owner_agent_preferred"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p10_decision_diag_20261106\\v3_confirmed\\parity\\original_on\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p12_eft_prior_20261110\\replay_correction_16\\p12_s1_C0\\evaluation\\p12_correction_all_agent_slots_seed18002.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 1479,
+        "fields": [],
+        "tokens": [
+          "25015"
+        ],
+        "preview": "{\"raw_actor_logits\": [1.0881527662277222, 0.5040961503982544, 0.07230542600154877, -0.04467266425490379, -0.6593080759048462, -0.7444928884506226], \"p12_meta_offsets\": [0.048036977648735046, 0.1689443439245224, 0.006088202819228172, -0.1999"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p12_eft_prior_20261110\\replay_correction_16\\p12_s2_C0\\evaluation\\p12_correction_all_agent_slots_seed18001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 1322,
+        "fields": [],
+        "tokens": [
+          "25009"
+        ],
+        "preview": "{\"raw_actor_logits\": [0.3784272074699402, -0.151741623878479, -0.130499467253685, 0.16388055682182312, -0.3361572027206421, 0.12634189426898956], \"p12_meta_offsets\": [0.14997975528240204, -0.031055215746164322, -0.09370126575231552, 0.02131"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p12_eft_prior_20261110\\replay_correction_16\\p12_s3_C0\\evaluation\\p12_correction_all_agent_slots_seed18001.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 904,
+        "fields": [],
+        "tokens": [
+          "25001"
+        ],
+        "preview": "{\"raw_actor_logits\": [-1.3385608196258545, 0.12196648120880127, -0.7087633013725281, 1.0513815879821777, -0.2604413628578186, 0.2491626888513565], \"p12_meta_offsets\": [-0.16472935676574707, 0.09801490604877472, -0.23211519420146942, 0.06776"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p12_eft_prior_20261110\\replay_correction_16\\p12_s3_C0\\evaluation\\p12_correction_all_agent_slots_seed18002.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 936,
+        "fields": [],
+        "tokens": [
+          "25007"
+        ],
+        "preview": "{\"raw_actor_logits\": [-0.3584549129009247, -0.24718891084194183, 0.9394345879554749, 0.50876384973526, -0.2416294366121292, -0.4027711749076843], \"p12_meta_offsets\": [-0.12398304045200348, -0.0181982833892107, 0.06024946644902229, 0.0421630"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\evals_8k_19001\\heft_stress\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 144,
+        "fields": [],
+        "tokens": [
+          "25014"
+        ],
+        "preview": "{\"test_seed\": 19009, \"workflow_id\": \"wf-2\", \"create_time\": 1.1500000000000001, \"deadline_relative\": 4.121203585838138, \"deadline_absolute\": 5.271203585838139, \"status\": \"completed\", \"observation_end\": 13.8, \"completed\": true, \"success\": tru"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\evals_8k_19001\\p12_s1_stress\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 144,
+        "fields": [],
+        "tokens": [
+          "25014"
+        ],
+        "preview": "{\"test_seed\": 19009, \"workflow_id\": \"wf-2\", \"create_time\": 1.1500000000000001, \"deadline_relative\": 4.121203585838138, \"deadline_absolute\": 5.271203585838139, \"status\": \"completed\", \"observation_end\": 13.8, \"completed\": true, \"success\": tru"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\evals_8k_19001\\p12_s2_stress\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 144,
+        "fields": [],
+        "tokens": [
+          "25014"
+        ],
+        "preview": "{\"test_seed\": 19009, \"workflow_id\": \"wf-2\", \"create_time\": 1.1500000000000001, \"deadline_relative\": 4.121203585838138, \"deadline_absolute\": 5.271203585838139, \"status\": \"completed\", \"observation_end\": 13.8, \"completed\": true, \"success\": tru"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\evals_8k_19001\\p12_s3_stress\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 144,
+        "fields": [],
+        "tokens": [
+          "25014"
+        ],
+        "preview": "{\"test_seed\": 19009, \"workflow_id\": \"wf-2\", \"create_time\": 1.1500000000000001, \"deadline_relative\": 4.121203585838138, \"deadline_absolute\": 5.271203585838139, \"status\": \"completed\", \"observation_end\": 13.8, \"completed\": true, \"success\": tru"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\evals_8k_19001\\p12_s4_stress\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 144,
+        "fields": [],
+        "tokens": [
+          "25014"
+        ],
+        "preview": "{\"test_seed\": 19009, \"workflow_id\": \"wf-2\", \"create_time\": 1.1500000000000001, \"deadline_relative\": 4.121203585838138, \"deadline_absolute\": 5.271203585838139, \"status\": \"completed\", \"observation_end\": 13.8, \"completed\": true, \"success\": tru"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\evals_8k_19001\\p13_s1_stress\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 144,
+        "fields": [],
+        "tokens": [
+          "25014"
+        ],
+        "preview": "{\"test_seed\": 19009, \"workflow_id\": \"wf-2\", \"create_time\": 1.1500000000000001, \"deadline_relative\": 4.121203585838138, \"deadline_absolute\": 5.271203585838139, \"status\": \"completed\", \"observation_end\": 13.8, \"completed\": true, \"success\": tru"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\evals_8k_19001\\p13_s2_stress\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 144,
+        "fields": [],
+        "tokens": [
+          "25014"
+        ],
+        "preview": "{\"test_seed\": 19009, \"workflow_id\": \"wf-2\", \"create_time\": 1.1500000000000001, \"deadline_relative\": 4.121203585838138, \"deadline_absolute\": 5.271203585838139, \"status\": \"completed\", \"observation_end\": 13.8, \"completed\": true, \"success\": tru"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\evals_8k_19001\\p13_s3_stress\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 144,
+        "fields": [],
+        "tokens": [
+          "25014"
+        ],
+        "preview": "{\"test_seed\": 19009, \"workflow_id\": \"wf-2\", \"create_time\": 1.1500000000000001, \"deadline_relative\": 4.121203585838138, \"deadline_absolute\": 5.271203585838139, \"status\": \"completed\", \"observation_end\": 13.8, \"completed\": true, \"success\": fal"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\evals_8k_19001\\p13_s4_stress\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 144,
+        "fields": [],
+        "tokens": [
+          "25014"
+        ],
+        "preview": "{\"test_seed\": 19009, \"workflow_id\": \"wf-2\", \"create_time\": 1.1500000000000001, \"deadline_relative\": 4.121203585838138, \"deadline_absolute\": 5.271203585838139, \"status\": \"completed\", \"observation_end\": 13.8, \"completed\": true, \"success\": fal"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\evals\\mixed_s1_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\evals\\mixed_s2_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 6"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\evals\\mixed_s3_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\evals\\mixed_s4_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 8"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\evals\\original_s1_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\evals\\original_s2_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\evals\\original_s3_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"active\", \"observation_end\": 18.5, \"completed\": false, \"success\": false, \"makespan\": nu"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\evals\\original_s4_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\_id_off\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p5_coverage_20261105\\_id_on\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\mixed_s2_C0_slots2000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\mixed_s2_C0_slots4000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 2"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\mixed_s2_C0_slots6000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 2"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\mixed_s4_C0_slots2000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 2"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\mixed_s4_C0_slots4000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 5"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\mixed_s4_C0_slots6000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 6"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\original_s2_C0_slots2000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 4"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\original_s2_C0_slots4000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 2"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\original_s2_C0_slots6000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 4"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\original_s4_C0_slots2000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 3"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\original_s4_C0_slots4000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 6"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p8_diag_logging_20261106\\evals\\original_s4_C0_slots6000\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 2"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p9_hdas_vs_heft_20261106\\evals\\cloud_greedy_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 4"
+      }
+    ]
+  },
+  {
+    "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p9_hdas_vs_heft_20261106\\evals\\heft_C0\\evaluation\\workflows.jsonl",
+    "n": 1,
+    "examples": [
+      {
+        "line": 9,
+        "fields": [],
+        "tokens": [
+          "25018"
+        ],
+        "preview": "{\"test_seed\": 14001, \"workflow_id\": \"wf-8\", \"create_time\": 9.8, \"deadline_relative\": 8.63460698106464, \"deadline_absolute\": 18.43460698106464, \"status\": \"completed\", \"observation_end\": 18.5, \"completed\": true, \"success\": true, \"makespan\": 1"
+      }
+    ]
+  }
+]

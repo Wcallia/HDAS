@@ -1,0 +1,25 @@
+{
+  "platform": "win32",
+  "windows_version": {
+    "major": 10,
+    "minor": 0,
+    "build": 19045,
+    "platform": 2,
+    "service_pack": ""
+  },
+  "temp_directory": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_win_repro_b4kjp38a",
+  "writer_exit_code": 13,
+  "failure_reproduced": true,
+  "failure_details": {
+    "call": "os.replace(tmp, target)",
+    "source_path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_win_repro_b4kjp38a\\status.json.119692.tmp",
+    "target_path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_win_repro_b4kjp38a\\status.json",
+    "exception_type": "PermissionError",
+    "exception_str": "[WinError 5] 拒绝访问。: 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\p16_win_repro_b4kjp38a\\\\status.json.119692.tmp' -> 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\p16_win_repro_b4kjp38a\\\\status.json'",
+    "repr": "PermissionError(13, '拒绝访问。')",
+    "errno": 13,
+    "winerror": 5,
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_win_repro_b4kjp38a\\repro_worker.py\", line 23, in <module>\n    os.replace(tmp, target)\n    ~~~~~~~~~~^^^^^^^^^^^^^\nPermissionError: [WinError 5] 拒绝访问。: 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\p16_win_repro_b4kjp38a\\\\status.json.119692.tmp' -> 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\p16_win_repro_b4kjp38a\\\\status.json'\n",
+    "loop_iteration": 2
+  }
+}

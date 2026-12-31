@@ -1,0 +1,255 @@
+{
+  "preset": "settingC",
+  "seed_start": 28001,
+  "seed_end": 28040,
+  "out_dir": "docs\\grid_20261121\\traces\\n20\\settingC_28001-28040",
+  "deadline_slack": 10.0,
+  "episode_length": 200,
+  "dag_ratio": 10.0,
+  "dag_type": "general",
+  "dag_num_tasks": 20,
+  "reference_frequency": 10000000000.0,
+  "seconds": 0.20603656768798828,
+  "traces": [
+    {
+      "test_seed": 28001,
+      "path": "test_seed_28001.json",
+      "n_workflows": 15,
+      "content_sha256": "89d24fec9cbac2659b4e0d314d19698fcabbf3e0ead84a214309d511bdea64d1"
+    },
+    {
+      "test_seed": 28002,
+      "path": "test_seed_28002.json",
+      "n_workflows": 9,
+      "content_sha256": "80289d56b920d72f1d7bbd1f0d16187e16ade40b3fdc9f52085d5b64b12b4488"
+    },
+    {
+      "test_seed": 28003,
+      "path": "test_seed_28003.json",
+      "n_workflows": 5,
+      "content_sha256": "2424123d38191eb2b173ec18312fbd66c51b30df2c8fa2cf59d4c4bd7f2d0c4f"
+    },
+    {
+      "test_seed": 28004,
+      "path": "test_seed_28004.json",
+      "n_workflows": 14,
+      "content_sha256": "790d6e5256f4350c7a1c80319c6b6480cdb7b0579cf8bd7d55d9c4a5b4004b49"
+    },
+    {
+      "test_seed": 28005,
+      "path": "test_seed_28005.json",
+      "n_workflows": 10,
+      "content_sha256": "cc4a9ad9aeab40b597eab9a2c33db5ab737b9180bc180643262a296847e8a619"
+    },
+    {
+      "test_seed": 28006,
+      "path": "test_seed_28006.json",
+      "n_workflows": 10,
+      "content_sha256": "059094d4add13f6d6ff1289ad4fababd657e0664efd009cc9fb0128860e43530"
+    },
+    {
+      "test_seed": 28007,
+      "path": "test_seed_28007.json",
+      "n_workflows": 4,
+      "content_sha256": "1207b7d18dcc02af6bfa108f8b08404b763407d649cae397c450362643fa626c"
+    },
+    {
+      "test_seed": 28008,
+      "path": "test_seed_28008.json",
+      "n_workflows": 11,
+      "content_sha256": "587b3c988f83980625859e6710ea2d2e753c565fc99f305148486b0c73b3d564"
+    },
+    {
+      "test_seed": 28009,
+      "path": "test_seed_28009.json",
+      "n_workflows": 9,
+      "content_sha256": "9d2781fcd819690fd6d38dd3318fda7fc221c4e46e068a91e99dee6cacdf54f9"
+    },
+    {
+      "test_seed": 28010,
+      "path": "test_seed_28010.json",
+      "n_workflows": 9,
+      "content_sha256": "77610cdc0ab21b6e972a2e624b65c7ad72249697e4ccd09858359b674668af71"
+    },
+    {
+      "test_seed": 28011,
+      "path": "test_seed_28011.json",
+      "n_workflows": 10,
+      "content_sha256": "da6bed2ba4c130417b2cff3f14374c6394ceb68a3bcad00e6e65eab442c88d28"
+    },
+    {
+      "test_seed": 28012,
+      "path": "test_seed_28012.json",
+      "n_workflows": 4,
+      "content_sha256": "c867e38208741f22a8245f50cc076b04942ce79ba26dc8900d06f7ad6d91faa7"
+    },
+    {
+      "test_seed": 28013,
+      "path": "test_seed_28013.json",
+      "n_workflows": 12,
+      "content_sha256": "9d4f3f326bee4b5d65b2fd89db348f01a552c595d6dabb4186f04b3e725a41b3"
+    },
+    {
+      "test_seed": 28014,
+      "path": "test_seed_28014.json",
+      "n_workflows": 9,
+      "content_sha256": "fea13d066dc6bcb2d02958748d914104adf84134443362fff344a55bf90522cc"
+    },
+    {
+      "test_seed": 28015,
+      "path": "test_seed_28015.json",
+      "n_workflows": 9,
+      "content_sha256": "210ae0616991263a52d023df414e8c2448be7a8c3e3104e2cf152be97afb01fb"
+    },
+    {
+      "test_seed": 28016,
+      "path": "test_seed_28016.json",
+      "n_workflows": 8,
+      "content_sha256": "eef5afd86b8a6ee34c65c6376027a9135297d507d5e4d31ab7c323a17d0e8c6e"
+    },
+    {
+      "test_seed": 28017,
+      "path": "test_seed_28017.json",
+      "n_workflows": 7,
+      "content_sha256": "30cb53966dd360ebafd5d170e1752e2ea14741df62f7e665f73faba900539f62"
+    },
+    {
+      "test_seed": 28018,
+      "path": "test_seed_28018.json",
+      "n_workflows": 11,
+      "content_sha256": "471d6952c5e06145360166a3d39995cdda0bae8203a6a7ab92f0dbf723970106"
+    },
+    {
+      "test_seed": 28019,
+      "path": "test_seed_28019.json",
+      "n_workflows": 11,
+      "content_sha256": "fef02bb5565a007664401f2d340f2ad83cda17a38347876f07702bf37a852fbb"
+    },
+    {
+      "test_seed": 28020,
+      "path": "test_seed_28020.json",
+      "n_workflows": 12,
+      "content_sha256": "b548b2229e274e709b2e9fce41e8eb53e62aeae6ef501e6353c3d9a5751e567d"
+    },
+    {
+      "test_seed": 28021,
+      "path": "test_seed_28021.json",
+      "n_workflows": 10,
+      "content_sha256": "c20db96976c5efccadc23057c2114a9ad579e9b42ce19d787feb713e69505004"
+    },
+    {
+      "test_seed": 28022,
+      "path": "test_seed_28022.json",
+      "n_workflows": 6,
+      "content_sha256": "7e72d5713aa3f9b3536dcff079c6217f88fbb308553f36fed87af7f36df3baef"
+    },
+    {
+      "test_seed": 28023,
+      "path": "test_seed_28023.json",
+      "n_workflows": 16,
+      "content_sha256": "c0507d0e308edb79712e883f35195bbb73efbd1bad54aff3f6b32b6b8cb03c70"
+    },
+    {
+      "test_seed": 28024,
+      "path": "test_seed_28024.json",
+      "n_workflows": 11,
+      "content_sha256": "4916a46ecf83c1d6cdd2d2ab4bffec7a378a81a6c9bb2b413350d9308b5cb6c7"
+    },
+    {
+      "test_seed": 28025,
+      "path": "test_seed_28025.json",
+      "n_workflows": 8,
+      "content_sha256": "20d93585ebd951786a76374a2fa5149be2ae7aaea6a7aa6215f2dc712b545452"
+    },
+    {
+      "test_seed": 28026,
+      "path": "test_seed_28026.json",
+      "n_workflows": 8,
+      "content_sha256": "0dc7457a7b128ccca6db9240ebc48249b095a6d239ad4f5008acc109d7552766"
+    },
+    {
+      "test_seed": 28027,
+      "path": "test_seed_28027.json",
+      "n_workflows": 15,
+      "content_sha256": "6c3c7332dc67cbdc078479088e83bb3b8cde4c9c9e0ea5c6fc829d788cca072f"
+    },
+    {
+      "test_seed": 28028,
+      "path": "test_seed_28028.json",
+      "n_workflows": 14,
+      "content_sha256": "699dba6d436b61d12dbbbb795484602bdfa50d93d542b3fc0fdad6470a53b3dc"
+    },
+    {
+      "test_seed": 28029,
+      "path": "test_seed_28029.json",
+      "n_workflows": 14,
+      "content_sha256": "c3fabc3ef85e6da4c4a677ac1a6753c414380375cdee36d391c9924f4832e425"
+    },
+    {
+      "test_seed": 28030,
+      "path": "test_seed_28030.json",
+      "n_workflows": 9,
+      "content_sha256": "a421b37395a4fe7b416f6d02dcceab9ccafaf6287b58dcc683de64003e168206"
+    },
+    {
+      "test_seed": 28031,
+      "path": "test_seed_28031.json",
+      "n_workflows": 9,
+      "content_sha256": "5d15bb5de526f2828c7befa666362fa91ee5673d6095565d6fa8955556f89c86"
+    },
+    {
+      "test_seed": 28032,
+      "path": "test_seed_28032.json",
+      "n_workflows": 11,
+      "content_sha256": "c9a828c2c6fef2cc884451906eb9453d09f3175dc2187cb42f47d4dff3278729"
+    },
+    {
+      "test_seed": 28033,
+      "path": "test_seed_28033.json",
+      "n_workflows": 12,
+      "content_sha256": "6ad0ad53701705b5e4245090690e078a18627cac33b5fec8ffb75da4c1ab27fb"
+    },
+    {
+      "test_seed": 28034,
+      "path": "test_seed_28034.json",
+      "n_workflows": 10,
+      "content_sha256": "43460831c02168d8e2585a0bc4a2eb61bc6e2d3e3faed2e1e99371b95095d684"
+    },
+    {
+      "test_seed": 28035,
+      "path": "test_seed_28035.json",
+      "n_workflows": 5,
+      "content_sha256": "4c1c02dc46c933ad899a936d7b4306a24e0ba2d66e33f67e674be786f76b9261"
+    },
+    {
+      "test_seed": 28036,
+      "path": "test_seed_28036.json",
+      "n_workflows": 11,
+      "content_sha256": "87a940b7e35da9bdfe7c8932ccc6db3fb980ffdb2e8d8590ea318baae4947a3f"
+    },
+    {
+      "test_seed": 28037,
+      "path": "test_seed_28037.json",
+      "n_workflows": 8,
+      "content_sha256": "8b1d9022229ea366ed0f7d765f5f16b71fdf944a1310f657d85b473efd811af7"
+    },
+    {
+      "test_seed": 28038,
+      "path": "test_seed_28038.json",
+      "n_workflows": 7,
+      "content_sha256": "6e5c45fe7e104678699fc8d9cdbd7c4f4131fe499e7b440764fe364ba2372c16"
+    },
+    {
+      "test_seed": 28039,
+      "path": "test_seed_28039.json",
+      "n_workflows": 5,
+      "content_sha256": "e30ddda45a6d9e4d743a9971ccf461fef50eeac7753af604038452290d456abf"
+    },
+    {
+      "test_seed": 28040,
+      "path": "test_seed_28040.json",
+      "n_workflows": 11,
+      "content_sha256": "0828fe1b21ac6c48b7afa89e3624849e6743010c6037f1641819ab5ca2d55a61"
+    }
+  ]
+}

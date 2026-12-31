@@ -1,0 +1,33 @@
+{
+  "exit_code": 4294967295,
+  "seconds": 206.62019181251526,
+  "cmd": [
+    "D:\\python\\python.exe",
+    "-B",
+    "-u",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\tools\\revision_experiment.py",
+    "evaluate",
+    "--output",
+    "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_ratio20",
+    "--eval_episodes",
+    "200",
+    "--eval_seed_base",
+    "26001",
+    "--evaluation_dirname",
+    "evaluation",
+    "--workflow_trace_dir",
+    "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\traces\\ratio20\\settingC_26001-26200",
+    "--device",
+    "cuda"
+  ],
+  "tail": [
+    "share_observation_space:  [Box(-inf, inf, (130,), float32), Box(-inf, inf, (130,), float32), Box(-inf, inf, (130,), float32), Box(-inf, inf, (130,), float32), Box(-inf, inf, (130,), float32), Box(-inf, inf, (130,), float32), Box(-inf, inf, (130,), float32), Box(-inf, inf, (130,), float32), Box(-inf, inf, (130,), float32), Box(-inf, inf, (130,), float32)]",
+    "observation_space:  [Box(-inf, inf, (13,), float32), Box(-inf, inf, (13,), float32), Box(-inf, inf, (13,), float32), Box(-inf, inf, (13,), float32), Box(-inf, inf, (13,), float32), Box(-inf, inf, (13,), float32), Box(-inf, inf, (13,), float32), Box(-inf, inf, (13,), float32), Box(-inf, inf, (13,), float32), Box(-inf, inf, (13,), float32)]",
+    "action_space:  [Discrete(6), Discrete(6), Discrete(6), Discrete(6), Discrete(6), Discrete(6), Discrete(6), Discrete(6), Discrete(6), Discrete(6)]",
+    "",
+    "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.",
+    "Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.",
+    "Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.",
+    "See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information."
+  ]
+}

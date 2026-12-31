@@ -1,0 +1,1362 @@
+{
+  "runs": {
+    "flat_s1": {
+      "seed": 1,
+      "method": "flat",
+      "slots": 32000,
+      "complete_episodes": 126,
+      "incomplete_tail_episodes": [
+        {
+          "episode": 126,
+          "cell": "n8_M8",
+          "end_env_step": 32000,
+          "slots": 128,
+          "complete": false,
+          "dag_first_placements": 64,
+          "admitted": 9,
+          "success": 0,
+          "team_return": 0.0
+        }
+      ],
+      "updates": 160,
+      "loop_seconds": 1005.8156957998872,
+      "exposure": {
+        "total_slots": 32000,
+        "cells": {
+          "n8_M4": {
+            "slots": 7288,
+            "completed_episodes": 32,
+            "started_episodes": 32,
+            "dag_first_placements": 2589
+          },
+          "n8_M8": {
+            "slots": 6924,
+            "completed_episodes": 31,
+            "started_episodes": 32,
+            "dag_first_placements": 2523
+          },
+          "n20_M4": {
+            "slots": 8878,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 6000
+          },
+          "n20_M8": {
+            "slots": 8910,
+            "completed_episodes": 32,
+            "started_episodes": 32,
+            "dag_first_placements": 6526
+          }
+        },
+        "tail_complete": false
+      },
+      "quarters": [
+        {
+          "quarter": 1,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7631868131868131,
+              "mean_team_return": 0.7631868131868131
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8934676434676435,
+              "mean_team_return": 0.8934676434676434
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.6804029304029304,
+              "mean_team_return": 0.6804029304029304
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.7748421717171717,
+              "mean_team_return": 0.7748421717171717
+            }
+          },
+          "four_cell_mean": 0.7779748896936397
+        },
+        {
+          "quarter": 2,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.9162977647352647,
+              "mean_team_return": 0.9162977647352647
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.9338699494949495,
+              "mean_team_return": 0.9338699494949496
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.7735909923409924,
+              "mean_team_return": 0.7735909923409923
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.819671201814059,
+              "mean_team_return": 0.819671201814059
+            }
+          },
+          "four_cell_mean": 0.8608574770963164
+        },
+        {
+          "quarter": 3,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.875,
+              "mean_team_return": 0.875
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.9567911255411256,
+              "mean_team_return": 0.9567911255411254
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8802083333333334,
+              "mean_team_return": 0.8802083333333334
+            },
+            "n20_M8": {
+              "episodes": 9,
+              "macro_WSR": 1.0,
+              "mean_team_return": 1.0
+            }
+          },
+          "four_cell_mean": 0.9279998647186147
+        },
+        {
+          "quarter": 4,
+          "cells": {
+            "n8_M4": {
+              "episodes": 9,
+              "macro_WSR": 0.940386773720107,
+              "mean_team_return": 0.940386773720107
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8981060606060607,
+              "mean_team_return": 0.8981060606060606
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8570526695526696,
+              "mean_team_return": 0.8570526695526695
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.9677083333333334,
+              "mean_team_return": 0.9677083333333333
+            }
+          },
+          "four_cell_mean": 0.9158134593030427
+        }
+      ],
+      "Q4_minus_Q3_pp": {
+        "n8_M4": 6.538677372010704,
+        "n8_M8": -5.868506493506487,
+        "n20_M4": -2.3155663780663804,
+        "n20_M8": -3.2291666666666607
+      },
+      "convergence": "not established; descriptive fixed windows only, no formal convergence/stationarity criterion"
+    },
+    "flat_s2": {
+      "seed": 2,
+      "method": "flat",
+      "slots": 32000,
+      "complete_episodes": 117,
+      "incomplete_tail_episodes": [
+        {
+          "episode": 117,
+          "cell": "n20_M4",
+          "end_env_step": 32000,
+          "slots": 174,
+          "complete": false,
+          "dag_first_placements": 127,
+          "admitted": 7,
+          "success": 0,
+          "team_return": 0.0
+        }
+      ],
+      "updates": 160,
+      "loop_seconds": 1000.5621774001047,
+      "exposure": {
+        "total_slots": 32000,
+        "cells": {
+          "n8_M4": {
+            "slots": 6773,
+            "completed_episodes": 29,
+            "started_episodes": 29,
+            "dag_first_placements": 2139
+          },
+          "n8_M8": {
+            "slots": 6864,
+            "completed_episodes": 29,
+            "started_episodes": 29,
+            "dag_first_placements": 2169
+          },
+          "n20_M4": {
+            "slots": 9318,
+            "completed_episodes": 29,
+            "started_episodes": 30,
+            "dag_first_placements": 5206
+          },
+          "n20_M8": {
+            "slots": 9045,
+            "completed_episodes": 30,
+            "started_episodes": 30,
+            "dag_first_placements": 6613
+          }
+        },
+        "tail_complete": false
+      },
+      "quarters": [
+        {
+          "quarter": 1,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.706901431901432,
+              "mean_team_return": 0.706901431901432
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.7884920634920635,
+              "mean_team_return": 0.7884920634920635
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.5954081632653061,
+              "mean_team_return": 0.5954081632653061
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.7712388801674516,
+              "mean_team_return": 0.7712388801674515
+            }
+          },
+          "four_cell_mean": 0.7155101347065633
+        },
+        {
+          "quarter": 2,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.688034188034188,
+              "mean_team_return": 0.6880341880341879
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.772172619047619,
+              "mean_team_return": 0.772172619047619
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.5933712121212121,
+              "mean_team_return": 0.5933712121212121
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.7610286538857968,
+              "mean_team_return": 0.7610286538857968
+            }
+          },
+          "four_cell_mean": 0.703651668272204
+        },
+        {
+          "quarter": 3,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.8351648351648352,
+              "mean_team_return": 0.8351648351648352
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.9181651681651681,
+              "mean_team_return": 0.9181651681651682
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7085446299732014,
+              "mean_team_return": 0.7085446299732013
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.7181812468577174,
+              "mean_team_return": 0.7181812468577176
+            }
+          },
+          "four_cell_mean": 0.7950139700402306
+        },
+        {
+          "quarter": 4,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.9079365079365079,
+              "mean_team_return": 0.9079365079365079
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.9380952380952381,
+              "mean_team_return": 0.9380952380952381
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7305611055611055,
+              "mean_team_return": 0.7305611055611055
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8450789406671759,
+              "mean_team_return": 0.8450789406671759
+            }
+          },
+          "four_cell_mean": 0.8554179480650068
+        }
+      ],
+      "Q4_minus_Q3_pp": {
+        "n8_M4": 7.2771672771672735,
+        "n8_M8": 1.993006993006996,
+        "n20_M4": 2.2016475587904094,
+        "n20_M8": 12.689769380945847
+      },
+      "convergence": "not established; descriptive fixed windows only, no formal convergence/stationarity criterion"
+    },
+    "flat_s3": {
+      "seed": 3,
+      "method": "flat",
+      "slots": 32000,
+      "complete_episodes": 126,
+      "incomplete_tail_episodes": [
+        {
+          "episode": 126,
+          "cell": "n20_M4",
+          "end_env_step": 32000,
+          "slots": 162,
+          "complete": false,
+          "dag_first_placements": 33,
+          "admitted": 2,
+          "success": 0,
+          "team_return": 0.0
+        }
+      ],
+      "updates": 160,
+      "loop_seconds": 1009.9850852000527,
+      "exposure": {
+        "total_slots": 32000,
+        "cells": {
+          "n8_M4": {
+            "slots": 7450,
+            "completed_episodes": 32,
+            "started_episodes": 32,
+            "dag_first_placements": 2596
+          },
+          "n8_M8": {
+            "slots": 6952,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 2536
+          },
+          "n20_M4": {
+            "slots": 9076,
+            "completed_episodes": 31,
+            "started_episodes": 32,
+            "dag_first_placements": 5733
+          },
+          "n20_M8": {
+            "slots": 8522,
+            "completed_episodes": 32,
+            "started_episodes": 32,
+            "dag_first_placements": 6300
+          }
+        },
+        "tail_complete": false
+      },
+      "quarters": [
+        {
+          "quarter": 1,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.7791895604395604,
+              "mean_team_return": 0.7791895604395604
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.769970134032634,
+              "mean_team_return": 0.7699701340326341
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.6829184704184704,
+              "mean_team_return": 0.6829184704184704
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8087797619047619,
+              "mean_team_return": 0.8087797619047619
+            }
+          },
+          "four_cell_mean": 0.7602144816988567
+        },
+        {
+          "quarter": 2,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.741504329004329,
+              "mean_team_return": 0.741504329004329
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8585081585081585,
+              "mean_team_return": 0.8585081585081585
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.7958198051948052,
+              "mean_team_return": 0.7958198051948052
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8339646464646465,
+              "mean_team_return": 0.8339646464646464
+            }
+          },
+          "four_cell_mean": 0.8074492347929848
+        },
+        {
+          "quarter": 3,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.7204897533022533,
+              "mean_team_return": 0.7204897533022534
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.7602678571428572,
+              "mean_team_return": 0.7602678571428572
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.6983975089238247,
+              "mean_team_return": 0.6983975089238247
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8104166666666667,
+              "mean_team_return": 0.8104166666666666
+            }
+          },
+          "four_cell_mean": 0.7473929465089004
+        },
+        {
+          "quarter": 4,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8513658216783216,
+              "mean_team_return": 0.8513658216783216
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8369743351886209,
+              "mean_team_return": 0.8369743351886209
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.80007215007215,
+              "mean_team_return": 0.8000721500721502
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8737373737373737,
+              "mean_team_return": 0.8737373737373738
+            }
+          },
+          "four_cell_mean": 0.8405374201691166
+        }
+      ],
+      "Q4_minus_Q3_pp": {
+        "n8_M4": 13.087606837606835,
+        "n8_M8": 7.670647804576369,
+        "n20_M4": 10.167464114832537,
+        "n20_M8": 6.332070707070702
+      },
+      "convergence": "not established; descriptive fixed windows only, no formal convergence/stationarity criterion"
+    },
+    "flat_s4": {
+      "seed": 4,
+      "method": "flat",
+      "slots": 32000,
+      "complete_episodes": 113,
+      "incomplete_tail_episodes": [
+        {
+          "episode": 113,
+          "cell": "n8_M4",
+          "end_env_step": 32000,
+          "slots": 234,
+          "complete": false,
+          "dag_first_placements": 56,
+          "admitted": 7,
+          "success": 5,
+          "team_return": 0.7142857142857142
+        }
+      ],
+      "updates": 160,
+      "loop_seconds": 1003.4591624001041,
+      "exposure": {
+        "total_slots": 32000,
+        "cells": {
+          "n8_M4": {
+            "slots": 6948,
+            "completed_episodes": 28,
+            "started_episodes": 29,
+            "dag_first_placements": 2206
+          },
+          "n8_M8": {
+            "slots": 6445,
+            "completed_episodes": 28,
+            "started_episodes": 28,
+            "dag_first_placements": 2194
+          },
+          "n20_M4": {
+            "slots": 10167,
+            "completed_episodes": 29,
+            "started_episodes": 29,
+            "dag_first_placements": 6532
+          },
+          "n20_M8": {
+            "slots": 8440,
+            "completed_episodes": 28,
+            "started_episodes": 28,
+            "dag_first_placements": 5827
+          }
+        },
+        "tail_complete": false
+      },
+      "quarters": [
+        {
+          "quarter": 1,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.8441697191697192,
+              "mean_team_return": 0.8441697191697192
+            },
+            "n8_M8": {
+              "episodes": 6,
+              "macro_WSR": 0.9039661319073083,
+              "mean_team_return": 0.9039661319073085
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.48993473846415025,
+              "mean_team_return": 0.48993473846415025
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.5201986505557934,
+              "mean_team_return": 0.5201986505557935
+            }
+          },
+          "four_cell_mean": 0.6895673100242428
+        },
+        {
+          "quarter": 2,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.9132653061224489,
+              "mean_team_return": 0.9132653061224489
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.862419178044178,
+              "mean_team_return": 0.8624191780441781
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.5478569049997621,
+              "mean_team_return": 0.5478569049997621
+            },
+            "n20_M8": {
+              "episodes": 6,
+              "macro_WSR": 0.7748316498316499,
+              "mean_team_return": 0.7748316498316499
+            }
+          },
+          "four_cell_mean": 0.7745932597495098
+        },
+        {
+          "quarter": 3,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7591836734693878,
+              "mean_team_return": 0.7591836734693878
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8452880452880454,
+              "mean_team_return": 0.8452880452880454
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.5218677156177156,
+              "mean_team_return": 0.5218677156177156
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8777146464646465,
+              "mean_team_return": 0.8777146464646465
+            }
+          },
+          "four_cell_mean": 0.7510135202099488
+        },
+        {
+          "quarter": 4,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7201814058956916,
+              "mean_team_return": 0.7201814058956916
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8707482993197279,
+              "mean_team_return": 0.8707482993197279
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.5475197734596231,
+              "mean_team_return": 0.5475197734596231
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8892135642135642,
+              "mean_team_return": 0.8892135642135642
+            }
+          },
+          "four_cell_mean": 0.7569157607221517
+        }
+      ],
+      "Q4_minus_Q3_pp": {
+        "n8_M4": -3.900226757369618,
+        "n8_M8": 2.5460254031682505,
+        "n20_M4": 2.5652057841907494,
+        "n20_M8": 1.1498917748917759
+      },
+      "convergence": "not established; descriptive fixed windows only, no formal convergence/stationarity criterion"
+    },
+    "madqn_s1": {
+      "seed": 1,
+      "method": "madqn",
+      "slots": 32000,
+      "complete_episodes": 122,
+      "incomplete_tail_episodes": [
+        {
+          "episode": 122,
+          "cell": "n8_M8",
+          "end_env_step": 32000,
+          "slots": 73,
+          "complete": false,
+          "dag_first_placements": 31,
+          "admitted": 4,
+          "success": 0,
+          "team_return": 0.0
+        }
+      ],
+      "updates": 31745,
+      "loop_seconds": 322.92199999978766,
+      "exposure": {
+        "total_slots": 32000,
+        "cells": {
+          "n8_M4": {
+            "slots": 7075,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 2302
+          },
+          "n8_M8": {
+            "slots": 6872,
+            "completed_episodes": 30,
+            "started_episodes": 31,
+            "dag_first_placements": 2233
+          },
+          "n20_M4": {
+            "slots": 9503,
+            "completed_episodes": 30,
+            "started_episodes": 30,
+            "dag_first_placements": 6053
+          },
+          "n20_M8": {
+            "slots": 8550,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 6207
+          }
+        },
+        "tail_complete": false
+      },
+      "quarters": [
+        {
+          "quarter": 1,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7978271728271729,
+              "mean_team_return": 0.7978271728271729
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.7896825396825397,
+              "mean_team_return": 0.7896825396825398
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.5612244897959183,
+              "mean_team_return": 0.5612244897959183
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.6970675158175158,
+              "mean_team_return": 0.6970675158175158
+            }
+          },
+          "four_cell_mean": 0.7114504295307866
+        },
+        {
+          "quarter": 2,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.8167974882260597,
+              "mean_team_return": 0.8167974882260596
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8286019536019535,
+              "mean_team_return": 0.8286019536019537
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.5666208791208791,
+              "mean_team_return": 0.5666208791208791
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.9075037707390649,
+              "mean_team_return": 0.9075037707390649
+            }
+          },
+          "four_cell_mean": 0.7798810229219892
+        },
+        {
+          "quarter": 3,
+          "cells": {
+            "n8_M4": {
+              "episodes": 9,
+              "macro_WSR": 0.8569103735770403,
+              "mean_team_return": 0.8569103735770403
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.9201762523191095,
+              "mean_team_return": 0.9201762523191094
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.6551543694400838,
+              "mean_team_return": 0.6551543694400837
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.9278846153846154,
+              "mean_team_return": 0.9278846153846154
+            }
+          },
+          "four_cell_mean": 0.8400314026802123
+        },
+        {
+          "quarter": 4,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8819444444444444,
+              "mean_team_return": 0.8819444444444444
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8858724608724609,
+              "mean_team_return": 0.8858724608724609
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8559185606060606,
+              "mean_team_return": 0.8559185606060606
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.946969696969697,
+              "mean_team_return": 0.9469696969696971
+            }
+          },
+          "four_cell_mean": 0.8926762907231658
+        }
+      ],
+      "Q4_minus_Q3_pp": {
+        "n8_M4": 2.503407086740417,
+        "n8_M8": -3.4303791446648635,
+        "n20_M4": 20.076419116597688,
+        "n20_M8": 1.9085081585081598
+      },
+      "convergence": "not established; descriptive fixed windows only, no formal convergence/stationarity criterion"
+    },
+    "madqn_s2": {
+      "seed": 2,
+      "method": "madqn",
+      "slots": 32000,
+      "complete_episodes": 123,
+      "incomplete_tail_episodes": [
+        {
+          "episode": 123,
+          "cell": "n20_M8",
+          "end_env_step": 32000,
+          "slots": 94,
+          "complete": false,
+          "dag_first_placements": 57,
+          "admitted": 3,
+          "success": 0,
+          "team_return": 0.0
+        }
+      ],
+      "updates": 31745,
+      "loop_seconds": 323.8589999997057,
+      "exposure": {
+        "total_slots": 32000,
+        "cells": {
+          "n8_M4": {
+            "slots": 7159,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 2392
+          },
+          "n8_M8": {
+            "slots": 6967,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 2496
+          },
+          "n20_M4": {
+            "slots": 9478,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 6679
+          },
+          "n20_M8": {
+            "slots": 8396,
+            "completed_episodes": 30,
+            "started_episodes": 31,
+            "dag_first_placements": 6017
+          }
+        },
+        "tail_complete": false
+      },
+      "quarters": [
+        {
+          "quarter": 1,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7905110762253619,
+              "mean_team_return": 0.7905110762253619
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.9145521145521146,
+              "mean_team_return": 0.9145521145521146
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.6910686535686535,
+              "mean_team_return": 0.6910686535686534
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.733044733044733,
+              "mean_team_return": 0.733044733044733
+            }
+          },
+          "four_cell_mean": 0.7822941443477158
+        },
+        {
+          "quarter": 2,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8627664002664003,
+              "mean_team_return": 0.8627664002664003
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.90625,
+              "mean_team_return": 0.9062500000000001
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.6134611420325706,
+              "mean_team_return": 0.6134611420325706
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.809981684981685,
+              "mean_team_return": 0.8099816849816849
+            }
+          },
+          "four_cell_mean": 0.798114806820164
+        },
+        {
+          "quarter": 3,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8306277056277056,
+              "mean_team_return": 0.8306277056277056
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8297619047619048,
+              "mean_team_return": 0.8297619047619047
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7882141667855954,
+              "mean_team_return": 0.7882141667855954
+            },
+            "n20_M8": {
+              "episodes": 9,
+              "macro_WSR": 0.8869047619047619,
+              "mean_team_return": 0.8869047619047619
+            }
+          },
+          "four_cell_mean": 0.8338771347699919
+        },
+        {
+          "quarter": 4,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8737554112554112,
+              "mean_team_return": 0.8737554112554112
+            },
+            "n8_M8": {
+              "episodes": 9,
+              "macro_WSR": 0.8889029180695848,
+              "mean_team_return": 0.8889029180695848
+            },
+            "n20_M4": {
+              "episodes": 9,
+              "macro_WSR": 0.8688131313131313,
+              "mean_team_return": 0.8688131313131313
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8799973835688122,
+              "mean_team_return": 0.8799973835688121
+            }
+          },
+          "four_cell_mean": 0.8778672110517349
+        }
+      ],
+      "Q4_minus_Q3_pp": {
+        "n8_M4": 4.312770562770563,
+        "n8_M8": 5.914101330767996,
+        "n20_M4": 8.05989645275359,
+        "n20_M8": -0.6907378335949677
+      },
+      "convergence": "not established; descriptive fixed windows only, no formal convergence/stationarity criterion"
+    },
+    "madqn_s3": {
+      "seed": 3,
+      "method": "madqn",
+      "slots": 32000,
+      "complete_episodes": 122,
+      "incomplete_tail_episodes": [
+        {
+          "episode": 122,
+          "cell": "n20_M4",
+          "end_env_step": 32000,
+          "slots": 155,
+          "complete": false,
+          "dag_first_placements": 101,
+          "admitted": 7,
+          "success": 0,
+          "team_return": 0.0
+        }
+      ],
+      "updates": 31745,
+      "loop_seconds": 326.2960000000894,
+      "exposure": {
+        "total_slots": 32000,
+        "cells": {
+          "n8_M4": {
+            "slots": 7212,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 2582
+          },
+          "n8_M8": {
+            "slots": 6706,
+            "completed_episodes": 30,
+            "started_episodes": 30,
+            "dag_first_placements": 2401
+          },
+          "n20_M4": {
+            "slots": 9399,
+            "completed_episodes": 30,
+            "started_episodes": 31,
+            "dag_first_placements": 5923
+          },
+          "n20_M8": {
+            "slots": 8683,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 6320
+          }
+        },
+        "tail_complete": false
+      },
+      "quarters": [
+        {
+          "quarter": 1,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.8536265321979608,
+              "mean_team_return": 0.8536265321979608
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8589466089466089,
+              "mean_team_return": 0.858946608946609
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.4663574520717378,
+              "mean_team_return": 0.46635745207173773
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.7355822748679892,
+              "mean_team_return": 0.7355822748679891
+            }
+          },
+          "four_cell_mean": 0.7286282170210742
+        },
+        {
+          "quarter": 2,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.8334879406307978,
+              "mean_team_return": 0.8334879406307978
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8857371794871796,
+              "mean_team_return": 0.8857371794871794
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.6213598901098901,
+              "mean_team_return": 0.62135989010989
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8727272727272727,
+              "mean_team_return": 0.8727272727272727
+            }
+          },
+          "four_cell_mean": 0.8033280707387851
+        },
+        {
+          "quarter": 3,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8597817113442113,
+              "mean_team_return": 0.8597817113442114
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8945082695082694,
+              "mean_team_return": 0.8945082695082696
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7023191094619666,
+              "mean_team_return": 0.7023191094619666
+            },
+            "n20_M8": {
+              "episodes": 9,
+              "macro_WSR": 0.9026374859708193,
+              "mean_team_return": 0.9026374859708194
+            }
+          },
+          "four_cell_mean": 0.8398116440713167
+        },
+        {
+          "quarter": 4,
+          "cells": {
+            "n8_M4": {
+              "episodes": 9,
+              "macro_WSR": 0.8293891293891293,
+              "mean_team_return": 0.8293891293891295
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8803684163059163,
+              "mean_team_return": 0.8803684163059163
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8734702797202798,
+              "mean_team_return": 0.8734702797202798
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.9537684537684538,
+              "mean_team_return": 0.9537684537684538
+            }
+          },
+          "four_cell_mean": 0.8842490697959449
+        }
+      ],
+      "Q4_minus_Q3_pp": {
+        "n8_M4": -3.0392581955081988,
+        "n8_M8": -1.4139853202353114,
+        "n20_M4": 17.115117025831317,
+        "n20_M8": 5.113096779763449
+      },
+      "convergence": "not established; descriptive fixed windows only, no formal convergence/stationarity criterion"
+    },
+    "madqn_s4": {
+      "seed": 4,
+      "method": "madqn",
+      "slots": 32000,
+      "complete_episodes": 124,
+      "incomplete_tail_episodes": [
+        {
+          "episode": 124,
+          "cell": "n8_M4",
+          "end_env_step": 32000,
+          "slots": 1,
+          "complete": false,
+          "dag_first_placements": 0,
+          "admitted": 0,
+          "success": 0,
+          "team_return": 0.0
+        }
+      ],
+      "updates": 31745,
+      "loop_seconds": 326.10900000017136,
+      "exposure": {
+        "total_slots": 32000,
+        "cells": {
+          "n8_M4": {
+            "slots": 6838,
+            "completed_episodes": 31,
+            "started_episodes": 32,
+            "dag_first_placements": 2150
+          },
+          "n8_M8": {
+            "slots": 6753,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 2258
+          },
+          "n20_M4": {
+            "slots": 9613,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 6654
+          },
+          "n20_M8": {
+            "slots": 8796,
+            "completed_episodes": 31,
+            "started_episodes": 31,
+            "dag_first_placements": 6625
+          }
+        },
+        "tail_complete": false
+      },
+      "quarters": [
+        {
+          "quarter": 1,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8517361111111111,
+              "mean_team_return": 0.8517361111111111
+            },
+            "n8_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.8392290249433106,
+              "mean_team_return": 0.8392290249433106
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.6059332824038706,
+              "mean_team_return": 0.6059332824038707
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.7189239332096474,
+              "mean_team_return": 0.7189239332096475
+            }
+          },
+          "four_cell_mean": 0.7539555879169849
+        },
+        {
+          "quarter": 2,
+          "cells": {
+            "n8_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.7569303712160855,
+              "mean_team_return": 0.7569303712160855
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.8579319985569985,
+              "mean_team_return": 0.8579319985569985
+            },
+            "n20_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.6878246753246753,
+              "mean_team_return": 0.6878246753246754
+            },
+            "n20_M8": {
+              "episodes": 7,
+              "macro_WSR": 0.7373015873015873,
+              "mean_team_return": 0.7373015873015872
+            }
+          },
+          "four_cell_mean": 0.7599971580998367
+        },
+        {
+          "quarter": 3,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.771875,
+              "mean_team_return": 0.7718750000000001
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.9605113636363636,
+              "mean_team_return": 0.9605113636363637
+            },
+            "n20_M4": {
+              "episodes": 7,
+              "macro_WSR": 0.6624831309041835,
+              "mean_team_return": 0.6624831309041835
+            },
+            "n20_M8": {
+              "episodes": 9,
+              "macro_WSR": 0.937962962962963,
+              "mean_team_return": 0.937962962962963
+            }
+          },
+          "four_cell_mean": 0.8332081143758775
+        },
+        {
+          "quarter": 4,
+          "cells": {
+            "n8_M4": {
+              "episodes": 8,
+              "macro_WSR": 0.8381448412698412,
+              "mean_team_return": 0.8381448412698412
+            },
+            "n8_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.9276442307692307,
+              "mean_team_return": 0.9276442307692307
+            },
+            "n20_M4": {
+              "episodes": 9,
+              "macro_WSR": 0.8307895807895808,
+              "mean_team_return": 0.8307895807895808
+            },
+            "n20_M8": {
+              "episodes": 8,
+              "macro_WSR": 0.9325757575757576,
+              "mean_team_return": 0.9325757575757576
+            }
+          },
+          "four_cell_mean": 0.8822886026011025
+        }
+      ],
+      "Q4_minus_Q3_pp": {
+        "n8_M4": 6.626984126984126,
+        "n8_M8": -3.286713286713283,
+        "n20_M4": 16.830644988539724,
+        "n20_M8": -0.5387205387205385
+      },
+      "convergence": "not established; descriptive fixed windows only, no formal convergence/stationarity criterion"
+    }
+  },
+  "source_sha256": {
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\episodes.jsonl": "1e4580be649661aaea5c6428d82b50c90d502cc61507e4dd64caab9b6886c5e2",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\training.jsonl": "2da98afa5ebe82b89d73a24939365463beaff2962312f516153ff06ea13f39ea",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\exposure.json": "151784f6e662a6423870f740596bf2439e34f4b4e47f947c7b3426701449b156",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\complete.json": "996c477ffda249102c8f9c989a08871e816293c9f7844e605647133b8490f77d",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s1\\manifest.json": "57b4beb15b797991fb448a1cae6746412deb2b59a35685739c5244722c38fd15",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\episodes.jsonl": "15e4dbad490aa153ddc5a9cee554005230266000e25d42cfa0bde0292c47c95a",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\training.jsonl": "121cd7b14684f69db4155b7f849972979f2205b7528bd4ee10406baf13a46254",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\exposure.json": "dc571d5953d5e5703899bb20fc2a8bd41128929314e6294b768cf14acb2b7b7d",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\complete.json": "b92e1402453126a6f34574aee9f32dc48f58c97563eb3e14966a238e9a41f77a",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s2\\manifest.json": "d00de2d86ca1309a52edc5a5e74c5bb7eab3eb3494dfe6ae787ef1d7f5a0ca52",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\episodes.jsonl": "af1da3cc5295caaa349165f0ffb0b35adf8f3aa87812ee44abc9755f30755e1d",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\training.jsonl": "6bd2f79439ebe362cb473b368436de4ca37f46ee75a134229c108b6cdd4066f2",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\exposure.json": "4e53cd2b6b1b1da1de2509d8a593da397bb08afe9ee2e157742fa81c2814793d",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\complete.json": "57eb93e96ae6ff50e7313217d8a60d136b2184cd04792db6acbc39adbbcf27b8",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s3\\manifest.json": "9c64f4173545cc12c06916b19f8880c9069286c4be4c9b219c37828764805e8b",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\episodes.jsonl": "5c04b2ca5061ffc1bb1e701e152fb11033c685b3077ee6089eee0a8cad3f4d5b",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\training.jsonl": "1802c74b95d8823e1cfb46a03191940da75e9a6cf0d9deac439ec28e438c910a",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\exposure.json": "bc8ba3220c4bac5209725508cfde5fd31586a2647375098f74745dcd945431b2",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\complete.json": "ed6f3433e33a6a4ee6edab33b64b1962fbffe895c1f6510e2cc2b4c0c39d5bb1",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\flat_s4\\manifest.json": "38b4fe14af4a3becfcc0fc81274a3526b67bd2db169f8a6221f02237538af404",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s1\\episodes.jsonl": "0439a4f97731d9ae8ea5990053f5910116015abe1a9893cf798f9ab5e4e868e5",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s1\\q_updates.jsonl": "ab1adaa5af0d209d8835be776cce9eee8b748e6c3a98c58821c86dca71e841ad",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s1\\exposure.json": "993715615a27902bef2648a8d2c071f21cf743a33ea55b9e102863372b59933e",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s1\\complete.json": "db4e791b54fd54d031a5997ab7d17aec33899423dddb77252d92767d9ff2ccb6",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s1\\manifest.json": "681259ca9ba1c78f02b1d6b1e9a6798dcb68984ae03c42060da5d99539ba25b2",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s2\\episodes.jsonl": "334db77e6d3bda24808a0a09ea53d3bdbc2dc61038c458097885a3938ac077c9",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s2\\q_updates.jsonl": "ee812732643f7faf1cd650d14b64bda916f8aa5c8ec1fa384091e853c5a726e5",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s2\\exposure.json": "247cd987b78438dabbcbd6a277db65d89e65a6a10731ef24fad59666d42b7885",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s2\\complete.json": "b38cf4bd7c56691078f89ebdbd56916bbbe631e77fd0bc73bfbf56d23ea8e70d",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s2\\manifest.json": "297df0d1aa68cbdc9226d85d3aac3f459efe7bb23fcc52c3a71cfb2fcf8f926e",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s3\\episodes.jsonl": "03d289fa19047f38eace7ecfc313015402c6a03f5d8c27cdd718da7a4e466aed",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s3\\q_updates.jsonl": "fd4738ff40e75c4f4bb000566a56c6009c8d22dd65e7db31365f41522e2413d3",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s3\\exposure.json": "6c431c109bfd4f04d7c35446aec9b77be07c2116a67859f1c37d205f2e306fbe",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s3\\complete.json": "84885e8080a0e10e54432043a14318889fb3b5eef73ad5f132e45bbfc49e735d",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s3\\manifest.json": "bb7d5043b9511396276749c648f1de6405d20d79dc56d8825f23dff22f738457",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s4\\episodes.jsonl": "29c4b19785a220f24004c09ccf604c33d11f554fce6dd7f54e08be18da9611e7",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s4\\q_updates.jsonl": "fb1dc05eeb08ebe6a050a43b96759812cb4147a50161e0bfd9694b49c6baaa09",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s4\\exposure.json": "1c5f0e584650948996c579ca5000346ba04141b5ddf54db6d342811959fbfbc1",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s4\\complete.json": "ea266c6dd40e1f1087c13e6e3ff313d06be8732f4a3ed72e41502fd2f736bee7",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\training\\madqn_s4\\manifest.json": "f6c4994d94bf238e7355227a3a95abba914c4a71bfdf135a5b8d95bffdba90f8"
+  },
+  "selection": "fixed32000 independent of curves",
+  "curve_definition": "4000-slot windows; completed episodes assigned by ending slot; four-cell macro WSR; 4 seeds displayed separately",
+  "tails": "all retained in raw episodes/exposure; incomplete episodes omitted only from completed-episode WSR curve",
+  "limitations": "nonstationary policies/training inputs; loss is not performance; no convergence proof"
+}

@@ -1,0 +1,9 @@
+{
+  "counts": {},
+  "n_workflow_id_disagree": 0,
+  "n_eval_not_in_trace": 0,
+  "n_admission_gap_episodes": 0,
+  "n_class_overlap": 0,
+  "class_overlap": [],
+  "admission_gaps": []
+}

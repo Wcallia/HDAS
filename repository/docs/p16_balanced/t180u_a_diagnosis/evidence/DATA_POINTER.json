@@ -1,0 +1,9 @@
+{
+  "raw_full_tables": "D:\\hdas_t164u\\t180u_diagnosis",
+  "matched_workflows_jsonl": "D:\\hdas_t164u\\t180u_diagnosis\\matched_workflows.jsonl",
+  "cross_seed_workflows_jsonl": "D:\\hdas_t164u\\t180u_diagnosis\\cross_seed_workflows.jsonl",
+  "divergence_by_episode_jsonl": "D:\\hdas_t164u\\t180u_diagnosis\\divergence_by_episode.jsonl",
+  "official_original_out": "D:\\hdas_t164u\\p16_a_independent_26001_20261120",
+  "official_attempt2": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2",
+  "note": "Large raw eval artifacts remain on D:; this folder holds compact audit tables and hashes, not a second copy of all actions/exo logs."
+}

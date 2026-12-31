@@ -1,0 +1,212 @@
+{
+  "started_asia_shanghai": "2026-11-21 10:35:31",
+  "wsr_mismatches_vs_t178_per_episode": 0,
+  "wsr_mismatch_examples": [],
+  "n_class_overlap": 0,
+  "n_identity_issues": 0,
+  "n_identity_workflow_id_disagree": 0,
+  "n_eval_not_in_trace": 0,
+  "n_admission_gaps_episodes": 0,
+  "n_episode_rows": 6400,
+  "A_composite_ours": {
+    "fraction": "9852984773696153/14906173201920000",
+    "float": 0.6610002876141968
+  },
+  "A_composite_t178": "9852984773696153/14906173201920000",
+  "heft_composite_ours": {
+    "fraction": "1239195315192451/1863271650240000",
+    "float": 0.6650642245497781
+  },
+  "mean_d_heft_ours": {
+    "fraction": "-1346172174299/331248293376000",
+    "float": -0.004063936935581309
+  },
+  "t178_heft_mean": "-1346172174299/331248293376000",
+  "t178_verdict": "FAIL",
+  "ours_verdict_object": {
+    "status": "FAIL",
+    "reasons": [
+      "A_composite_not_strictly_greater_than_every_baseline",
+      "holm_adjusted_p_not_all_le_0.05"
+    ],
+    "comparisons": {
+      "heft": {
+        "A_minus_baseline": "-1346172174299/331248293376000",
+        "A_strictly_greater": false,
+        "A": "9852984773696153/14906173201920000",
+        "baseline": "1239195315192451/1863271650240000"
+      },
+      "cloud_greedy": {
+        "A_minus_baseline": "4548865934425577/14906173201920000",
+        "A_strictly_greater": true,
+        "A": "9852984773696153/14906173201920000",
+        "baseline": "500011202797/1405182240000"
+      },
+      "flat_s1": {
+        "A_minus_baseline": "2249626848618089/14906173201920000",
+        "A_strictly_greater": true,
+        "A": "9852984773696153/14906173201920000",
+        "baseline": "52801096701931/103515091680000"
+      },
+      "madqn_s1": {
+        "A_minus_baseline": "41127885899599/171335324160000",
+        "A_strictly_greater": true,
+        "A": "9852984773696153/14906173201920000",
+        "baseline": "19608933438847/46581791256000"
+      }
+    },
+    "tests": {
+      "heft": {
+        "n": 200,
+        "mean": "-1346172174299/331248293376000",
+        "mean_float": -0.004063936935581309,
+        "variance": "19468925612742990688854635039/8843321181120390214649118720000",
+        "t_statistic": -1.2248944422402281,
+        "df": 199,
+        "p_one_sided": 0.8889685474594413,
+        "p_one_sided_sci": "0.8889685474594413",
+        "p_logsf": -0.1176934237797761,
+        "p_log10": -0.05111360450385771,
+        "p_underflow": false,
+        "ci95_low": -0.01060646562962913,
+        "ci95_high": 0.0024785917584665123,
+        "zero_variance": false,
+        "assessable": true,
+        "note": "two_sided_95pct_t_interval_is_itemwise_not_simultaneous; upper_tail=scipy.stats.t.sf",
+        "p_raw": 0.8889685474594413,
+        "p_raw_sci": "0.8889685474594413",
+        "p_holm": 0.8889685474594413,
+        "p_holm_underflow": false,
+        "p_holm_sci": "0.8889685474594413"
+      },
+      "cloud_greedy": {
+        "n": 200,
+        "mean": "4548865934425577/14906173201920000",
+        "mean_float": 0.305166582516273,
+        "variance": "19018864419716850529334609699/7623552742345163978145792000000",
+        "t_statistic": 86.40490267949735,
+        "df": 199,
+        "p_one_sided": 4.837274820460511e-160,
+        "p_one_sided_sci": "4.837274820460511e-160",
+        "p_logsf": -366.83726337051684,
+        "p_log10": -159.31539923830533,
+        "p_underflow": false,
+        "ci95_low": 0.29820198651746305,
+        "ci95_high": 0.31213117851508293,
+        "zero_variance": false,
+        "assessable": true,
+        "note": "two_sided_95pct_t_interval_is_itemwise_not_simultaneous; upper_tail=scipy.stats.t.sf",
+        "p_raw": 4.837274820460511e-160,
+        "p_raw_sci": "4.837274820460511e-160",
+        "p_holm": 1.9349099281842044e-159,
+        "p_holm_underflow": false,
+        "p_holm_sci": "1.934909928184204e-159"
+      },
+      "flat_s1": {
+        "n": 200,
+        "mean": "2249626848618089/14906173201920000",
+        "mean_float": 0.1509191405563652,
+        "variance": "44494410849083913146995612451/7623552742345163978145792000000",
+        "t_statistic": 27.93735558296172,
+        "df": 199,
+        "p_one_sided": 4.2739329388643465e-71,
+        "p_one_sided_sci": "4.273932938864347e-71",
+        "p_logsf": -162.03100713628902,
+        "p_log10": -70.36917229651674,
+        "p_underflow": false,
+        "ci95_low": 0.14026652220138672,
+        "ci95_high": 0.1615717589113437,
+        "zero_variance": false,
+        "assessable": true,
+        "note": "two_sided_95pct_t_interval_is_itemwise_not_simultaneous; upper_tail=scipy.stats.t.sf",
+        "p_raw": 4.2739329388643465e-71,
+        "p_raw_sci": "4.273932938864347e-71",
+        "p_holm": 8.547865877728693e-71,
+        "p_holm_underflow": false,
+        "p_holm_sci": "8.547865877728693e-71"
+      },
+      "madqn_s1": {
+        "n": 200,
+        "mean": "41127885899599/171335324160000",
+        "mean_float": 0.240043237442339,
+        "variance": "129893403715091540874948260959/24564781058667750596247552000000",
+        "t_statistic": 46.6839261667477,
+        "df": 199,
+        "p_one_sided": 1.842677792276381e-109,
+        "p_one_sided_sci": "1.842677792276381e-109",
+        "p_logsf": -250.37055530079533,
+        "p_log10": -108.73455059818836,
+        "p_underflow": false,
+        "ci95_low": 0.22990366967577022,
+        "ci95_high": 0.2501828052089078,
+        "zero_variance": false,
+        "assessable": true,
+        "note": "two_sided_95pct_t_interval_is_itemwise_not_simultaneous; upper_tail=scipy.stats.t.sf",
+        "p_raw": 1.842677792276381e-109,
+        "p_raw_sci": "1.842677792276381e-109",
+        "p_holm": 5.528033376829143e-109,
+        "p_holm_underflow": false,
+        "p_holm_sci": "5.528033376829143e-109"
+      }
+    }
+  },
+  "heft_ttest": {
+    "t": -1.2248944422402281,
+    "p_one_sided": 0.8889685474594413,
+    "p_one_sided_sci": "0.8889685474594413",
+    "mean": "-1346172174299/331248293376000",
+    "df": 199,
+    "ci95_low": -0.01060646562962913,
+    "ci95_high": 0.0024785917584665123
+  },
+  "scene_meta": {
+    "C0": {
+      "deadline_slack_top_level": 10.0,
+      "dag_num_tasks": 8,
+      "dag_ratio": 10.0,
+      "episode_length": 200,
+      "arrival_horizon": 200,
+      "reference_frequency": 10000000000.0,
+      "slot_time": 0.05,
+      "preset": "settingC",
+      "env_flags": "--cloud_freq 20 --cloud_max_concurrency 4 --cloud_backhaul_mbps 50 --assign_before_decision --cdc_count_cloud_transfer --cloud_requires_edge_uplink --fix_cloud_load_obs --fix_edge_queue --deadline_slack 10 --cloud_max_concurrency 2",
+      "note": "trace env_flags still contain base preset --deadline_slack 10; actual generated deadlines follow top-level deadline_slack (3.0 on slack3/stress). Diagnosis uses workflow deadline values and the top-level field, not the un-overlaid flag string."
+    },
+    "slack3": {
+      "deadline_slack_top_level": 3.0,
+      "dag_num_tasks": 8,
+      "dag_ratio": 10.0,
+      "episode_length": 200,
+      "arrival_horizon": 200,
+      "reference_frequency": 10000000000.0,
+      "slot_time": 0.05,
+      "preset": "settingC",
+      "env_flags": "--cloud_freq 20 --cloud_max_concurrency 4 --cloud_backhaul_mbps 50 --assign_before_decision --cdc_count_cloud_transfer --cloud_requires_edge_uplink --fix_cloud_load_obs --fix_edge_queue --deadline_slack 10 --cloud_max_concurrency 2",
+      "note": "trace env_flags still contain base preset --deadline_slack 10; actual generated deadlines follow top-level deadline_slack (3.0 on slack3/stress). Diagnosis uses workflow deadline values and the top-level field, not the un-overlaid flag string."
+    },
+    "ratio20": {
+      "deadline_slack_top_level": 10.0,
+      "dag_num_tasks": 8,
+      "dag_ratio": 20.0,
+      "episode_length": 200,
+      "arrival_horizon": 200,
+      "reference_frequency": 10000000000.0,
+      "slot_time": 0.05,
+      "preset": "settingC",
+      "env_flags": "--cloud_freq 20 --cloud_max_concurrency 4 --cloud_backhaul_mbps 50 --assign_before_decision --cdc_count_cloud_transfer --cloud_requires_edge_uplink --fix_cloud_load_obs --fix_edge_queue --deadline_slack 10 --cloud_max_concurrency 2",
+      "note": "trace env_flags still contain base preset --deadline_slack 10; actual generated deadlines follow top-level deadline_slack (3.0 on slack3/stress). Diagnosis uses workflow deadline values and the top-level field, not the un-overlaid flag string."
+    },
+    "stress": {
+      "deadline_slack_top_level": 3.0,
+      "dag_num_tasks": 12,
+      "dag_ratio": 20.0,
+      "episode_length": 200,
+      "arrival_horizon": 200,
+      "reference_frequency": 10000000000.0,
+      "slot_time": 0.05,
+      "preset": "settingC",
+      "env_flags": "--cloud_freq 20 --cloud_max_concurrency 4 --cloud_backhaul_mbps 50 --assign_before_decision --cdc_count_cloud_transfer --cloud_requires_edge_uplink --fix_cloud_load_obs --fix_edge_queue --deadline_slack 10 --cloud_max_concurrency 2",
+      "note": "trace env_flags still contain base preset --deadline_slack 10; actual generated deadlines follow top-level deadline_slack (3.0 on slack3/stress). Diagnosis uses workflow deadline values and the top-level field, not the un-overlaid flag string."
+    }
+  }
+}

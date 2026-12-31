@@ -1,0 +1,1678 @@
+{
+  "audit_time_asia_shanghai": "2026-11-20 17:24:53",
+  "files": [
+    {
+      "rel": "driver.lock",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\driver.lock",
+      "bytes": 336,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "fc026d10ce580253b5d85cc77ac0333a4965bd73bd71e3bb0c39fd68db8acd7e"
+    },
+    {
+      "rel": "eval_status.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval_status.json",
+      "bytes": 1488,
+      "mtime_asia_shanghai": "2026-11-20 16:05:21",
+      "sha256": "684a09e9300dbd7dbfa2025c4097aa4b1500cc4e5997ebf003dc3ce4aa29bb3f"
+    },
+    {
+      "rel": "t168u_eval_launch.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\t168u_eval_launch.json",
+      "bytes": 234,
+      "mtime_asia_shanghai": "2026-11-20 14:17:22",
+      "sha256": "ad60c2e8c59ecdf35185d8d7365472b8113b97f7a52bf3018116ba0d69a70af7"
+    },
+    {
+      "rel": "preflight.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\preflight.json",
+      "bytes": 68157,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "d8d8b732373ac4c35d615d9d1201326e80e22dfd3051c0d6fa0190ee73b651df"
+    },
+    {
+      "rel": "preflight_models.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\preflight_models.json",
+      "bytes": 68155,
+      "mtime_asia_shanghai": "2026-11-20 11:10:39",
+      "sha256": "88ffe19506b85efd084b6531be2611a894558f5c205795a1d2c3ee55adf44805"
+    },
+    {
+      "rel": "trace_hashes.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\trace_hashes.json",
+      "bytes": 78040,
+      "mtime_asia_shanghai": "2026-11-20 11:10:59",
+      "sha256": "5a8484fefd44082e9f1cfc2659ee88ecc4cbda0e73bf0788c86ca5ce4c745dab"
+    },
+    {
+      "rel": "logs\\A_s1_C0.err",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s1_C0.err",
+      "bytes": 504,
+      "mtime_asia_shanghai": "2026-11-20 14:17:27",
+      "sha256": "1035b4878ee92ca967f7988ce7dbc240c0d39c664a3c7cf3dc304a5c5d3ed51a"
+    },
+    {
+      "rel": "logs\\A_s1_C0.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s1_C0.log",
+      "bytes": 63705,
+      "mtime_asia_shanghai": "2026-11-20 16:01:52",
+      "sha256": "389b79e690e97445ae1bc29e3cd16ee4dad8885c8b942ab7f51c5629914d78b2"
+    },
+    {
+      "rel": "logs\\A_s1_ratio20.err",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s1_ratio20.err",
+      "bytes": 504,
+      "mtime_asia_shanghai": "2026-11-20 14:17:27",
+      "sha256": "1035b4878ee92ca967f7988ce7dbc240c0d39c664a3c7cf3dc304a5c5d3ed51a"
+    },
+    {
+      "rel": "logs\\A_s1_ratio20.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s1_ratio20.log",
+      "bytes": 64465,
+      "mtime_asia_shanghai": "2026-11-20 16:15:38",
+      "sha256": "1a94c146982a63978c5fb2d6ac168cb568b41e5230bb893859d68ca9858758bd"
+    },
+    {
+      "rel": "logs\\A_s1_slack3.err",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s1_slack3.err",
+      "bytes": 504,
+      "mtime_asia_shanghai": "2026-11-20 14:17:27",
+      "sha256": "1035b4878ee92ca967f7988ce7dbc240c0d39c664a3c7cf3dc304a5c5d3ed51a"
+    },
+    {
+      "rel": "logs\\A_s1_slack3.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s1_slack3.log",
+      "bytes": 64928,
+      "mtime_asia_shanghai": "2026-11-20 15:32:03",
+      "sha256": "e42f6997dae022ad4bf320c88b5ccd6fe3135ab371ce4d56e7c53ca5a72eaad9"
+    },
+    {
+      "rel": "logs\\A_s1_stress.err",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s1_stress.err",
+      "bytes": 504,
+      "mtime_asia_shanghai": "2026-11-20 14:17:27",
+      "sha256": "1035b4878ee92ca967f7988ce7dbc240c0d39c664a3c7cf3dc304a5c5d3ed51a"
+    },
+    {
+      "rel": "logs\\A_s1_stress.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s1_stress.log",
+      "bytes": 65663,
+      "mtime_asia_shanghai": "2026-11-20 15:59:21",
+      "sha256": "04c096997c62a7b3f414b53fb75d53c50a0325f6c09780dbb3913ae1bca97786"
+    },
+    {
+      "rel": "logs\\A_s2_C0.err",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_C0.err",
+      "bytes": 2658,
+      "mtime_asia_shanghai": "2026-11-20 16:49:10",
+      "sha256": "0b13f6d4d78ac81418bae9b98625a8316319f0faa4c4cd9a4615bb32843f802e"
+    },
+    {
+      "rel": "logs\\A_s2_C0.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_C0.log",
+      "bytes": 847,
+      "mtime_asia_shanghai": "2026-11-20 15:32:08",
+      "sha256": "ab22978ac2bb9dbcd4823fae12994285902fabe1b03b184cd0d8bed2d0cceac9"
+    },
+    {
+      "rel": "logs\\A_s2_C0_FAIL.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_C0_FAIL.json",
+      "bytes": 3373,
+      "mtime_asia_shanghai": "2026-11-20 16:49:11",
+      "sha256": "9c6b35276c53f3be1265ef1925584f0711399aa20fa8b5d5288cdf7af9e1bdca"
+    },
+    {
+      "rel": "logs\\A_s2_ratio20.err",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_ratio20.err",
+      "bytes": 504,
+      "mtime_asia_shanghai": "2026-11-20 16:01:56",
+      "sha256": "1035b4878ee92ca967f7988ce7dbc240c0d39c664a3c7cf3dc304a5c5d3ed51a"
+    },
+    {
+      "rel": "logs\\A_s2_ratio20.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_ratio20.log",
+      "bytes": 847,
+      "mtime_asia_shanghai": "2026-11-20 16:01:56",
+      "sha256": "ab22978ac2bb9dbcd4823fae12994285902fabe1b03b184cd0d8bed2d0cceac9"
+    },
+    {
+      "rel": "logs\\A_s2_ratio20_FAIL.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_ratio20_FAIL.json",
+      "bytes": 2065,
+      "mtime_asia_shanghai": "2026-11-20 16:05:20",
+      "sha256": "25cecdb58f93a6c6405b096dfa0082ef49a1ec1d13d036bc5ff115d988cb5721"
+    },
+    {
+      "rel": "logs\\A_s2_slack3.err",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_slack3.err",
+      "bytes": 2658,
+      "mtime_asia_shanghai": "2026-11-20 16:49:10",
+      "sha256": "3e0bbf4a2e0c9de0aa68ece37c82c519608c253c9e64b74e1ca58ca30498255b"
+    },
+    {
+      "rel": "logs\\A_s2_slack3.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_slack3.log",
+      "bytes": 847,
+      "mtime_asia_shanghai": "2026-11-20 15:59:26",
+      "sha256": "ab22978ac2bb9dbcd4823fae12994285902fabe1b03b184cd0d8bed2d0cceac9"
+    },
+    {
+      "rel": "logs\\A_s2_slack3_FAIL.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_slack3_FAIL.json",
+      "bytes": 3381,
+      "mtime_asia_shanghai": "2026-11-20 16:49:11",
+      "sha256": "fc1c3c8da19674a83a73a703a29ea43eceeb6d6e4ca8d2ac0118e9c1219c101b"
+    },
+    {
+      "rel": "logs\\driver_generate.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\driver_generate.log",
+      "bytes": 1332,
+      "mtime_asia_shanghai": "2026-11-20 11:10:59",
+      "sha256": "1874cb7943de0b4464b3df0cc5ea3cbae8ae99239a889925ed6541274eb84129"
+    },
+    {
+      "rel": "logs\\generate_C0.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\generate_C0.log",
+      "bytes": 36609,
+      "mtime_asia_shanghai": "2026-11-20 11:10:51",
+      "sha256": "b9f7b8130a30a5f84aee87028d2f8c6dc6ff7b76807f0d1d0596c971739c4fb9"
+    },
+    {
+      "rel": "logs\\generate_ratio20.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\generate_ratio20.log",
+      "bytes": 37707,
+      "mtime_asia_shanghai": "2026-11-20 11:10:55",
+      "sha256": "b56f348010a767ae1815d4d0036d6e037dc60b67c24549b6eb9d3929a7476fff"
+    },
+    {
+      "rel": "logs\\generate_slack3.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\generate_slack3.log",
+      "bytes": 37413,
+      "mtime_asia_shanghai": "2026-11-20 11:10:53",
+      "sha256": "f775ccc835534bcd583ae4b48cf7fc2a0b86bad4c2d159d7d87523b67c3c09fe"
+    },
+    {
+      "rel": "logs\\generate_stress.log",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\generate_stress.log",
+      "bytes": 37506,
+      "mtime_asia_shanghai": "2026-11-20 11:10:58",
+      "sha256": "1e5770fb1c22ba5800f451347003c3e485ff6281899b7e293ab3e004c81eda41"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\complete.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_C0\\complete.json",
+      "bytes": 3085,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "7d1d861f8ea9dc64bbfbc3befb17c132f24f00081465ff988a7fd608648d09ba"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\manifest.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_C0\\manifest.json",
+      "bytes": 6299,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "eb565691f101724b68a05fe8c837afd99b0caeaa8fdfd5962ca455f2a0a0fddb"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\evaluation\\effective_config.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_C0\\evaluation\\effective_config.json",
+      "bytes": 2490,
+      "mtime_asia_shanghai": "2026-11-20 14:17:30",
+      "sha256": "0e2abbec41a684c5afa3e121536b4d9a6417c1498739472f6a1abcf1db087fdb"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\evaluation\\summary.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_C0\\evaluation\\summary.json",
+      "bytes": 83667,
+      "mtime_asia_shanghai": "2026-11-20 16:01:52",
+      "sha256": "18280ef44675a334d98b987136e104e4f5ab975f52f5e35b07f10107a55355f3"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent0.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent1.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "2e4ba0fc10918b9759b0eaf4034d6495cac263e00448178e360017c6da370371"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent2.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "eff09f66d8cdeed264325847812c989d7c06adb027d06841a20695a791150076"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent3.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "4e27e0f26d839d8866e10960769dafbe4c97452e91ac9fc8f8f0dd1db7eadcd3"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent4.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "49d778397cecaf358baf89662083ddbf0a469274b0f882be03f533241192a432"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent5.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "737b6cc1f7ba8a2e23a76ca3464fe3befa6c5b2376af96d8b867e2a18871200e"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent6.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "0a11b78e668018a754b87d137163acdf0d1c9e5059a12cd277de63d68845316b"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent7.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a2529d4f428e3081ef169156e5ab165caa6c6249be465bf6c5f105403d81a9ac"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent8.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "47a97a99d759cb166a6a65b8837c30c8e37d4e16c4621d2fc81fa27aca6df99d"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\actor_agent9.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "9d6ba5cce45c73c37145a07c4f3867225fdf03c985ce3c62c2ffa7aa917a8593"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent0.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "51925a1a133b2f2a305c156fd5c72bbf48c98043898b53e8863bf5ffbcf780f1"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent1.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "7fd0e6ede0e279f21ae868c0b8c27843cda299c5963dd4d8901f3ece0587edd7"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent2.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "047512c447fff15972b982809b230b32f44fed58b387f66dd1c8a253b0b5b4b1"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent3.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "0f3ef22877a15362215846d16705d0546a50a0255fbb263ec5d5d86eb5136c0c"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent4.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "4c5efe426352daabb08f3d94ec92e7ee36007f737adb81e4d0fe1fed19ba51be"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent5.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "5c7c02479a672e57eefa84974d6fabf0b2cc047b66931cda2c65a984f8c9dd97"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent6.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "2b34b06b012506aead4d5b03ece79bd16a09cbaab01fa95dc7874e9163dba8ad"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent7.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "f2172b851083fb1d19003be2e72b7d9972f6d21ba1b101bfe7917d56fc8345e4"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent8.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "74803f2286b09d0f73c00b8e91efaca9e3e114f78d23f25830ab48530ae01977"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\critic_agent9.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "8b354240e68b0a9a5174b720b2a1f235d633509f13540f37ef3083dd4d75917e"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\meta_controller.pt",
+      "bytes": 14917,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a6bb10d57f01ac7f443b1317f5fa91a2c6ec883fbddb89c5088c76ddff311c85"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent0.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "dc2f8bb5837dcfc6d59229daea8ad200daa3d004b2ca73a6f6e4d7ff81783d40"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent1.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "63a56e280c5bfe177df7c8ac8dddd0ae22f37cf8e233d2e566de3332bc78b9d3"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent2.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "ba1f0d08dc9663537c0b6222a39489561ad56e60017d3b6f2d44ca459abc762a"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent3.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a0663e680d989c1006170738d35682adb33ef35d846fac325b5796b3af26fd03"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent4.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a051a714987359b19cad43e2dd6048ae080644f6ff58d2b2250c5a22829e8982"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent5.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "d36487864a5404956d10e9678c9298f5deb8e762e94753ab178dc6ca1824be34"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent6.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "d18aa372d593ee29fdf8b39dab0b32206e61cfba85e7e43b75480675d91c7a44"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent7.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "5e4f026ebeec17de0c126e0dce70e6e8ce9536960e2020ab0410fcc65e62a623"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent8.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "42b4e6818bd59519cc7e02e2a89e4fb5b5f366f2b233579cadfd1373b360d9cc"
+    },
+    {
+      "rel": "eval\\A_s1_C0\\models\\vnrom_agent9.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "7d0feea2f0588339864a5d1f53be0722fe4779456299af6fa4e29e9d3afeca86"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\complete.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_ratio20\\complete.json",
+      "bytes": 3085,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "7d1d861f8ea9dc64bbfbc3befb17c132f24f00081465ff988a7fd608648d09ba"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\manifest.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_ratio20\\manifest.json",
+      "bytes": 6304,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "17f8f2a9c65ca8eb8ef0747cf7befc79d402554cc6119cdfca6fc8168fb0c97b"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\evaluation\\effective_config.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_ratio20\\evaluation\\effective_config.json",
+      "bytes": 2500,
+      "mtime_asia_shanghai": "2026-11-20 14:17:30",
+      "sha256": "23edadbdb72d74f0d73b7ada1eb2c60fa5fd24845749a32b550d4e5e706d21b6"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\evaluation\\summary.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_ratio20\\evaluation\\summary.json",
+      "bytes": 84427,
+      "mtime_asia_shanghai": "2026-11-20 16:15:38",
+      "sha256": "6bca638db7ccf690ad790bfe39b184d2ea9197e4986a79f7536b60a2a50724fd"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent0.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent1.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "2e4ba0fc10918b9759b0eaf4034d6495cac263e00448178e360017c6da370371"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent2.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "eff09f66d8cdeed264325847812c989d7c06adb027d06841a20695a791150076"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent3.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "4e27e0f26d839d8866e10960769dafbe4c97452e91ac9fc8f8f0dd1db7eadcd3"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent4.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "49d778397cecaf358baf89662083ddbf0a469274b0f882be03f533241192a432"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent5.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "737b6cc1f7ba8a2e23a76ca3464fe3befa6c5b2376af96d8b867e2a18871200e"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent6.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "0a11b78e668018a754b87d137163acdf0d1c9e5059a12cd277de63d68845316b"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent7.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a2529d4f428e3081ef169156e5ab165caa6c6249be465bf6c5f105403d81a9ac"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent8.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "47a97a99d759cb166a6a65b8837c30c8e37d4e16c4621d2fc81fa27aca6df99d"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\actor_agent9.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "9d6ba5cce45c73c37145a07c4f3867225fdf03c985ce3c62c2ffa7aa917a8593"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent0.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "51925a1a133b2f2a305c156fd5c72bbf48c98043898b53e8863bf5ffbcf780f1"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent1.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "7fd0e6ede0e279f21ae868c0b8c27843cda299c5963dd4d8901f3ece0587edd7"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent2.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "047512c447fff15972b982809b230b32f44fed58b387f66dd1c8a253b0b5b4b1"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent3.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "0f3ef22877a15362215846d16705d0546a50a0255fbb263ec5d5d86eb5136c0c"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent4.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "4c5efe426352daabb08f3d94ec92e7ee36007f737adb81e4d0fe1fed19ba51be"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent5.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "5c7c02479a672e57eefa84974d6fabf0b2cc047b66931cda2c65a984f8c9dd97"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent6.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "2b34b06b012506aead4d5b03ece79bd16a09cbaab01fa95dc7874e9163dba8ad"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent7.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "f2172b851083fb1d19003be2e72b7d9972f6d21ba1b101bfe7917d56fc8345e4"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent8.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "74803f2286b09d0f73c00b8e91efaca9e3e114f78d23f25830ab48530ae01977"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\critic_agent9.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "8b354240e68b0a9a5174b720b2a1f235d633509f13540f37ef3083dd4d75917e"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\meta_controller.pt",
+      "bytes": 14917,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a6bb10d57f01ac7f443b1317f5fa91a2c6ec883fbddb89c5088c76ddff311c85"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent0.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "dc2f8bb5837dcfc6d59229daea8ad200daa3d004b2ca73a6f6e4d7ff81783d40"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent1.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "63a56e280c5bfe177df7c8ac8dddd0ae22f37cf8e233d2e566de3332bc78b9d3"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent2.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "ba1f0d08dc9663537c0b6222a39489561ad56e60017d3b6f2d44ca459abc762a"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent3.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a0663e680d989c1006170738d35682adb33ef35d846fac325b5796b3af26fd03"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent4.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a051a714987359b19cad43e2dd6048ae080644f6ff58d2b2250c5a22829e8982"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent5.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "d36487864a5404956d10e9678c9298f5deb8e762e94753ab178dc6ca1824be34"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent6.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "d18aa372d593ee29fdf8b39dab0b32206e61cfba85e7e43b75480675d91c7a44"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent7.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "5e4f026ebeec17de0c126e0dce70e6e8ce9536960e2020ab0410fcc65e62a623"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent8.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "42b4e6818bd59519cc7e02e2a89e4fb5b5f366f2b233579cadfd1373b360d9cc"
+    },
+    {
+      "rel": "eval\\A_s1_ratio20\\models\\vnrom_agent9.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "7d0feea2f0588339864a5d1f53be0722fe4779456299af6fa4e29e9d3afeca86"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\complete.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_slack3\\complete.json",
+      "bytes": 3085,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "7d1d861f8ea9dc64bbfbc3befb17c132f24f00081465ff988a7fd608648d09ba"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\manifest.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_slack3\\manifest.json",
+      "bytes": 6302,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "eadb7b7e72247fe780cf3dbaf2a885a08af808c8f5ff705a735fac6fd29a4846"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\evaluation\\effective_config.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_slack3\\evaluation\\effective_config.json",
+      "bytes": 2497,
+      "mtime_asia_shanghai": "2026-11-20 14:17:30",
+      "sha256": "7c9069aa766a63eef1f62a7bfe1cc52b9406c4f2a30b8769efd96cf03c916aa5"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\evaluation\\summary.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_slack3\\evaluation\\summary.json",
+      "bytes": 84890,
+      "mtime_asia_shanghai": "2026-11-20 15:32:03",
+      "sha256": "a3cd978dab19b481fc3a7cc856623a2dd59ecbd815421cd1bc3590cce9ceb972"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent0.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent1.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "2e4ba0fc10918b9759b0eaf4034d6495cac263e00448178e360017c6da370371"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent2.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "eff09f66d8cdeed264325847812c989d7c06adb027d06841a20695a791150076"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent3.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "4e27e0f26d839d8866e10960769dafbe4c97452e91ac9fc8f8f0dd1db7eadcd3"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent4.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "49d778397cecaf358baf89662083ddbf0a469274b0f882be03f533241192a432"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent5.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "737b6cc1f7ba8a2e23a76ca3464fe3befa6c5b2376af96d8b867e2a18871200e"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent6.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "0a11b78e668018a754b87d137163acdf0d1c9e5059a12cd277de63d68845316b"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent7.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a2529d4f428e3081ef169156e5ab165caa6c6249be465bf6c5f105403d81a9ac"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent8.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "47a97a99d759cb166a6a65b8837c30c8e37d4e16c4621d2fc81fa27aca6df99d"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\actor_agent9.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "9d6ba5cce45c73c37145a07c4f3867225fdf03c985ce3c62c2ffa7aa917a8593"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent0.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "51925a1a133b2f2a305c156fd5c72bbf48c98043898b53e8863bf5ffbcf780f1"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent1.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "7fd0e6ede0e279f21ae868c0b8c27843cda299c5963dd4d8901f3ece0587edd7"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent2.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "047512c447fff15972b982809b230b32f44fed58b387f66dd1c8a253b0b5b4b1"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent3.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "0f3ef22877a15362215846d16705d0546a50a0255fbb263ec5d5d86eb5136c0c"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent4.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "4c5efe426352daabb08f3d94ec92e7ee36007f737adb81e4d0fe1fed19ba51be"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent5.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "5c7c02479a672e57eefa84974d6fabf0b2cc047b66931cda2c65a984f8c9dd97"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent6.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "2b34b06b012506aead4d5b03ece79bd16a09cbaab01fa95dc7874e9163dba8ad"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent7.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "f2172b851083fb1d19003be2e72b7d9972f6d21ba1b101bfe7917d56fc8345e4"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent8.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "74803f2286b09d0f73c00b8e91efaca9e3e114f78d23f25830ab48530ae01977"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\critic_agent9.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "8b354240e68b0a9a5174b720b2a1f235d633509f13540f37ef3083dd4d75917e"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\meta_controller.pt",
+      "bytes": 14917,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a6bb10d57f01ac7f443b1317f5fa91a2c6ec883fbddb89c5088c76ddff311c85"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent0.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "dc2f8bb5837dcfc6d59229daea8ad200daa3d004b2ca73a6f6e4d7ff81783d40"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent1.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "63a56e280c5bfe177df7c8ac8dddd0ae22f37cf8e233d2e566de3332bc78b9d3"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent2.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "ba1f0d08dc9663537c0b6222a39489561ad56e60017d3b6f2d44ca459abc762a"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent3.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a0663e680d989c1006170738d35682adb33ef35d846fac325b5796b3af26fd03"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent4.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a051a714987359b19cad43e2dd6048ae080644f6ff58d2b2250c5a22829e8982"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent5.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "d36487864a5404956d10e9678c9298f5deb8e762e94753ab178dc6ca1824be34"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent6.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "d18aa372d593ee29fdf8b39dab0b32206e61cfba85e7e43b75480675d91c7a44"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent7.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "5e4f026ebeec17de0c126e0dce70e6e8ce9536960e2020ab0410fcc65e62a623"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent8.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "42b4e6818bd59519cc7e02e2a89e4fb5b5f366f2b233579cadfd1373b360d9cc"
+    },
+    {
+      "rel": "eval\\A_s1_slack3\\models\\vnrom_agent9.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "7d0feea2f0588339864a5d1f53be0722fe4779456299af6fa4e29e9d3afeca86"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\complete.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_stress\\complete.json",
+      "bytes": 3085,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "7d1d861f8ea9dc64bbfbc3befb17c132f24f00081465ff988a7fd608648d09ba"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\manifest.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_stress\\manifest.json",
+      "bytes": 6303,
+      "mtime_asia_shanghai": "2026-11-20 14:17:24",
+      "sha256": "210d6e7d95d3bebe15dde976563be0292b09602fcea09657c996e09dea716280"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\evaluation\\effective_config.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_stress\\evaluation\\effective_config.json",
+      "bytes": 2498,
+      "mtime_asia_shanghai": "2026-11-20 14:17:30",
+      "sha256": "c39bd77d0a563a77c9b0a2cb730a2aa392c9c25aab58f6a233bbb3a9f91bcc20"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\evaluation\\summary.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_stress\\evaluation\\summary.json",
+      "bytes": 85625,
+      "mtime_asia_shanghai": "2026-11-20 15:59:21",
+      "sha256": "15b20b5b4f3ea36f36796762d01f52c1d462bd604f09fe3bb7782f517802c6ab"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent0.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent1.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "2e4ba0fc10918b9759b0eaf4034d6495cac263e00448178e360017c6da370371"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent2.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "eff09f66d8cdeed264325847812c989d7c06adb027d06841a20695a791150076"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent3.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "4e27e0f26d839d8866e10960769dafbe4c97452e91ac9fc8f8f0dd1db7eadcd3"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent4.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "49d778397cecaf358baf89662083ddbf0a469274b0f882be03f533241192a432"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent5.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "737b6cc1f7ba8a2e23a76ca3464fe3befa6c5b2376af96d8b867e2a18871200e"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent6.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "0a11b78e668018a754b87d137163acdf0d1c9e5059a12cd277de63d68845316b"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent7.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a2529d4f428e3081ef169156e5ab165caa6c6249be465bf6c5f105403d81a9ac"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent8.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "47a97a99d759cb166a6a65b8837c30c8e37d4e16c4621d2fc81fa27aca6df99d"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\actor_agent9.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "9d6ba5cce45c73c37145a07c4f3867225fdf03c985ce3c62c2ffa7aa917a8593"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent0.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "51925a1a133b2f2a305c156fd5c72bbf48c98043898b53e8863bf5ffbcf780f1"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent1.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "7fd0e6ede0e279f21ae868c0b8c27843cda299c5963dd4d8901f3ece0587edd7"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent2.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "047512c447fff15972b982809b230b32f44fed58b387f66dd1c8a253b0b5b4b1"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent3.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "0f3ef22877a15362215846d16705d0546a50a0255fbb263ec5d5d86eb5136c0c"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent4.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "4c5efe426352daabb08f3d94ec92e7ee36007f737adb81e4d0fe1fed19ba51be"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent5.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "5c7c02479a672e57eefa84974d6fabf0b2cc047b66931cda2c65a984f8c9dd97"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent6.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "2b34b06b012506aead4d5b03ece79bd16a09cbaab01fa95dc7874e9163dba8ad"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent7.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "f2172b851083fb1d19003be2e72b7d9972f6d21ba1b101bfe7917d56fc8345e4"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent8.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "74803f2286b09d0f73c00b8e91efaca9e3e114f78d23f25830ab48530ae01977"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\critic_agent9.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "8b354240e68b0a9a5174b720b2a1f235d633509f13540f37ef3083dd4d75917e"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\meta_controller.pt",
+      "bytes": 14917,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a6bb10d57f01ac7f443b1317f5fa91a2c6ec883fbddb89c5088c76ddff311c85"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent0.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "dc2f8bb5837dcfc6d59229daea8ad200daa3d004b2ca73a6f6e4d7ff81783d40"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent1.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "63a56e280c5bfe177df7c8ac8dddd0ae22f37cf8e233d2e566de3332bc78b9d3"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent2.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "ba1f0d08dc9663537c0b6222a39489561ad56e60017d3b6f2d44ca459abc762a"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent3.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a0663e680d989c1006170738d35682adb33ef35d846fac325b5796b3af26fd03"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent4.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "a051a714987359b19cad43e2dd6048ae080644f6ff58d2b2250c5a22829e8982"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent5.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "d36487864a5404956d10e9678c9298f5deb8e762e94753ab178dc6ca1824be34"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent6.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "d18aa372d593ee29fdf8b39dab0b32206e61cfba85e7e43b75480675d91c7a44"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent7.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "5e4f026ebeec17de0c126e0dce70e6e8ce9536960e2020ab0410fcc65e62a623"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent8.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "42b4e6818bd59519cc7e02e2a89e4fb5b5f366f2b233579cadfd1373b360d9cc"
+    },
+    {
+      "rel": "eval\\A_s1_stress\\models\\vnrom_agent9.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-17 17:14:54",
+      "sha256": "7d0feea2f0588339864a5d1f53be0722fe4779456299af6fa4e29e9d3afeca86"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\complete.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_C0\\complete.json",
+      "bytes": 3085,
+      "mtime_asia_shanghai": "2026-11-20 15:32:05",
+      "sha256": "a92814c9165bdd28c398672c7556ec7d230e2cf63ba41e5b99097d016a320ea0"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\manifest.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_C0\\manifest.json",
+      "bytes": 6309,
+      "mtime_asia_shanghai": "2026-11-20 15:32:05",
+      "sha256": "1d5dc5d52f64bfd3986613d11558fd8f57e3e739767c0b787fd067115a29d7ec"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\evaluation\\effective_config.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_C0\\evaluation\\effective_config.json",
+      "bytes": 2490,
+      "mtime_asia_shanghai": "2026-11-20 15:32:10",
+      "sha256": "f2cb7949aed4c9c89766ef898c3f1e4e0ebf44356635944bafcf33b65ac53477"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent0.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "0a433592e314730435bbc41e3af8aaf31e10406dcfc4cbeffaa938f64df62e2f"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent1.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "ce0288de54b28f6c0d3f054b343fa4c5a074a4e0df655d3f6c27b70f6aea8326"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent2.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4bd8020fa354dba901a3fcbd6cf50e1b0cb6fb46cc24f96adfa66cefe5fdacc4"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent3.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "a4a83ba538d850ccf823b38c8d5d7e44922fecccefdf9c0742389c04e21b4601"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent4.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "e74ad699680e3869919e37a695962c8c28a8c3afe15d7fde7886639bd543465b"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent5.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "fc612175f4df59190809d177a32111c1bedd6bf1ba5aff77fc66ea5ec2c57165"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent6.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4f7c3e073c5ea99976f9996acd5df5e5c565802a0430e94a75cd244fc283b863"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent7.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "0e673bdcb9209e6a4aef0cdb8d1ec639aeb316a5ce760e0dbe56bf04a3985480"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent8.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "263bb494be679bb4d46dfce8477da2dceaf0f0a9ea1e8ed3df1e7144313e6e25"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\actor_agent9.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "56c27774730029edbc217657946c5f5e80f1f158a839a5e750e579f9caa8b0bc"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent0.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "630e991a300015714b3508b5548b77c01bbba95f9d86021a0d134a1e0d595d67"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent1.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "9a05da6312518ea53ae718cb623c9a2f4aaf8753ac26203c290e65cba7ac7d2a"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent2.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "daca58c9475b6b82e972ea1ef061f542209a18f63114a432fa5077168777c949"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent3.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4637249e02994f8fdf218ec6d75d989718551b760355e1aebdfd261456d81f4f"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent4.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "538df364ce5172f9df9f854c685bfb1af46babb40f0d3a83459ee58f140dfc48"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent5.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "eff9bff05a222c3d1ac0bdd319b1bad35b28dc70f48a9db93c062728a145779d"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent6.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "1452c17c9be2d0c211e6ccb6f82c34a9cd3964c9e47e8013fdfda3ba5e808f10"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent7.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4c4b44c705410e521f0a096824e6cc40211adff2b85e14a73425ea15d07f3297"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent8.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "7add84ec9aa4dd13a2ccf581998348f1f7cf2c22ea599ba31449a01507005e62"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\critic_agent9.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "c16784e285bfae8f10a8459dbeed9d2046f40589f73c706490e53e7eca64817b"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\meta_controller.pt",
+      "bytes": 14917,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "1f9b458a02e929fcc03ccbb23a84ce9dc4834744040b3d85f63f345867cfe7f4"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent0.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "8790279d6715ebf450f13309a8b61bf97f959647ddd8b02c34a52ebec7dcfd51"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent1.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "785ec6b5bb43f9ef1c67b5476d45748c59918916ea1da8301ea4123d320aa1f5"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent2.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "71ff78410dfc7e661eafc45154e055898f445e34838b23b756d85e1c8f217c80"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent3.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "52cb0242c217e7d600cfb8ddd7bd2d69c06235f0aa70ed7e323337bc2e78d133"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent4.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "c8599ae2826835fee3665357743594a615cf8d079aec4958643ab96a93778b4b"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent5.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "924a54dddda7956282a6215413b21d727367dc8d1ba238366145e9eea5d33d90"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent6.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4179a1e0edc28b87c75e47a37dcc74ad62e66f924dbfaa797412bd6795fc0f2f"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent7.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "0a1e6ec11ea1b7214861313f1b542e53b0914a65e07486542e5276a9dd203ed5"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent8.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "10ba68aa15ab94072243d4a4458e08ebcbab91eb5014d4e42a1b3f87420622e0"
+    },
+    {
+      "rel": "eval\\A_s2_C0\\models\\vnrom_agent9.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "7137dca916c045fd5970887d61a54557f300c6a4b264867b8bb4952873c3f7c3"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\complete.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_ratio20\\complete.json",
+      "bytes": 3085,
+      "mtime_asia_shanghai": "2026-11-20 16:01:54",
+      "sha256": "a92814c9165bdd28c398672c7556ec7d230e2cf63ba41e5b99097d016a320ea0"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\manifest.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_ratio20\\manifest.json",
+      "bytes": 6314,
+      "mtime_asia_shanghai": "2026-11-20 16:01:54",
+      "sha256": "b4b3bb4c0c99344a41990ad04df031199a4aa66322e5477a82e3d118f31791dd"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\evaluation\\effective_config.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_ratio20\\evaluation\\effective_config.json",
+      "bytes": 2500,
+      "mtime_asia_shanghai": "2026-11-20 16:01:58",
+      "sha256": "f91bfe37949dd69558ed8fd52908ea8098818908ee57999f0ccb47e2b40c2f84"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent0.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "0a433592e314730435bbc41e3af8aaf31e10406dcfc4cbeffaa938f64df62e2f"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent1.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "ce0288de54b28f6c0d3f054b343fa4c5a074a4e0df655d3f6c27b70f6aea8326"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent2.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4bd8020fa354dba901a3fcbd6cf50e1b0cb6fb46cc24f96adfa66cefe5fdacc4"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent3.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "a4a83ba538d850ccf823b38c8d5d7e44922fecccefdf9c0742389c04e21b4601"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent4.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "e74ad699680e3869919e37a695962c8c28a8c3afe15d7fde7886639bd543465b"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent5.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "fc612175f4df59190809d177a32111c1bedd6bf1ba5aff77fc66ea5ec2c57165"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent6.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4f7c3e073c5ea99976f9996acd5df5e5c565802a0430e94a75cd244fc283b863"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent7.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "0e673bdcb9209e6a4aef0cdb8d1ec639aeb316a5ce760e0dbe56bf04a3985480"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent8.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "263bb494be679bb4d46dfce8477da2dceaf0f0a9ea1e8ed3df1e7144313e6e25"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\actor_agent9.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "56c27774730029edbc217657946c5f5e80f1f158a839a5e750e579f9caa8b0bc"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent0.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "630e991a300015714b3508b5548b77c01bbba95f9d86021a0d134a1e0d595d67"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent1.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "9a05da6312518ea53ae718cb623c9a2f4aaf8753ac26203c290e65cba7ac7d2a"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent2.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "daca58c9475b6b82e972ea1ef061f542209a18f63114a432fa5077168777c949"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent3.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4637249e02994f8fdf218ec6d75d989718551b760355e1aebdfd261456d81f4f"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent4.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "538df364ce5172f9df9f854c685bfb1af46babb40f0d3a83459ee58f140dfc48"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent5.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "eff9bff05a222c3d1ac0bdd319b1bad35b28dc70f48a9db93c062728a145779d"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent6.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "1452c17c9be2d0c211e6ccb6f82c34a9cd3964c9e47e8013fdfda3ba5e808f10"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent7.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4c4b44c705410e521f0a096824e6cc40211adff2b85e14a73425ea15d07f3297"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent8.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "7add84ec9aa4dd13a2ccf581998348f1f7cf2c22ea599ba31449a01507005e62"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\critic_agent9.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "c16784e285bfae8f10a8459dbeed9d2046f40589f73c706490e53e7eca64817b"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\meta_controller.pt",
+      "bytes": 14917,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "1f9b458a02e929fcc03ccbb23a84ce9dc4834744040b3d85f63f345867cfe7f4"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent0.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "8790279d6715ebf450f13309a8b61bf97f959647ddd8b02c34a52ebec7dcfd51"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent1.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "785ec6b5bb43f9ef1c67b5476d45748c59918916ea1da8301ea4123d320aa1f5"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent2.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "71ff78410dfc7e661eafc45154e055898f445e34838b23b756d85e1c8f217c80"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent3.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "52cb0242c217e7d600cfb8ddd7bd2d69c06235f0aa70ed7e323337bc2e78d133"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent4.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "c8599ae2826835fee3665357743594a615cf8d079aec4958643ab96a93778b4b"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent5.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "924a54dddda7956282a6215413b21d727367dc8d1ba238366145e9eea5d33d90"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent6.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4179a1e0edc28b87c75e47a37dcc74ad62e66f924dbfaa797412bd6795fc0f2f"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent7.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "0a1e6ec11ea1b7214861313f1b542e53b0914a65e07486542e5276a9dd203ed5"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent8.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "10ba68aa15ab94072243d4a4458e08ebcbab91eb5014d4e42a1b3f87420622e0"
+    },
+    {
+      "rel": "eval\\A_s2_ratio20\\models\\vnrom_agent9.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "7137dca916c045fd5970887d61a54557f300c6a4b264867b8bb4952873c3f7c3"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\complete.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_slack3\\complete.json",
+      "bytes": 3085,
+      "mtime_asia_shanghai": "2026-11-20 15:59:23",
+      "sha256": "a92814c9165bdd28c398672c7556ec7d230e2cf63ba41e5b99097d016a320ea0"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\manifest.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_slack3\\manifest.json",
+      "bytes": 6312,
+      "mtime_asia_shanghai": "2026-11-20 15:59:23",
+      "sha256": "525e6234a4f1fea36c37366eb7427ccb7111c1cadd29fb2d8588a2e56a96f2d1"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\evaluation\\effective_config.json",
+      "path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_slack3\\evaluation\\effective_config.json",
+      "bytes": 2497,
+      "mtime_asia_shanghai": "2026-11-20 15:59:29",
+      "sha256": "a6049635495f58db71f6c28c62d8f739c319ae3059462529de2ba2339f356225"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent0.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "0a433592e314730435bbc41e3af8aaf31e10406dcfc4cbeffaa938f64df62e2f"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent1.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "ce0288de54b28f6c0d3f054b343fa4c5a074a4e0df655d3f6c27b70f6aea8326"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent2.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4bd8020fa354dba901a3fcbd6cf50e1b0cb6fb46cc24f96adfa66cefe5fdacc4"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent3.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "a4a83ba538d850ccf823b38c8d5d7e44922fecccefdf9c0742389c04e21b4601"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent4.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "e74ad699680e3869919e37a695962c8c28a8c3afe15d7fde7886639bd543465b"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent5.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "fc612175f4df59190809d177a32111c1bedd6bf1ba5aff77fc66ea5ec2c57165"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent6.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4f7c3e073c5ea99976f9996acd5df5e5c565802a0430e94a75cd244fc283b863"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent7.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "0e673bdcb9209e6a4aef0cdb8d1ec639aeb316a5ce760e0dbe56bf04a3985480"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent8.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "263bb494be679bb4d46dfce8477da2dceaf0f0a9ea1e8ed3df1e7144313e6e25"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\actor_agent9.pt",
+      "bytes": 778979,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "56c27774730029edbc217657946c5f5e80f1f158a839a5e750e579f9caa8b0bc"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent0.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "630e991a300015714b3508b5548b77c01bbba95f9d86021a0d134a1e0d595d67"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent1.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "9a05da6312518ea53ae718cb623c9a2f4aaf8753ac26203c290e65cba7ac7d2a"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent2.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "daca58c9475b6b82e972ea1ef061f542209a18f63114a432fa5077168777c949"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent3.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4637249e02994f8fdf218ec6d75d989718551b760355e1aebdfd261456d81f4f"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent4.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "538df364ce5172f9df9f854c685bfb1af46babb40f0d3a83459ee58f140dfc48"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent5.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "eff9bff05a222c3d1ac0bdd319b1bad35b28dc70f48a9db93c062728a145779d"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent6.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "1452c17c9be2d0c211e6ccb6f82c34a9cd3964c9e47e8013fdfda3ba5e808f10"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent7.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4c4b44c705410e521f0a096824e6cc40211adff2b85e14a73425ea15d07f3297"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent8.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "7add84ec9aa4dd13a2ccf581998348f1f7cf2c22ea599ba31449a01507005e62"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\critic_agent9.pt",
+      "bytes": 373064,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "c16784e285bfae8f10a8459dbeed9d2046f40589f73c706490e53e7eca64817b"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\meta_controller.pt",
+      "bytes": 14917,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "1f9b458a02e929fcc03ccbb23a84ce9dc4834744040b3d85f63f345867cfe7f4"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent0.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "8790279d6715ebf450f13309a8b61bf97f959647ddd8b02c34a52ebec7dcfd51"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent1.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "785ec6b5bb43f9ef1c67b5476d45748c59918916ea1da8301ea4123d320aa1f5"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent2.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "71ff78410dfc7e661eafc45154e055898f445e34838b23b756d85e1c8f217c80"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent3.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "52cb0242c217e7d600cfb8ddd7bd2d69c06235f0aa70ed7e323337bc2e78d133"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent4.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "c8599ae2826835fee3665357743594a615cf8d079aec4958643ab96a93778b4b"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent5.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "924a54dddda7956282a6215413b21d727367dc8d1ba238366145e9eea5d33d90"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent6.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "4179a1e0edc28b87c75e47a37dcc74ad62e66f924dbfaa797412bd6795fc0f2f"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent7.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "0a1e6ec11ea1b7214861313f1b542e53b0914a65e07486542e5276a9dd203ed5"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent8.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "10ba68aa15ab94072243d4a4458e08ebcbab91eb5014d4e42a1b3f87420622e0"
+    },
+    {
+      "rel": "eval\\A_s2_slack3\\models\\vnrom_agent9.pt",
+      "bytes": 2254,
+      "mtime_asia_shanghai": "2026-11-18 16:39:54",
+      "sha256": "7137dca916c045fd5970887d61a54557f300c6a4b264867b8bb4952873c3f7c3"
+    }
+  ]
+}

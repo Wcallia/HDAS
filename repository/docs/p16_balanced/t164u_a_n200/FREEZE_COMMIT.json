@@ -1,0 +1,6 @@
+{
+  "freeze_commit": "d25a5bd7f70185d08edc373e4147180ea3d74bd3",
+  "time_asia_shanghai": "2026-11-20 11:10:27",
+  "input_range": "26001-26200",
+  "note": "Traces must not be generated before this record is also committed. This file records the freeze commit SHA after that commit."
+}

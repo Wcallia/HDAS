@@ -1,0 +1,18 @@
+{
+  "baseline_vs_skip": {
+    "same_summary_hash": true,
+    "same_workflows_hash": true,
+    "same_episode_files": true,
+    "same_episode_metrics": true,
+    "a_exit": 0,
+    "b_exit": 0
+  },
+  "baseline_vs_closeonly": {
+    "same_summary_hash": true,
+    "same_workflows_hash": true,
+    "same_episode_files": true,
+    "same_episode_metrics": true,
+    "a_exit": 0,
+    "b_exit": 0
+  }
+}

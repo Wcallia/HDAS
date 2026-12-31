@@ -1,0 +1,22 @@
+{
+  "pid": 162364,
+  "utc": 1795506701.039651,
+  "phase": "eval",
+  "elapsed_execution_seconds": 1642.0,
+  "deadline_utc": 1795548259.0336475,
+  "completed": [
+    "hdas_s1_n8_M4",
+    "hdas_s1_n20_M8",
+    "hdas_s1_n20_M4"
+  ],
+  "failed": [
+    {
+      "job": "hdas_s1_n8_M8",
+      "pid": 162664,
+      "exit": 1,
+      "seconds": 5.016000000294298,
+      "ok": false
+    }
+  ],
+  "running": []
+}

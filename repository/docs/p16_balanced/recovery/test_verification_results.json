@@ -1,0 +1,192 @@
+{
+  "normal_exit": {
+    "case_name": "normal_exit",
+    "passed": true,
+    "exit_code": 0,
+    "duration_seconds": 0.9071783998515457,
+    "final_driver_status": "complete",
+    "final_driver_reason": null,
+    "final_watchdog_status": "complete",
+    "child_processes_cleaned": true,
+    "case_assertions": {},
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_normal_exit_q_kvvue7"
+  },
+  "concurrent_io": {
+    "case_name": "concurrent_io",
+    "passed": true,
+    "exit_code": 0,
+    "duration_seconds": 1.018301900010556,
+    "final_driver_status": "complete",
+    "final_driver_reason": null,
+    "final_watchdog_status": "complete",
+    "child_processes_cleaned": true,
+    "case_assertions": {},
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_concurrent_io_r4917hnp"
+  },
+  "injected_single_failure": {
+    "case_name": "injected_single_failure",
+    "passed": true,
+    "exit_code": 0,
+    "duration_seconds": 1.0154571998864412,
+    "final_driver_status": "complete",
+    "final_driver_reason": null,
+    "final_watchdog_status": "complete",
+    "child_processes_cleaned": true,
+    "case_assertions": {},
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_injected_single_failure_s4k3ux19"
+  },
+  "persistent_write_failure": {
+    "case_name": "persistent_write_failure",
+    "passed": true,
+    "exit_code": 2,
+    "duration_seconds": 0.6176252001896501,
+    "final_driver_status": null,
+    "final_driver_reason": null,
+    "final_watchdog_status": "stopped",
+    "child_processes_cleaned": true,
+    "case_assertions": {},
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_persistent_write_failure_6h3dytwi"
+  },
+  "heartbeat_timeout": {
+    "case_name": "heartbeat_timeout",
+    "passed": true,
+    "exit_code": 2,
+    "duration_seconds": 2.3379826000891626,
+    "final_driver_status": "technical_stop",
+    "final_driver_reason": "TimeoutError('driver heartbeat stale >2.0s')",
+    "final_watchdog_status": "technical_stop",
+    "child_processes_cleaned": true,
+    "case_assertions": {},
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_heartbeat_timeout_dry0lob3"
+  },
+  "job_timeout": {
+    "case_name": "job_timeout",
+    "passed": true,
+    "exit_code": 2,
+    "duration_seconds": 1.214845399837941,
+    "final_driver_status": "budget_stop",
+    "final_driver_reason": "TimeoutError('job hard limit train_B_s1_restart2')",
+    "final_watchdog_status": "stopped",
+    "child_processes_cleaned": true,
+    "case_assertions": {},
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_job_timeout__95hnzjp"
+  },
+  "phase_budget_timeout": {
+    "case_name": "phase_budget_timeout",
+    "passed": true,
+    "exit_code": 2,
+    "duration_seconds": 1.6378397999797016,
+    "final_driver_status": "budget_stop",
+    "final_driver_reason": "TimeoutError('phase hard limit')",
+    "final_watchdog_status": "stopped",
+    "child_processes_cleaned": true,
+    "case_assertions": {
+      "phase_timeout_verified": true,
+      "running_job_interrupted": true,
+      "status_persisted": true
+    },
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_phase_budget_timeout_b1npaj0v"
+  },
+  "teardown_delay_5s": {
+    "case_name": "teardown_delay_5s",
+    "passed": true,
+    "exit_code": 2,
+    "duration_seconds": 6.637308799894527,
+    "final_driver_status": "budget_stop",
+    "final_driver_reason": "TimeoutError('phase hard limit')",
+    "final_watchdog_status": "stopped",
+    "child_processes_cleaned": true,
+    "case_assertions": {
+      "running_job_covered": true,
+      "teardown_window_honored": true,
+      "teardown_seconds_tracked_separately": true,
+      "jobs_exit_recorded": true
+    },
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_teardown_delay_5s_311if7m9"
+  },
+  "driver_hang_teardown": {
+    "case_name": "driver_hang_teardown",
+    "passed": true,
+    "exit_code": 2,
+    "duration_seconds": 4.648469700012356,
+    "final_driver_status": "budget_stop",
+    "final_driver_reason": "TimeoutError('driver exceeded bounded teardown window (3.0s) after phase deadline')",
+    "final_watchdog_status": "budget_stop",
+    "child_processes_cleaned": true,
+    "case_assertions": {
+      "watchdog_killed_hung_driver": true,
+      "fallback_terminal_record_present": true,
+      "clean_tree": true
+    },
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_driver_hang_teardown_899wti6w"
+  },
+  "hung_driver_running_job_phase_deadline": {
+    "case_name": "hung_driver_running_job_phase_deadline",
+    "passed": true,
+    "exit_code": 2,
+    "duration_seconds": 5.033321199938655,
+    "final_driver_status": "budget_stop",
+    "final_driver_reason": "TimeoutError('driver exceeded bounded teardown window (3.0s) after phase deadline')",
+    "final_watchdog_status": "budget_stop",
+    "child_processes_cleaned": true,
+    "case_assertions": {
+      "preconditions_verified": true,
+      "watchdog_terminated_job_at_deadline": true,
+      "job_exit_confirmed_before_teardown": true,
+      "teardown_window_expired_driver_killed": true,
+      "watchdog_persisted_budget_stop_and_cleanup": true,
+      "timeline": {
+        "job_start": 1906909.3419097,
+        "driver_hang": 1906909.362883,
+        "phase_deadline": 1906910.7076041,
+        "kill_issued": 1906910.7570075,
+        "job_exit": 1906910.8792561,
+        "final_status_persisted": 1906913.8945251,
+        "dt_start_to_hang_ms": 20.97329986281693,
+        "dt_hang_to_deadline_ms": 1344.7211000602692,
+        "dt_deadline_to_kill_ms": 49.403399927541614,
+        "dt_kill_to_exit_ms": 122.24860000424087,
+        "dt_teardown_duration_ms": 3015.269000083208,
+        "fixed_tolerances": {
+          "tolerance_poll_ms": 250.0,
+          "tolerance_exit_ms": 300.0,
+          "tolerance_persist_ms": 500.0
+        }
+      },
+      "clean_tree": true
+    },
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_hung_driver_running_job_phase_deadline_5u5ao9ax"
+  },
+  "duplicate_launch_after_complete": {
+    "case_name": "duplicate_launch_after_complete",
+    "passed": true,
+    "exit_code": 0,
+    "duration_seconds": 1.0189960000570863,
+    "final_driver_status": "complete",
+    "final_driver_reason": null,
+    "final_watchdog_status": "complete",
+    "child_processes_cleaned": true,
+    "case_assertions": {
+      "duplicate_exit_code": 2,
+      "rejection_stderr_confirmed": true,
+      "hash_preserved": true,
+      "watchdog_remains_complete": true
+    },
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_duplicate_launch_after_complete_ucnwd8vo"
+  },
+  "duplicate_launch_during_run": {
+    "case_name": "duplicate_launch_during_run",
+    "passed": true,
+    "exit_code": 0,
+    "duration_seconds": 6.87800469994545,
+    "final_driver_status": "complete",
+    "final_driver_reason": null,
+    "final_watchdog_status": "complete",
+    "child_processes_cleaned": true,
+    "case_assertions": {
+      "concurrent_duplicate_rejected": true,
+      "run1_completed_normally": true
+    },
+    "isolated_test_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\p16_regress_duplicate_launch_during_run_g2xeo66j"
+  }
+}

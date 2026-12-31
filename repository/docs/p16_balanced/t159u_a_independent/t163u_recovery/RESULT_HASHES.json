@@ -1,0 +1,10 @@
+{
+  "note": "SHA256 of t163u_recovery result copies and FINAL_REPORT.md after t163u eval+recompute. Do not treat as a pass.",
+  "sha256": {
+    "INDEPENDENT_RECOMPUTE.json": "712ea22731eed2e20170cdd3d6dd763032cc6963253e36ca81cbc37d6808f44d",
+    "input_consistency.json": "55290137d704fef5864330a6f1c0e2488ca8dea3e0fa0d78e66462782f483c93",
+    "eval_status.json": "c7a07fa8915d77b9676e5d98490b5c39c167a467feef736e624789fa27a68217",
+    "per_episode_recompute.json": "0929667dcef93e7309aadd9e1ca3d31fdb02e4ad3f284402d53cd10f098d7ee4",
+    "FINAL_REPORT.md": "d32ef24b81bf4b238eee9466731c8e9e0860af50533fb2fb0deb3f18d043f562"
+  }
+}

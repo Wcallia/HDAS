@@ -1,0 +1,282 @@
+{
+  "flat_s1": {
+    "counts": {
+      "total_slots": 32000,
+      "cells": {
+        "n8_M4": {
+          "slots": 7288,
+          "completed_episodes": 32,
+          "started_episodes": 32,
+          "dag_first_placements": 2589
+        },
+        "n8_M8": {
+          "slots": 6924,
+          "completed_episodes": 31,
+          "started_episodes": 32,
+          "dag_first_placements": 2523
+        },
+        "n20_M4": {
+          "slots": 8878,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 6000
+        },
+        "n20_M8": {
+          "slots": 8910,
+          "completed_episodes": 32,
+          "started_episodes": 32,
+          "dag_first_placements": 6526
+        }
+      },
+      "tail_complete": false
+    },
+    "full_blocks": 31,
+    "balanced": true,
+    "final_tail_note": "last budget-limited episode separately marked; no equal-slot claim"
+  },
+  "flat_s2": {
+    "counts": {
+      "total_slots": 32000,
+      "cells": {
+        "n8_M4": {
+          "slots": 6773,
+          "completed_episodes": 29,
+          "started_episodes": 29,
+          "dag_first_placements": 2139
+        },
+        "n8_M8": {
+          "slots": 6864,
+          "completed_episodes": 29,
+          "started_episodes": 29,
+          "dag_first_placements": 2169
+        },
+        "n20_M4": {
+          "slots": 9318,
+          "completed_episodes": 29,
+          "started_episodes": 30,
+          "dag_first_placements": 5206
+        },
+        "n20_M8": {
+          "slots": 9045,
+          "completed_episodes": 30,
+          "started_episodes": 30,
+          "dag_first_placements": 6613
+        }
+      },
+      "tail_complete": false
+    },
+    "full_blocks": 29,
+    "balanced": true,
+    "final_tail_note": "last budget-limited episode separately marked; no equal-slot claim"
+  },
+  "flat_s3": {
+    "counts": {
+      "total_slots": 32000,
+      "cells": {
+        "n8_M4": {
+          "slots": 7450,
+          "completed_episodes": 32,
+          "started_episodes": 32,
+          "dag_first_placements": 2596
+        },
+        "n8_M8": {
+          "slots": 6952,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 2536
+        },
+        "n20_M4": {
+          "slots": 9076,
+          "completed_episodes": 31,
+          "started_episodes": 32,
+          "dag_first_placements": 5733
+        },
+        "n20_M8": {
+          "slots": 8522,
+          "completed_episodes": 32,
+          "started_episodes": 32,
+          "dag_first_placements": 6300
+        }
+      },
+      "tail_complete": false
+    },
+    "full_blocks": 31,
+    "balanced": true,
+    "final_tail_note": "last budget-limited episode separately marked; no equal-slot claim"
+  },
+  "flat_s4": {
+    "counts": {
+      "total_slots": 32000,
+      "cells": {
+        "n8_M4": {
+          "slots": 6948,
+          "completed_episodes": 28,
+          "started_episodes": 29,
+          "dag_first_placements": 2206
+        },
+        "n8_M8": {
+          "slots": 6445,
+          "completed_episodes": 28,
+          "started_episodes": 28,
+          "dag_first_placements": 2194
+        },
+        "n20_M4": {
+          "slots": 10167,
+          "completed_episodes": 29,
+          "started_episodes": 29,
+          "dag_first_placements": 6532
+        },
+        "n20_M8": {
+          "slots": 8440,
+          "completed_episodes": 28,
+          "started_episodes": 28,
+          "dag_first_placements": 5827
+        }
+      },
+      "tail_complete": false
+    },
+    "full_blocks": 28,
+    "balanced": true,
+    "final_tail_note": "last budget-limited episode separately marked; no equal-slot claim"
+  },
+  "madqn_s1": {
+    "counts": {
+      "total_slots": 32000,
+      "cells": {
+        "n8_M4": {
+          "slots": 7075,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 2302
+        },
+        "n8_M8": {
+          "slots": 6872,
+          "completed_episodes": 30,
+          "started_episodes": 31,
+          "dag_first_placements": 2233
+        },
+        "n20_M4": {
+          "slots": 9503,
+          "completed_episodes": 30,
+          "started_episodes": 30,
+          "dag_first_placements": 6053
+        },
+        "n20_M8": {
+          "slots": 8550,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 6207
+        }
+      },
+      "tail_complete": false
+    },
+    "full_blocks": 30,
+    "balanced": true,
+    "final_tail_note": "last budget-limited episode separately marked; no equal-slot claim"
+  },
+  "madqn_s2": {
+    "counts": {
+      "total_slots": 32000,
+      "cells": {
+        "n8_M4": {
+          "slots": 7159,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 2392
+        },
+        "n8_M8": {
+          "slots": 6967,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 2496
+        },
+        "n20_M4": {
+          "slots": 9478,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 6679
+        },
+        "n20_M8": {
+          "slots": 8396,
+          "completed_episodes": 30,
+          "started_episodes": 31,
+          "dag_first_placements": 6017
+        }
+      },
+      "tail_complete": false
+    },
+    "full_blocks": 31,
+    "balanced": true,
+    "final_tail_note": "last budget-limited episode separately marked; no equal-slot claim"
+  },
+  "madqn_s3": {
+    "counts": {
+      "total_slots": 32000,
+      "cells": {
+        "n8_M4": {
+          "slots": 7212,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 2582
+        },
+        "n8_M8": {
+          "slots": 6706,
+          "completed_episodes": 30,
+          "started_episodes": 30,
+          "dag_first_placements": 2401
+        },
+        "n20_M4": {
+          "slots": 9399,
+          "completed_episodes": 30,
+          "started_episodes": 31,
+          "dag_first_placements": 5923
+        },
+        "n20_M8": {
+          "slots": 8683,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 6320
+        }
+      },
+      "tail_complete": false
+    },
+    "full_blocks": 30,
+    "balanced": true,
+    "final_tail_note": "last budget-limited episode separately marked; no equal-slot claim"
+  },
+  "madqn_s4": {
+    "counts": {
+      "total_slots": 32000,
+      "cells": {
+        "n8_M4": {
+          "slots": 6838,
+          "completed_episodes": 31,
+          "started_episodes": 32,
+          "dag_first_placements": 2150
+        },
+        "n8_M8": {
+          "slots": 6753,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 2258
+        },
+        "n20_M4": {
+          "slots": 9613,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 6654
+        },
+        "n20_M8": {
+          "slots": 8796,
+          "completed_episodes": 31,
+          "started_episodes": 31,
+          "dag_first_placements": 6625
+        }
+      },
+      "tail_complete": false
+    },
+    "full_blocks": 31,
+    "balanced": true,
+    "final_tail_note": "last budget-limited episode separately marked; no equal-slot claim"
+  }
+}

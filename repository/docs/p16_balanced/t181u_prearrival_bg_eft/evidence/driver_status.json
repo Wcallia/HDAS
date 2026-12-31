@@ -1,0 +1,118 @@
+{
+  "phase": "eval_complete",
+  "freeze_sha": "ef02645cc2e1179ff4f017ac4a5c2cb87f0526de",
+  "n_episodes": 40,
+  "output": "D:\\hdas_t181u\\p16_dev_prearrival_27001_20261121",
+  "driver_pid": 139204,
+  "results": [
+    {
+      "name": "A_s1_slack3",
+      "seconds": 918.2116003036499,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "A_s3_slack3",
+      "seconds": 918.4178063869476,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "A_s4_slack3",
+      "seconds": 919.7388861179352,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "A_s2_slack3",
+      "seconds": 919.7568867206573,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "heft_slack3",
+      "seconds": 21.27142882347107,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "I_s3_slack3",
+      "seconds": 897.508062839508,
+      "exit": 0,
+      "mode": "intervene"
+    },
+    {
+      "name": "I_s1_slack3",
+      "seconds": 900.4338400363922,
+      "exit": 0,
+      "mode": "intervene"
+    },
+    {
+      "name": "I_s2_slack3",
+      "seconds": 900.6724054813385,
+      "exit": 0,
+      "mode": "intervene"
+    },
+    {
+      "name": "I_s4_slack3",
+      "seconds": 902.0749683380127,
+      "exit": 0,
+      "mode": "intervene"
+    },
+    {
+      "name": "A_s1_stress",
+      "seconds": 1232.0004875659943,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "A_s2_stress",
+      "seconds": 1232.8121552467346,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "A_s3_stress",
+      "seconds": 1231.4702870845795,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "A_s4_stress",
+      "seconds": 1223.8526892662048,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "heft_stress",
+      "seconds": 24.733225345611572,
+      "exit": 0,
+      "mode": "observe"
+    },
+    {
+      "name": "I_s2_stress",
+      "seconds": 1265.142238855362,
+      "exit": 0,
+      "mode": "intervene"
+    },
+    {
+      "name": "I_s1_stress",
+      "seconds": 1268.633407831192,
+      "exit": 0,
+      "mode": "intervene"
+    },
+    {
+      "name": "I_s3_stress",
+      "seconds": 1270.048867225647,
+      "exit": 0,
+      "mode": "intervene"
+    },
+    {
+      "name": "I_s4_stress",
+      "seconds": 1265.295093536377,
+      "exit": 0,
+      "mode": "intervene"
+    }
+  ],
+  "time_asia_shanghai": "2026-11-21 13:14:38"
+}

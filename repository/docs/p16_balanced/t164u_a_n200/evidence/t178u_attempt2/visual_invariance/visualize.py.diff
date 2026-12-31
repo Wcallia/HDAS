@@ -1,0 +1,27 @@
+diff --git a/onpolicy/envs/my/visualize.py b/onpolicy/envs/my/visualize.py
+index 4b35c41..ff30784 100644
+--- a/onpolicy/envs/my/visualize.py
++++ b/onpolicy/envs/my/visualize.py
+@@ -62,7 +62,10 @@ class QueueVisualizer:
+         self._last_time = time_slot
+ 
+         if self.summary_interval and time_slot % self.summary_interval == 0:
+-            self.render_summary()
++            try:
++                self.render_summary()
++            finally:
++                plt.close('all')
+ 
+         if agents is not None:
+             if not hasattr(self, 'agent_stats'):
+@@ -106,6 +109,10 @@ class QueueVisualizer:
+                 wandb.log(log_data, commit=False)
+ 
+     def render_summary(self):
++        # t178u technical recovery: skip display-only figures when explicitly enabled.
++        # Default path is unchanged aside from the finally plt.close('all') in update().
++        if os.environ.get('HDAS_T178U_SKIP_VISUAL_RENDER') == '1':
++            return
+         if not self.history:
+             return
+         

@@ -1,0 +1,19 @@
+{
+  "protocol": "c0_r1",
+  "total_slots": 32000,
+  "budget": 32000,
+  "ppo_updates": 160,
+  "train_episodes_completed": 150,
+  "workflows_seen_approx": 19,
+  "wall_seconds": 5272.22643327713,
+  "gamma": 1.0,
+  "p1_decision_stats": {
+    "batches": 2400,
+    "samples": 480000,
+    "decision_samples": 480000,
+    "policy_loss_sum": 0.0,
+    "entropy_sum": 0.0,
+    "actor_grad_sum": 0.0,
+    "p1_actor_decision_mask": false
+  }
+}

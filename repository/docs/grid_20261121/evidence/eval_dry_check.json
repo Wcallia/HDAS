@@ -1,0 +1,18 @@
+{
+  "pass_": true,
+  "episodes": 2,
+  "WSR": 100.0,
+  "AMS": 2.4933283733393963,
+  "CDC": 3721.6325030420953,
+  "per_episode": [
+    {
+      "test_seed": 28001,
+      "WSR": 100.0
+    },
+    {
+      "test_seed": 28002,
+      "WSR": 100.0
+    }
+  ],
+  "note": "smoke checkpoint (800 slots), 2 episodes; not a frozen result"
+}

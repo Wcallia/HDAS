@@ -1,0 +1,51 @@
+{
+  "ok": false,
+  "errors": [
+    "missing required file: E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing\\models\\checkpoint_slots_8000\\vnrom_agent0.pt"
+  ],
+  "n_jobs": 1,
+  "jobs": [
+    "A_s1_C0"
+  ],
+  "job_specs": [
+    {
+      "name": "A_s1_C0",
+      "arm": "A",
+      "seed": 1,
+      "scenario": "C0",
+      "settings": {
+        "deadline_slack": 10,
+        "dag_num_tasks": 8,
+        "dag_ratio": 10
+      },
+      "dest": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing\\output\\eval\\A_s1_C0",
+      "models": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing\\models\\checkpoint_slots_8000",
+      "source": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing",
+      "traces": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing\\traces\\C0\\settingC_25001-25020",
+      "cmd": [
+        "D:\\python\\python.exe",
+        "-B",
+        "-u",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\tools\\revision_experiment.py",
+        "evaluate",
+        "--output",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing\\output\\eval\\A_s1_C0",
+        "--eval_episodes",
+        "20",
+        "--eval_seed_base",
+        "25001",
+        "--evaluation_dirname",
+        "evaluation",
+        "--workflow_trace_dir",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing\\traces\\C0\\settingC_25001-25020",
+        "--device",
+        "cuda"
+      ]
+    }
+  ],
+  "input_root": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing",
+  "output_root": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing\\output",
+  "eval_subprocesses_started": 0,
+  "fixture": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\t159u_a_independent\\t162u_recovery\\negative_tests\\fixture_missing.json",
+  "seed_traces": 20
+}

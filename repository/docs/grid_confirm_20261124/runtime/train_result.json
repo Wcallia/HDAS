@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "completed": [
+    "flat_s2",
+    "flat_s1",
+    "flat_s4",
+    "flat_s3",
+    "madqn_s1",
+    "madqn_s2",
+    "madqn_s3",
+    "madqn_s4"
+  ],
+  "failed": [],
+  "seconds": 2704.8909999998286,
+  "probe_budget_charge_seconds": 240,
+  "ended_utc": 1795493983.1679924,
+  "git": "98dcd0d778bd11d45458eb9e04577e5f89cc49a8"
+}

@@ -1,0 +1,36 @@
+{
+  "site": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119",
+  "preserved_in_place": true,
+  "not_overwritten": true,
+  "files": [
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119\\logs\\generate_C0.log",
+      "sha256": "f36cb97071185c1144e8a1af75a69ed8154b339550df427b4bc49477f013c476",
+      "bytes": 627,
+      "mtime_asia_shanghai": "2026-11-19 17:22:09 +08:00"
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119\\logs\\generate_C0_FAIL.json",
+      "sha256": "da6e373059b3ee24c6c7b1e1ef07e1231d163853a3e6e3e5cb7a919c4d10a57e",
+      "bytes": 754,
+      "mtime_asia_shanghai": "2026-11-19 17:22:09 +08:00"
+    }
+  ],
+  "file_count": 2,
+  "traces_dir_exists": false,
+  "eval_dir_exists": false,
+  "trace_hashes_exists": false,
+  "eval_status_exists": false,
+  "failed_command": [
+    "D:\\python\\python.exe",
+    "-B",
+    "-u",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\t159u_a_independent\\generate_traces.py"
+  ],
+  "cwd": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103",
+  "exit_code": 1,
+  "error": "ModuleNotFoundError: No module named 'absl'",
+  "failing_import": "from absl import flags  # onpolicy/envs/__init__.py:3",
+  "interpreter": "D:\\python\\python.exe",
+  "note": "Failure was caused by invoking D:\\python\\python.exe on generate_workflow_traces.py without the P16 worker.py site-packages path. No 25001 traces or 32 eval jobs were produced."
+}

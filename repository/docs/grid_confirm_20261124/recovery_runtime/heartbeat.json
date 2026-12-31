@@ -1,0 +1,38 @@
+{
+  "pid": 162784,
+  "utc": 1795514602.742879,
+  "elapsed_execution_seconds": 6929.296999999788,
+  "cumulative_budget_seconds": 8663.952999999747,
+  "deadline_utc": 1795549138.7887738,
+  "completed": [
+    "hdas_s1_n8_M4",
+    "hdas_s1_n20_M4",
+    "hdas_s1_n20_M8",
+    "hdas_s1_n8_M8",
+    "hdas_s2_n8_M4",
+    "hdas_s2_n8_M8",
+    "hdas_s2_n20_M4",
+    "hdas_s2_n20_M8",
+    "hdas_s3_n8_M4",
+    "hdas_s3_n8_M8",
+    "hdas_s3_n20_M4",
+    "hdas_s3_n20_M8",
+    "hdas_s4_n8_M4"
+  ],
+  "failed": [],
+  "pending_count": 41,
+  "running": [
+    {
+      "name": "hdas_s4_n8_M8",
+      "pid": 152080,
+      "elapsed": 140.46900000004098,
+      "deadline_utc": 1795521662.2738788
+    },
+    {
+      "name": "hdas_s4_n20_M4",
+      "pid": 162812,
+      "elapsed": 65.09400000004098,
+      "deadline_utc": 1795521737.6488788
+    }
+  ]
+}

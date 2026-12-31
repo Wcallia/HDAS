@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "replace_lock_reproduced": true,
+  "append_under_same_lock_pass": true,
+  "transient_open_attempts": 4,
+  "torn_tail_retains_last_valid": true,
+  "directory": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\grid_confirm_20261124\\management_io_checks\\0f50c168-7e4b-477d-a822-e9de8f3fe9a6",
+  "utc": 1795516820.5203981,
+  "scope": "management I/O only; no model updates or evaluation"
+}

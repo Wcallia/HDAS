@@ -1,0 +1,535 @@
+{
+  "totals": {
+    "action_vector_fork": 3200,
+    "fork_before_first_arrival": 2994,
+    "first_fork_all_differing_agents_unbound": 3085,
+    "later_decision_record_fork": 3085,
+    "exo_trail_match": 3200,
+    "fork_at_or_after_first_arrival": 206,
+    "first_fork_has_bound_differing_agent": 115
+  },
+  "by_A_scene": {
+    "A_s1": {
+      "C0": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 190,
+        "n_fork_at_or_after_first_arrival": 10,
+        "n_first_fork_all_unbound": 195,
+        "n_first_fork_has_bound": 5,
+        "n_decision_fork_after_action_fork": 195,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 13,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 190,
+          "mean_episode_WSR_diff": -0.0007683982683982683
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 10,
+          "mean_episode_WSR_diff": 0.0
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "slack3": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 190,
+        "n_fork_at_or_after_first_arrival": 10,
+        "n_first_fork_all_unbound": 195,
+        "n_first_fork_has_bound": 5,
+        "n_decision_fork_after_action_fork": 195,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 13,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 190,
+          "mean_episode_WSR_diff": -0.022686806114783967
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 10,
+          "mean_episode_WSR_diff": 0.09116022866022867
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "ratio20": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 183,
+        "n_fork_at_or_after_first_arrival": 17,
+        "n_first_fork_all_unbound": 190,
+        "n_first_fork_has_bound": 10,
+        "n_decision_fork_after_action_fork": 190,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 10,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 183,
+          "mean_episode_WSR_diff": 0.0018918910433490717
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 17,
+          "mean_episode_WSR_diff": -0.0032001313936333275
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "stress": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 183,
+        "n_fork_at_or_after_first_arrival": 17,
+        "n_first_fork_all_unbound": 190,
+        "n_first_fork_has_bound": 10,
+        "n_decision_fork_after_action_fork": 190,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 10,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 183,
+          "mean_episode_WSR_diff": 0.01112884360389297
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 17,
+          "mean_episode_WSR_diff": -0.01250796518094041
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      }
+    },
+    "A_s2": {
+      "C0": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 190,
+        "n_fork_at_or_after_first_arrival": 10,
+        "n_first_fork_all_unbound": 196,
+        "n_first_fork_has_bound": 4,
+        "n_decision_fork_after_action_fork": 196,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 10,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 190,
+          "mean_episode_WSR_diff": -0.0014507760629644286
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 10,
+          "mean_episode_WSR_diff": 0.0
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "slack3": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 190,
+        "n_fork_at_or_after_first_arrival": 10,
+        "n_first_fork_all_unbound": 196,
+        "n_first_fork_has_bound": 4,
+        "n_decision_fork_after_action_fork": 196,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 10,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 190,
+          "mean_episode_WSR_diff": -0.024739280417950767
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 10,
+          "mean_episode_WSR_diff": -0.014880952380952378
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "ratio20": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 181,
+        "n_fork_at_or_after_first_arrival": 19,
+        "n_first_fork_all_unbound": 193,
+        "n_first_fork_has_bound": 7,
+        "n_decision_fork_after_action_fork": 193,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 10,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 181,
+          "mean_episode_WSR_diff": 0.0005428016720758328
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 19,
+          "mean_episode_WSR_diff": -0.0008097717069443124
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "stress": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 181,
+        "n_fork_at_or_after_first_arrival": 19,
+        "n_first_fork_all_unbound": 192,
+        "n_first_fork_has_bound": 8,
+        "n_decision_fork_after_action_fork": 192,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 9,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 181,
+          "mean_episode_WSR_diff": 0.012699526338061791
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 19,
+          "mean_episode_WSR_diff": 0.02237486717001166
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      }
+    },
+    "A_s3": {
+      "C0": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 191,
+        "n_fork_at_or_after_first_arrival": 9,
+        "n_first_fork_all_unbound": 195,
+        "n_first_fork_has_bound": 5,
+        "n_decision_fork_after_action_fork": 195,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 9,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 191,
+          "mean_episode_WSR_diff": -0.001216845981243887
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 9,
+          "mean_episode_WSR_diff": 0.0
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "slack3": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 191,
+        "n_fork_at_or_after_first_arrival": 9,
+        "n_first_fork_all_unbound": 195,
+        "n_first_fork_has_bound": 5,
+        "n_decision_fork_after_action_fork": 195,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 9,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 191,
+          "mean_episode_WSR_diff": -0.017583554652995274
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 9,
+          "mean_episode_WSR_diff": -0.028990299823633166
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "ratio20": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 183,
+        "n_fork_at_or_after_first_arrival": 17,
+        "n_first_fork_all_unbound": 190,
+        "n_first_fork_has_bound": 10,
+        "n_decision_fork_after_action_fork": 190,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 14,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 183,
+          "mean_episode_WSR_diff": 0.0008325828053566645
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 17,
+          "mean_episode_WSR_diff": 0.00042639329283932674
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "stress": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 183,
+        "n_fork_at_or_after_first_arrival": 17,
+        "n_first_fork_all_unbound": 190,
+        "n_first_fork_has_bound": 10,
+        "n_decision_fork_after_action_fork": 190,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 22,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 183,
+          "mean_episode_WSR_diff": 0.004926349586832719
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 17,
+          "mean_episode_WSR_diff": 0.006162132234513999
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      }
+    },
+    "A_s4": {
+      "C0": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 193,
+        "n_fork_at_or_after_first_arrival": 7,
+        "n_first_fork_all_unbound": 194,
+        "n_first_fork_has_bound": 6,
+        "n_decision_fork_after_action_fork": 194,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 6,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 193,
+          "mean_episode_WSR_diff": -0.0013806187449492604
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 7,
+          "mean_episode_WSR_diff": 0.0
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "slack3": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 193,
+        "n_fork_at_or_after_first_arrival": 7,
+        "n_first_fork_all_unbound": 194,
+        "n_first_fork_has_bound": 6,
+        "n_decision_fork_after_action_fork": 194,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 6,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 193,
+          "mean_episode_WSR_diff": -0.037520255552707146
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 7,
+          "mean_episode_WSR_diff": -0.016439909297052153
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "ratio20": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 186,
+        "n_fork_at_or_after_first_arrival": 14,
+        "n_first_fork_all_unbound": 190,
+        "n_first_fork_has_bound": 10,
+        "n_decision_fork_after_action_fork": 190,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 6,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 186,
+          "mean_episode_WSR_diff": -0.0031702189678877073
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 14,
+          "mean_episode_WSR_diff": 0.004938212498330465
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      },
+      "stress": {
+        "n_episodes_compared": 200,
+        "n_identical_actions": 0,
+        "n_action_fork": 200,
+        "n_fork_before_first_arrival": 186,
+        "n_fork_at_or_after_first_arrival": 14,
+        "n_first_fork_all_unbound": 190,
+        "n_first_fork_has_bound": 10,
+        "n_decision_fork_after_action_fork": 190,
+        "n_exo_trail_match": 200,
+        "n_exo_trail_mismatch": 0,
+        "fork_slot_min": 1,
+        "fork_slot_median": 1,
+        "fork_slot_max": 6,
+        "mean_WSR_diff_if_fork_before_arrival": {
+          "n": 186,
+          "mean_episode_WSR_diff": 0.007957164105547615
+        },
+        "mean_WSR_diff_if_fork_at_or_after_arrival": {
+          "n": 14,
+          "mean_episode_WSR_diff": 0.006585329784087548
+        },
+        "mean_WSR_diff_if_identical_actions": {
+          "n": 0,
+          "mean_episode_WSR_diff": null
+        },
+        "note": "After the first action-vector fork the two arms are not in the same state; later placement or outcome correlations are not contemporaneous counterfactuals. Resource/queue state is not in the official logs."
+      }
+    }
+  },
+  "n_missing_action_logs": 0,
+  "missing_fields": {
+    "present_in_decisions_jsonl": [
+      "slot",
+      "agent_id",
+      "workflow_id",
+      "subtask_id",
+      "proposed",
+      "post_repair",
+      "repaired",
+      "exec_device",
+      "cloud_phys_ok",
+      "cloud_dag_excluded",
+      "cloud_selectable",
+      "n_servers",
+      "n_clouds",
+      "has_pending_subtask"
+    ],
+    "present_in_actions_jsonl": [
+      "slot",
+      "actions",
+      "alpha_cloud",
+      "action_selection"
+    ],
+    "present_in_assignments_jsonl": [
+      "slot",
+      "workflow_id",
+      "subtask_id",
+      "assigned_agent_id",
+      "preferred_agent_id"
+    ],
+    "present_in_workflows_jsonl": [
+      "workflow_id",
+      "test_seed",
+      "create_time",
+      "deadline_relative",
+      "deadline_absolute",
+      "completed",
+      "success",
+      "status",
+      "makespan",
+      "cdc_kb",
+      "cdc_dep_kb",
+      "observation_end",
+      "preferred_agent_id",
+      "edges",
+      "tasks"
+    ],
+    "absent_from_official_eval_logs": [
+      "queue_state_or_queue_lengths",
+      "cpu_remaining_or_server_busy_time",
+      "backhaul_occupancy_or_link_free_t",
+      "legal_action_mask",
+      "EFT_logits_or_EFT_scores_or_EFT_projection",
+      "jobkind_or_background_vs_dag_flag",
+      "decision_time_remaining_deadline",
+      "ready_time_or_HEFT_upward_rank",
+      "DAG_critical_path_remaining_at_decision",
+      "submit_events_or_execution_lifecycle_events",
+      "whether_unbound_action_actually_submitted_background_task",
+      "resource_state_snapshot_at_decision",
+      "per_action_binding_of_action_vector_index_to_jobkind"
+    ],
+    "logs_dir": "evaluation/logs is empty in inspected official jobs",
+    "note": "t146 established code semantics that unbound actions are not idle, on a different input range with limited frozen replay. This round does not open a new replay and does not treat that as confirmation that background occupancy occurred on 26001-26200."
+  }
+}

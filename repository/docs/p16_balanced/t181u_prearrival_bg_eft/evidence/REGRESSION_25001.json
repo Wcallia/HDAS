@@ -1,0 +1,24 @@
+{
+  "freeze_sha": "ef02645cc2e1179ff4f017ac4a5c2cb87f0526de",
+  "time_asia_shanghai": "2026-11-21 12:02:05",
+  "source_trace": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t163u_eval1\\traces\\slack3\\settingC_25001-25020\\test_seed_25001.json",
+  "source_sha256": "987d783b483da8265177ae900205ecac3c9b0a2a4fbeca37e97a527eceddcdc5",
+  "scratch": "D:\\hdas_t181u\\t181u_scratch\\regression_25001_slack3",
+  "observe": {
+    "test_seed": 25001,
+    "admitted": 9,
+    "success": 4,
+    "late": 4,
+    "failed": 0,
+    "unfinished": 1
+  },
+  "null": {
+    "test_seed": 25001,
+    "admitted": 9,
+    "success": 4,
+    "late": 4,
+    "failed": 0,
+    "unfinished": 1
+  },
+  "null_matches_observe_counts": true
+}

@@ -1,0 +1,551 @@
+{
+  "format_version": 1,
+  "test_seed": 28035,
+  "episode_length": 200,
+  "arrival_horizon": 200,
+  "dag_ratio": 10.0,
+  "dag_type": "general",
+  "dag_num_tasks": 8,
+  "deadline_slack": 10.0,
+  "reference_frequency": 10000000000.0,
+  "slot_time": 0.05,
+  "num_agents": 10,
+  "streams": {
+    "arrival": "random.Random(test_seed+900000)",
+    "dag": "DAGGenerator(seed=test_seed+0)",
+    "assign_meta": "random.Random(test_seed+700000)",
+    "task_type": "np.random.RandomState(test_seed+800000)"
+  },
+  "workflows": [
+    {
+      "workflow_id": "wf-0",
+      "arrival_slot": 17,
+      "create_time": 0.8500000000000001,
+      "deadline": 9.277506713931542,
+      "priority": 1,
+      "dag_type": "general",
+      "edges": [
+        [
+          "t3",
+          "t2"
+        ],
+        [
+          "t3",
+          "t6"
+        ],
+        [
+          "t3",
+          "t7"
+        ],
+        [
+          "t4",
+          "t0"
+        ],
+        [
+          "t4",
+          "t1"
+        ],
+        [
+          "t4",
+          "t2"
+        ],
+        [
+          "t4",
+          "t5"
+        ]
+      ],
+      "tasks": {
+        "t0": {
+          "compute_workload": 983001332.5777259,
+          "input_size": 471.0392288725256,
+          "output_size": 60.85439697688588,
+          "predecessors": [
+            "t4"
+          ],
+          "task_type": 1
+        },
+        "t1": {
+          "compute_workload": 1896371602.3868184,
+          "input_size": 597.8409229921482,
+          "output_size": 51.91144168935302,
+          "predecessors": [
+            "t4"
+          ],
+          "task_type": 0
+        },
+        "t2": {
+          "compute_workload": 4695422738.997221,
+          "input_size": 971.8556305444882,
+          "output_size": 326.7657175948705,
+          "predecessors": [
+            "t3",
+            "t4"
+          ],
+          "task_type": 1
+        },
+        "t3": {
+          "compute_workload": 4582083974.934321,
+          "input_size": 407.13156227558943,
+          "output_size": 408.00807570246667,
+          "predecessors": [],
+          "task_type": 0
+        },
+        "t4": {
+          "compute_workload": 2361042326.103299,
+          "input_size": 815.2897469974557,
+          "output_size": 60.946869356347975,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t5": {
+          "compute_workload": 4135801269.8636303,
+          "input_size": 910.9460889610855,
+          "output_size": 481.48306885477183,
+          "predecessors": [
+            "t4"
+          ],
+          "task_type": 0
+        },
+        "t6": {
+          "compute_workload": 1407603499.6046302,
+          "input_size": 771.8710067550413,
+          "output_size": 261.7646463837124,
+          "predecessors": [
+            "t3"
+          ],
+          "task_type": 0
+        },
+        "t7": {
+          "compute_workload": 531268464.38689685,
+          "input_size": 1432.6157007280096,
+          "output_size": 271.3997968506378,
+          "predecessors": [
+            "t3"
+          ],
+          "task_type": 1
+        }
+      },
+      "preferred_agent_id": 8
+    },
+    {
+      "workflow_id": "wf-1",
+      "arrival_slot": 23,
+      "create_time": 1.1500000000000001,
+      "deadline": 8.967310831385882,
+      "priority": 1,
+      "dag_type": "general",
+      "edges": [
+        [
+          "t1",
+          "t0"
+        ],
+        [
+          "t1",
+          "t2"
+        ],
+        [
+          "t1",
+          "t6"
+        ],
+        [
+          "t4",
+          "t7"
+        ],
+        [
+          "t5",
+          "t6"
+        ],
+        [
+          "t5",
+          "t7"
+        ]
+      ],
+      "tasks": {
+        "t0": {
+          "compute_workload": 1694676274.7845511,
+          "input_size": 255.05147828372995,
+          "output_size": 321.79148027937964,
+          "predecessors": [
+            "t1"
+          ],
+          "task_type": 0
+        },
+        "t1": {
+          "compute_workload": 1305143708.7632685,
+          "input_size": 1072.4657947993187,
+          "output_size": 468.0767517031046,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t2": {
+          "compute_workload": 574373163.3879052,
+          "input_size": 598.2609256728701,
+          "output_size": 201.72195877303452,
+          "predecessors": [
+            "t1"
+          ],
+          "task_type": 0
+        },
+        "t3": {
+          "compute_workload": 4804359363.705741,
+          "input_size": 378.8583500212933,
+          "output_size": 189.03502738140972,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t4": {
+          "compute_workload": 3285881175.2672443,
+          "input_size": 873.004174535084,
+          "output_size": 481.82769945412434,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t5": {
+          "compute_workload": 4217568222.5293016,
+          "input_size": 1302.9339689355672,
+          "output_size": 450.6564734563197,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t6": {
+          "compute_workload": 4749742608.856581,
+          "input_size": 1175.5607428161366,
+          "output_size": 229.4156202515955,
+          "predecessors": [
+            "t1",
+            "t5"
+          ],
+          "task_type": 0
+        },
+        "t7": {
+          "compute_workload": 4601311348.030406,
+          "input_size": 789.2461143841621,
+          "output_size": 185.95962852530485,
+          "predecessors": [
+            "t4",
+            "t5"
+          ],
+          "task_type": 1
+        }
+      },
+      "preferred_agent_id": 8
+    },
+    {
+      "workflow_id": "wf-2",
+      "arrival_slot": 104,
+      "create_time": 5.2,
+      "deadline": 7.720465712651795,
+      "priority": 3,
+      "dag_type": "general",
+      "edges": [
+        [
+          "t0",
+          "t3"
+        ],
+        [
+          "t1",
+          "t4"
+        ],
+        [
+          "t2",
+          "t3"
+        ],
+        [
+          "t2",
+          "t5"
+        ],
+        [
+          "t6",
+          "t5"
+        ],
+        [
+          "t7",
+          "t5"
+        ]
+      ],
+      "tasks": {
+        "t0": {
+          "compute_workload": 1794338463.095847,
+          "input_size": 1155.3729692626903,
+          "output_size": 198.82453113348,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t1": {
+          "compute_workload": 3234884657.3425817,
+          "input_size": 552.8628920187457,
+          "output_size": 251.04301874527835,
+          "predecessors": [],
+          "task_type": 0
+        },
+        "t2": {
+          "compute_workload": 4344431478.465881,
+          "input_size": 506.8117674841419,
+          "output_size": 229.43587754469667,
+          "predecessors": [],
+          "task_type": 0
+        },
+        "t3": {
+          "compute_workload": 3376034234.1859136,
+          "input_size": 581.2302264719681,
+          "output_size": 425.36297054112043,
+          "predecessors": [
+            "t0",
+            "t2"
+          ],
+          "task_type": 1
+        },
+        "t4": {
+          "compute_workload": 1713542345.6229274,
+          "input_size": 1449.5644352622733,
+          "output_size": 51.568814866554014,
+          "predecessors": [
+            "t1"
+          ],
+          "task_type": 1
+        },
+        "t5": {
+          "compute_workload": 3135499933.834464,
+          "input_size": 515.8269716929908,
+          "output_size": 493.03248581172426,
+          "predecessors": [
+            "t2",
+            "t6",
+            "t7"
+          ],
+          "task_type": 1
+        },
+        "t6": {
+          "compute_workload": 1177479850.2720914,
+          "input_size": 564.4260811452166,
+          "output_size": 239.2325128401625,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t7": {
+          "compute_workload": 1416012479.936092,
+          "input_size": 640.7762987174423,
+          "output_size": 106.7995749506417,
+          "predecessors": [],
+          "task_type": 0
+        }
+      },
+      "preferred_agent_id": 2
+    },
+    {
+      "workflow_id": "wf-3",
+      "arrival_slot": 117,
+      "create_time": 5.8500000000000005,
+      "deadline": 7.629453589465802,
+      "priority": 2,
+      "dag_type": "general",
+      "edges": [
+        [
+          "t4",
+          "t1"
+        ],
+        [
+          "t5",
+          "t0"
+        ],
+        [
+          "t5",
+          "t2"
+        ],
+        [
+          "t5",
+          "t3"
+        ],
+        [
+          "t6",
+          "t2"
+        ],
+        [
+          "t7",
+          "t1"
+        ]
+      ],
+      "tasks": {
+        "t0": {
+          "compute_workload": 2049204068.8491323,
+          "input_size": 439.61406612899845,
+          "output_size": 340.9476854297305,
+          "predecessors": [
+            "t5"
+          ],
+          "task_type": 1
+        },
+        "t1": {
+          "compute_workload": 3406515981.887568,
+          "input_size": 513.0203992522369,
+          "output_size": 482.18022496874005,
+          "predecessors": [
+            "t4",
+            "t7"
+          ],
+          "task_type": 1
+        },
+        "t2": {
+          "compute_workload": 2871467560.876574,
+          "input_size": 283.97238974398886,
+          "output_size": 373.00809765420104,
+          "predecessors": [
+            "t5",
+            "t6"
+          ],
+          "task_type": 0
+        },
+        "t3": {
+          "compute_workload": 1429150437.6721358,
+          "input_size": 877.7562908201511,
+          "output_size": 437.0383550513379,
+          "predecessors": [
+            "t5"
+          ],
+          "task_type": 0
+        },
+        "t4": {
+          "compute_workload": 3707957671.527778,
+          "input_size": 695.5741033897632,
+          "output_size": 209.6464726503529,
+          "predecessors": [],
+          "task_type": 0
+        },
+        "t5": {
+          "compute_workload": 4757986028.589228,
+          "input_size": 674.8737750639643,
+          "output_size": 55.917466908313955,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t6": {
+          "compute_workload": 4315067398.798658,
+          "input_size": 1119.0899692614971,
+          "output_size": 177.4993691234389,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t7": {
+          "compute_workload": 1486034864.555908,
+          "input_size": 949.9777634150857,
+          "output_size": 451.6878139791751,
+          "predecessors": [],
+          "task_type": 0
+        }
+      },
+      "preferred_agent_id": 1
+    },
+    {
+      "workflow_id": "wf-4",
+      "arrival_slot": 142,
+      "create_time": 7.1000000000000005,
+      "deadline": 7.934152295765873,
+      "priority": 2,
+      "dag_type": "general",
+      "edges": [
+        [
+          "t3",
+          "t6"
+        ],
+        [
+          "t4",
+          "t0"
+        ],
+        [
+          "t4",
+          "t1"
+        ],
+        [
+          "t4",
+          "t2"
+        ],
+        [
+          "t5",
+          "t2"
+        ],
+        [
+          "t7",
+          "t1"
+        ]
+      ],
+      "tasks": {
+        "t0": {
+          "compute_workload": 3464989193.3278847,
+          "input_size": 531.4519270750095,
+          "output_size": 269.5000799521695,
+          "predecessors": [
+            "t4"
+          ],
+          "task_type": 0
+        },
+        "t1": {
+          "compute_workload": 2830900463.4300666,
+          "input_size": 261.4314766267163,
+          "output_size": 78.91606510494722,
+          "predecessors": [
+            "t4",
+            "t7"
+          ],
+          "task_type": 1
+        },
+        "t2": {
+          "compute_workload": 941120131.1352319,
+          "input_size": 1261.753017809126,
+          "output_size": 327.5443598000093,
+          "predecessors": [
+            "t4",
+            "t5"
+          ],
+          "task_type": 1
+        },
+        "t3": {
+          "compute_workload": 2572706195.3695683,
+          "input_size": 1089.6508875851007,
+          "output_size": 447.0960588036176,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t4": {
+          "compute_workload": 4469163102.437988,
+          "input_size": 870.7228159638447,
+          "output_size": 482.6045615914178,
+          "predecessors": [],
+          "task_type": 0
+        },
+        "t5": {
+          "compute_workload": 2938471410.662068,
+          "input_size": 1024.1304949042196,
+          "output_size": 234.55508529863158,
+          "predecessors": [],
+          "task_type": 1
+        },
+        "t6": {
+          "compute_workload": 1315917108.6284258,
+          "input_size": 612.3563601473415,
+          "output_size": 364.1814352320738,
+          "predecessors": [
+            "t3"
+          ],
+          "task_type": 1
+        },
+        "t7": {
+          "compute_workload": 3442108966.159608,
+          "input_size": 421.47251230040445,
+          "output_size": 311.4798141687175,
+          "predecessors": [],
+          "task_type": 0
+        }
+      },
+      "preferred_agent_id": 2
+    }
+  ],
+  "preset": "settingC",
+  "env_flags": "--cloud_freq 20 --cloud_max_concurrency 4 --cloud_backhaul_mbps 50 --assign_before_decision --cdc_count_cloud_transfer --cloud_requires_edge_uplink --fix_cloud_load_obs --fix_edge_queue --deadline_slack 10 --cloud_max_concurrency 2",
+  "generation": {
+    "tool": "tools/generate_workflow_traces.py",
+    "created_unix": 1795253773.404417,
+    "training_seed_independent": true,
+    "policy_independent": true
+  },
+  "content_sha256": "2c8ca99ec037e738c1febffe5f4653400b563fd3418f37db347712ab73b4394d"
+}

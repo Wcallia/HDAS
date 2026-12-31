@@ -1,0 +1,199 @@
+{
+  "when_asia_shanghai": "2026-11-19 18:08:47 +0800",
+  "python": "D:\\python\\python.exe",
+  "sys_executable_this_process": "D:\\python\\python.exe",
+  "pythonpath": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103;E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\.venv_hdas\\Lib\\site-packages",
+  "venv_site_packages": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\.venv_hdas\\Lib\\site-packages",
+  "imports": {
+    "absl": {
+      "ok": true,
+      "file": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\.venv_hdas\\Lib\\site-packages\\absl\\__init__.py"
+    },
+    "absl.flags": {
+      "ok": true,
+      "file": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\.venv_hdas\\Lib\\site-packages\\absl\\flags\\__init__.py"
+    },
+    "gym": {
+      "ok": true,
+      "file": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\.venv_hdas\\Lib\\site-packages\\gym\\__init__.py"
+    },
+    "torch": {
+      "ok": true,
+      "file": "D:\\python\\lib\\site-packages\\torch\\__init__.py"
+    },
+    "numpy": {
+      "ok": true,
+      "file": "D:\\python\\lib\\site-packages\\numpy\\__init__.py"
+    },
+    "onpolicy.envs.my.dag_generator": {
+      "ok": true,
+      "file": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\onpolicy\\envs\\my\\dag_generator.py"
+    },
+    "onpolicy.envs.my.workflow_trace": {
+      "ok": true,
+      "file": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\onpolicy\\envs\\my\\workflow_trace.py"
+    },
+    "revision_experiment_path_exists": {
+      "ok": true,
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\tools\\revision_experiment.py"
+    },
+    "onpolicy.envs.my.MY_env": {
+      "ok": true,
+      "file": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\onpolicy\\envs\\my\\MY_env.py",
+      "note": "supplemental import after typo mec_env was recognized as a non-existent module"
+    },
+    "onpolicy.envs.my.environment": {
+      "ok": true,
+      "file": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\onpolicy\\envs\\my\\environment.py"
+    },
+    "onpolicy.envs.my.dag_workflow": {
+      "ok": true,
+      "file": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\onpolicy\\envs\\my\\dag_workflow.py"
+    },
+    "onpolicy.algorithms": {
+      "ok": true,
+      "file": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\onpolicy\\algorithms\\__init__.py"
+    }
+  },
+  "versions": {
+    "absl-py": "2.5.1",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "torch": "2.7.0+cu128",
+    "networkx": "3.4.2",
+    "gym": "0.26.2",
+    "PyYAML": "6.0.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9"
+  },
+  "helps": {
+    "generate_workflow_traces": {
+      "cmd": [
+        "D:\\python\\python.exe",
+        "-B",
+        "-u",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\tools\\generate_workflow_traces.py",
+        "--help"
+      ],
+      "cwd": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103",
+      "exit_code": 0,
+      "seconds": 0.427,
+      "log": "C:\\Users\\Administrator\\t159u\\scan\\smoke_t161u\\help_generate_workflow_traces.log",
+      "log_sha256": "3fb2adfbdf2a5ddc194403cc18ce8d2b30a34d9098791cf78444d90de15e1f6a",
+      "tail": [
+        "usage: generate_workflow_traces.py [-h] [--preset {settingA,settingC}]",
+        "                                   --seed_start SEED_START --seed_end SEED_END",
+        "                                   [--episode_length EPISODE_LENGTH]",
+        "                                   [--dag_ratio DAG_RATIO]",
+        "                                   [--dag_type DAG_TYPE]",
+        "                                   [--dag_num_tasks DAG_NUM_TASKS]",
+        "                                   [--deadline_slack DEADLINE_SLACK]",
+        "                                   [--reference_frequency REFERENCE_FREQUENCY]",
+        "                                   [--slot_time SLOT_TIME]",
+        "                                   [--num_agents NUM_AGENTS]",
+        "                                   [--out_root OUT_ROOT]",
+        "",
+        "options:",
+        "  -h, --help            show this help message and exit",
+        "  --preset {settingA,settingC}",
+        "  --seed_start SEED_START",
+        "  --seed_end SEED_END   inclusive",
+        "  --episode_length EPISODE_LENGTH",
+        "  --dag_ratio DAG_RATIO",
+        "  --dag_type DAG_TYPE",
+        "  --dag_num_tasks DAG_NUM_TASKS",
+        "  --deadline_slack DEADLINE_SLACK",
+        "                        override; default 10 for settingC else 5",
+        "  --reference_frequency REFERENCE_FREQUENCY",
+        "  --slot_time SLOT_TIME",
+        "  --num_agents NUM_AGENTS",
+        "  --out_root OUT_ROOT"
+      ],
+      "line_count": 27
+    },
+    "revision_experiment": {
+      "cmd": [
+        "D:\\python\\python.exe",
+        "-B",
+        "-u",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\tools\\revision_experiment.py",
+        "--help"
+      ],
+      "cwd": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103",
+      "exit_code": 0,
+      "seconds": 2.397,
+      "log": "C:\\Users\\Administrator\\t159u\\scan\\smoke_t161u\\help_revision_experiment.log",
+      "log_sha256": "6eb797f847c18f9d431d48fbf3befe58f86bf24e5630ee6594a890233517ec4c",
+      "tail": [
+        "",
+        "positional arguments:",
+        "  {train,evaluate}",
+        "",
+        "options:",
+        "  -h, --help            show this help message and exit",
+        "  --case {full,flat_hist,flat,flat_with_mask,no_dag,no_temporal,no_attention,no_grc,no_hierarchy}",
+        "  --seed SEED",
+        "  --steps STEPS",
+        "  --device {cpu,cuda}",
+        "  --baseline {heft,heft_legacy,cloud_greedy,cloud_greedy_legacy,cloud_greedy_lookahead,all_cloud,all_local,all_edge_nearest,least_loaded,eft_greedy,random}",
+        "  --env_flags ENV_FLAGS",
+        "                        extra env flags appended (train, and baseline",
+        "                        evaluate), e.g. \"--cloud_max_concurrency 8\"",
+        "  --output OUTPUT",
+        "  --preset PRESET       named env preset (tools/presets.py), prepended to",
+        "                        --env_flags",
+        "  --eval_episodes EVAL_EPISODES",
+        "                        number of fixed-cohort eval episodes; seeds are 10001",
+        "                        .. 10000+N",
+        "  --evaluation_dirname EVALUATION_DIRNAME",
+        "                        subdir under --output for eval artifacts (default",
+        "                        evaluation)",
+        "  --eval_seed_base EVAL_SEED_BASE",
+        "                        first eval seed (use 10021+ / 10041+ for held-out",
+        "                        cohorts)",
+        "  --workflow_trace_dir WORKFLOW_TRACE_DIR",
+        "                        directory of frozen exogenous traces",
+        "                        (test_seed_<N>.json); empty keeps legacy",
+        "                        DAGGenerator/arrival RNG behaviour"
+      ],
+      "line_count": 42
+    },
+    "train_adapted_madqn_settingA": {
+      "cmd": [
+        "D:\\python\\python.exe",
+        "-B",
+        "-u",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\onpolicy\\scripts\\train\\train_adapted_madqn_settingA.py",
+        "--help"
+      ],
+      "cwd": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103",
+      "exit_code": 0,
+      "seconds": 1.863,
+      "log": "C:\\Users\\Administrator\\t159u\\scan\\smoke_t161u\\help_train_adapted_madqn_settingA.log",
+      "log_sha256": "a39200b120a625739aeac78a88da70ffede0fe0b1b7d05c14f948d953db81336",
+      "tail": [
+        "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.",
+        "Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.",
+        "Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.",
+        "See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.",
+        "usage: train_adapted_madqn_settingA.py [-h] [--seed SEED]",
+        "                                       [--num_env_steps NUM_ENV_STEPS]",
+        "                                       --output OUTPUT [--env_flags ENV_FLAGS]",
+        "                                       [--device DEVICE] [--preset PRESET]",
+        "",
+        "options:",
+        "  -h, --help            show this help message and exit",
+        "  --seed SEED",
+        "  --num_env_steps NUM_ENV_STEPS",
+        "  --output OUTPUT",
+        "  --env_flags ENV_FLAGS",
+        "  --device DEVICE",
+        "  --preset PRESET"
+      ],
+      "line_count": 17
+    }
+  },
+  "forbidden_argv_check": "no 25001/21001/23001 used",
+  "pass": true,
+  "note": "Initial smoke_report marked pass=False solely because of a typo import onpolicy.envs.mec_env (module does not exist). All real entry imports and all three --help commands exited 0. absl-py 2.5.1 loaded from .venv_hdas."
+}

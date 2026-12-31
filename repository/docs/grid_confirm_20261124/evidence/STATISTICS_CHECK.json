@@ -1,0 +1,73 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "n": 5,
+      "paired": {
+        "n_blocks": 5,
+        "mean_difference": 0.16,
+        "sd": 0.23021728866442676,
+        "t": 1.5540573797716228,
+        "df": 4,
+        "ci95_two_sided": [
+          -0.1258525190987028,
+          0.4458525190987028
+        ],
+        "p_one_sided": 0.09756895879302672,
+        "wins": 4,
+        "ties": 0,
+        "losses": 1,
+        "mean_strictly_positive": true
+      },
+      "scipy_p": 0.09756895879302672
+    },
+    {
+      "n": 5,
+      "paired": {
+        "n_blocks": 5,
+        "mean_difference": -0.15999999999999998,
+        "sd": 0.23021728866442678,
+        "t": -1.5540573797716224,
+        "df": 4,
+        "ci95_two_sided": [
+          -0.4458525190987028,
+          0.12585251909870288
+        ],
+        "p_one_sided": 0.9024310412069733,
+        "wins": 1,
+        "ties": 0,
+        "losses": 4,
+        "mean_strictly_positive": false
+      },
+      "scipy_p": 0.9024310412069733
+    },
+    {
+      "n": 200,
+      "paired": {
+        "n_blocks": 200,
+        "mean_difference": 0.024999999999999994,
+        "sd": 0.031993519078063436,
+        "t": 11.050781557683973,
+        "df": 199,
+        "ci95_two_sided": [
+          0.02053887538642407,
+          0.029461124613575917
+        ],
+        "p_one_sided": 9.548502402626572e-23,
+        "wins": 145,
+        "ties": 0,
+        "losses": 55,
+        "mean_strictly_positive": true
+      },
+      "scipy_p": 9.548502402626915e-23
+    }
+  ],
+  "Holm_manual_example": true,
+  "constant_difference_convention": true,
+  "block_n_200_not_800": true,
+  "mean_not_max": true,
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "python": "3.10.9 (tags/v3.10.9:1dd9be6, Dec  6 2022, 20:01:21) [MSC v.1934 64 bit (AMD64)]",
+  "utc": 1795504987.4348488
+}

@@ -1,0 +1,461 @@
+{
+  "by_A_scene": {
+    "A_s1": {
+      "C0": {
+        "Aonly": 3,
+        "EFTonly": 4,
+        "both": 1995,
+        "neither": 0,
+        "n_common_admitted": 2002,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": -1,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "slack3": {
+        "Aonly": 368,
+        "EFTonly": 395,
+        "both": 629,
+        "neither": 610,
+        "n_common_admitted": 2002,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": -27,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "ratio20": {
+        "Aonly": 52,
+        "EFTonly": 44,
+        "both": 3859,
+        "neither": 64,
+        "n_common_admitted": 4019,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": 8,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "stress": {
+        "Aonly": 298,
+        "EFTonly": 269,
+        "both": 318,
+        "neither": 3134,
+        "n_common_admitted": 4019,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": 29,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      }
+    },
+    "A_s2": {
+      "C0": {
+        "Aonly": 3,
+        "EFTonly": 6,
+        "both": 1993,
+        "neither": 0,
+        "n_common_admitted": 2002,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": -3,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "slack3": {
+        "Aonly": 368,
+        "EFTonly": 418,
+        "both": 606,
+        "neither": 610,
+        "n_common_admitted": 2002,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": -50,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "ratio20": {
+        "Aonly": 56,
+        "EFTonly": 51,
+        "both": 3852,
+        "neither": 60,
+        "n_common_admitted": 4019,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": 5,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "stress": {
+        "Aonly": 313,
+        "EFTonly": 270,
+        "both": 317,
+        "neither": 3119,
+        "n_common_admitted": 4019,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": 43,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      }
+    },
+    "A_s3": {
+      "C0": {
+        "Aonly": 3,
+        "EFTonly": 5,
+        "both": 1994,
+        "neither": 0,
+        "n_common_admitted": 2002,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": -2,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "slack3": {
+        "Aonly": 386,
+        "EFTonly": 418,
+        "both": 606,
+        "neither": 592,
+        "n_common_admitted": 2002,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": -32,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "ratio20": {
+        "Aonly": 59,
+        "EFTonly": 52,
+        "both": 3851,
+        "neither": 57,
+        "n_common_admitted": 4019,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": 7,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "stress": {
+        "Aonly": 289,
+        "EFTonly": 274,
+        "both": 313,
+        "neither": 3143,
+        "n_common_admitted": 4019,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": 15,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      }
+    },
+    "A_s4": {
+      "C0": {
+        "Aonly": 3,
+        "EFTonly": 6,
+        "both": 1993,
+        "neither": 0,
+        "n_common_admitted": 2002,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": -3,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "slack3": {
+        "Aonly": 358,
+        "EFTonly": 422,
+        "both": 602,
+        "neither": 620,
+        "n_common_admitted": 2002,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": -64,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "ratio20": {
+        "Aonly": 50,
+        "EFTonly": 59,
+        "both": 3844,
+        "neither": 66,
+        "n_common_admitted": 4019,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": -9,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      },
+      "stress": {
+        "Aonly": 302,
+        "EFTonly": 284,
+        "both": 303,
+        "neither": 3130,
+        "n_common_admitted": 4019,
+        "n_admitted_Aonly": 0,
+        "n_admitted_EFTonly": 0,
+        "n_admitted_neither_but_in_trace": 0,
+        "net_Aonly_minus_EFTonly": 18,
+        "note": "net workflow-count difference is not the official macro WSR difference"
+      }
+    }
+  },
+  "summed_A_by_scene": {
+    "C0": {
+      "Aonly": 12,
+      "EFTonly": 21,
+      "both": 7975,
+      "neither": 0,
+      "n_common_admitted": 8008,
+      "n_admitted_Aonly": 0,
+      "n_admitted_EFTonly": 0,
+      "n_admitted_neither_but_in_trace": 0,
+      "net_Aonly_minus_EFTonly": -9,
+      "note": "summed over A_s1-4; this pools training seeds as counts, not the official equal-weight macro"
+    },
+    "slack3": {
+      "Aonly": 1480,
+      "EFTonly": 1653,
+      "both": 2443,
+      "neither": 2432,
+      "n_common_admitted": 8008,
+      "n_admitted_Aonly": 0,
+      "n_admitted_EFTonly": 0,
+      "n_admitted_neither_but_in_trace": 0,
+      "net_Aonly_minus_EFTonly": -173,
+      "note": "summed over A_s1-4; this pools training seeds as counts, not the official equal-weight macro"
+    },
+    "ratio20": {
+      "Aonly": 217,
+      "EFTonly": 206,
+      "both": 15406,
+      "neither": 247,
+      "n_common_admitted": 16076,
+      "n_admitted_Aonly": 0,
+      "n_admitted_EFTonly": 0,
+      "n_admitted_neither_but_in_trace": 0,
+      "net_Aonly_minus_EFTonly": 11,
+      "note": "summed over A_s1-4; this pools training seeds as counts, not the official equal-weight macro"
+    },
+    "stress": {
+      "Aonly": 1202,
+      "EFTonly": 1097,
+      "both": 1251,
+      "neither": 12526,
+      "n_common_admitted": 16076,
+      "n_admitted_Aonly": 0,
+      "n_admitted_EFTonly": 0,
+      "n_admitted_neither_but_in_trace": 0,
+      "net_Aonly_minus_EFTonly": 105,
+      "note": "summed over A_s1-4; this pools training seeds as counts, not the official equal-weight macro"
+    }
+  },
+  "outcome_xtab": {
+    "A_s1": {
+      "C0": {
+        "late|success": 3,
+        "success|late": 2,
+        "success|success": 1995,
+        "success|unfinished": 1,
+        "unfinished|success": 1
+      },
+      "slack3": {
+        "failed|failed": 2,
+        "failed|late": 15,
+        "failed|success": 4,
+        "failed|unfinished": 1,
+        "late|failed": 16,
+        "late|late": 495,
+        "late|success": 345,
+        "late|unfinished": 20,
+        "success|failed": 5,
+        "success|late": 319,
+        "success|success": 629,
+        "success|unfinished": 44,
+        "unfinished|late": 18,
+        "unfinished|success": 46,
+        "unfinished|unfinished": 43
+      },
+      "ratio20": {
+        "late|late": 51,
+        "late|success": 37,
+        "late|unfinished": 3,
+        "success|late": 46,
+        "success|success": 3859,
+        "success|unfinished": 6,
+        "unfinished|late": 4,
+        "unfinished|success": 7,
+        "unfinished|unfinished": 6
+      },
+      "stress": {
+        "failed|late": 3,
+        "failed|success": 1,
+        "late|failed": 3,
+        "late|late": 1499,
+        "late|success": 251,
+        "late|unfinished": 191,
+        "success|late": 290,
+        "success|success": 318,
+        "success|unfinished": 8,
+        "unfinished|late": 110,
+        "unfinished|success": 17,
+        "unfinished|unfinished": 1328
+      }
+    },
+    "A_s2": {
+      "C0": {
+        "late|success": 5,
+        "success|late": 2,
+        "success|success": 1993,
+        "success|unfinished": 1,
+        "unfinished|success": 1
+      },
+      "slack3": {
+        "failed|failed": 2,
+        "failed|late": 23,
+        "failed|success": 7,
+        "failed|unfinished": 2,
+        "late|failed": 15,
+        "late|late": 494,
+        "late|success": 371,
+        "late|unfinished": 15,
+        "success|failed": 6,
+        "success|late": 312,
+        "success|success": 606,
+        "success|unfinished": 50,
+        "unfinished|late": 18,
+        "unfinished|success": 40,
+        "unfinished|unfinished": 41
+      },
+      "ratio20": {
+        "late|late": 50,
+        "late|success": 43,
+        "late|unfinished": 2,
+        "success|late": 49,
+        "success|success": 3852,
+        "success|unfinished": 7,
+        "unfinished|late": 2,
+        "unfinished|success": 8,
+        "unfinished|unfinished": 6
+      },
+      "stress": {
+        "failed|failed": 1,
+        "failed|success": 2,
+        "late|failed": 2,
+        "late|late": 1482,
+        "late|success": 254,
+        "late|unfinished": 181,
+        "success|late": 296,
+        "success|success": 317,
+        "success|unfinished": 17,
+        "unfinished|late": 124,
+        "unfinished|success": 14,
+        "unfinished|unfinished": 1329
+      }
+    },
+    "A_s3": {
+      "C0": {
+        "late|success": 4,
+        "success|late": 2,
+        "success|success": 1994,
+        "success|unfinished": 1,
+        "unfinished|success": 1
+      },
+      "slack3": {
+        "failed|failed": 5,
+        "failed|late": 16,
+        "failed|success": 5,
+        "late|failed": 13,
+        "late|late": 485,
+        "late|success": 380,
+        "late|unfinished": 17,
+        "success|failed": 5,
+        "success|late": 329,
+        "success|success": 606,
+        "success|unfinished": 52,
+        "unfinished|late": 17,
+        "unfinished|success": 33,
+        "unfinished|unfinished": 39
+      },
+      "ratio20": {
+        "late|late": 46,
+        "late|success": 45,
+        "late|unfinished": 2,
+        "success|late": 51,
+        "success|success": 3851,
+        "success|unfinished": 8,
+        "unfinished|late": 4,
+        "unfinished|success": 7,
+        "unfinished|unfinished": 5
+      },
+      "stress": {
+        "failed|late": 1,
+        "failed|success": 1,
+        "late|failed": 2,
+        "late|late": 1498,
+        "late|success": 258,
+        "late|unfinished": 187,
+        "success|failed": 1,
+        "success|late": 281,
+        "success|success": 313,
+        "success|unfinished": 7,
+        "unfinished|late": 122,
+        "unfinished|success": 15,
+        "unfinished|unfinished": 1333
+      }
+    },
+    "A_s4": {
+      "C0": {
+        "late|success": 3,
+        "success|late": 2,
+        "success|success": 1993,
+        "success|unfinished": 1,
+        "unfinished|success": 3
+      },
+      "slack3": {
+        "failed|failed": 4,
+        "failed|late": 24,
+        "failed|success": 15,
+        "failed|unfinished": 1,
+        "late|failed": 16,
+        "late|late": 495,
+        "late|success": 357,
+        "late|unfinished": 19,
+        "success|failed": 3,
+        "success|late": 308,
+        "success|success": 602,
+        "success|unfinished": 47,
+        "unfinished|late": 20,
+        "unfinished|success": 50,
+        "unfinished|unfinished": 41
+      },
+      "ratio20": {
+        "late|late": 53,
+        "late|success": 56,
+        "late|unfinished": 1,
+        "success|late": 44,
+        "success|success": 3844,
+        "success|unfinished": 6,
+        "unfinished|late": 4,
+        "unfinished|success": 3,
+        "unfinished|unfinished": 8
+      },
+      "stress": {
+        "failed|failed": 1,
+        "failed|late": 2,
+        "late|failed": 1,
+        "late|late": 1486,
+        "late|success": 269,
+        "late|unfinished": 175,
+        "success|late": 288,
+        "success|success": 303,
+        "success|unfinished": 14,
+        "unfinished|failed": 1,
+        "unfinished|late": 126,
+        "unfinished|success": 15,
+        "unfinished|unfinished": 1338
+      }
+    }
+  }
+}

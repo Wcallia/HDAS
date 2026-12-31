@@ -1,0 +1,15 @@
+{
+  "record_time_asia_shanghai": "2026-11-20 18:18:56",
+  "authorization": "t177u technical recovery only (2026-11-20 18:10 Asia/Shanghai)",
+  "started_recovery_driver": false,
+  "claimed_recovered": false,
+  "head_at_check": "181e013e208c6efbdc49cec407e93d10b97bc398",
+  "trace_hashes_sha256": "5a8484fefd44082e9f1cfc2659ee88ecc4cbda0e73bf0788c86ca5ce4c745dab",
+  "live_driver": false,
+  "stale_lock_left_in_place": true,
+  "stale_lock_pid": 126288,
+  "official_metrics_reconstructable_from_328": false,
+  "per_episode_independent_seeding": true,
+  "cuda_manual_seed_in_evaluate_or_env_seed": false,
+  "original_entry_would_hit_resume_gap": true
+}

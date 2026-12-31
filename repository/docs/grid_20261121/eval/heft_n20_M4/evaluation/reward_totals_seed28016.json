@@ -1,0 +1,11 @@
+{
+  "test_seed": 28016,
+  "sum_r_task": 0.0,
+  "sum_r_workflow_raw": 0.0,
+  "sum_r_system": 0.0,
+  "sum_cloud_cost_penalty": 0.0,
+  "sum_r_total": 0.0,
+  "n_workflow_terminal_events": 0,
+  "n_agent_steps": 0,
+  "note": "sum_r_total uses scenario weights omega_1*r_task + gamma_wf*r_workflow + omega_2*r_system - cloud_pen; r_system is shared world term counted once per agent per slot"
+}

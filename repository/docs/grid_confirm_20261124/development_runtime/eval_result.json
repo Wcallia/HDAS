@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "completed": [
+    "hdas_s1_n8_M4",
+    "hdas_s1_n8_M8",
+    "hdas_s1_n20_M4",
+    "hdas_s1_n20_M8",
+    "flat_s91993_n8_M4",
+    "flat_s91993_n8_M8",
+    "flat_s91993_n20_M4",
+    "flat_s91993_n20_M8",
+    "madqn_s91994_n8_M4",
+    "madqn_s91994_n8_M8",
+    "madqn_s91994_n20_M4",
+    "madqn_s91994_n20_M8",
+    "heft_s0_n8_M4",
+    "heft_s0_n8_M8",
+    "heft_s0_n20_M4",
+    "heft_s0_n20_M8",
+    "cloud_greedy_s0_n8_M4",
+    "cloud_greedy_s0_n8_M8",
+    "cloud_greedy_s0_n20_M4",
+    "cloud_greedy_s0_n20_M8"
+  ],
+  "failed": [],
+  "seconds": 90.21799999987707,
+  "git": "98dcd0d778bd11d45458eb9e04577e5f89cc49a8"
+}

@@ -1,0 +1,22 @@
+{
+  "driver.py": "42d7fabe8b6f738729df87560f3009de502f63025f74ba595da97caf8b100972",
+  "independent.py": "041cdd48f262fd8b4ab872188c9c35edc87e590bd9028b7ddcae1d4e7d9bcb8d",
+  "p16_closure_evidence.zip": "324ead85d1ec4ccafd4208d8d3baec034962cfcd985d28258e0f258d220a7161",
+  "p16_recovery_evidence.zip": "1d8ae804d4ecd328dd97a90a4614c43b03a30e165bcb8ba45efa10939e272960",
+  "reproduce_windows_replace.py": "01f545f5842115ded6c9b41edfc8f8ae861ade125be5a8b118ca2d853d3ef191",
+  "reproduction_report.json": "0cba775694103c599634f9606c4eab710237474bb457c5f515d98e1bd7315045",
+  "settings.py": "ff0e7ed5c6a01419262b762d2e6b8bc04e12e06dd5c0403c8ff43f89599f5be0",
+  "SHA256SUMS_CLOSURE.json": "aed358afb3b4d89918cb6b6c11ed967bf66ee14481c04a42fda5ad8dc68cac4d",
+  "supervise.py": "ffb346d2f423b2ea3ef275018e5dbef56b16736df214aea517f621e10e3a346d",
+  "test_driver_fixes.py": "a413caf23d05fbadb922c5a3caf7a51d88a58c2d05c46aca5920cc3409a9af11",
+  "test_verification_results.json": "0d54fb6452cd19bdf18bae7a4db1200a636eeafaf3cd0abfb63b4538d9e999f8",
+  "VERIFICATION_REPORT.md": "403113337c831351471e652a99fd39777e2de1621ffc0acfc4abcdce66430dfd",
+  "verify.py": "c11e9f42cbea3a79035a690617b7a1675ad7ded82426d4a58ecf15d54dbdfd81",
+  "worker.py": "b4459e25080d3869319968cebeb4ea3b3440b1cdf01bcae12b414ba467d5be4d",
+  "faulty_v1/driver.py": "b83fbd277d2cdd460941e3caf1717456b46b8c2e10f73e8db65505509d51e6c7",
+  "faulty_v1/settings.py": "89773022674a44032fd220c49d391bda19e6630304202e14c10b0a34acaf2859",
+  "faulty_v1/supervise.py": "8288c8ac93452163f9460a4a91a3c8fd457a16e6f33597ef5714253cdcd9b44b",
+  "__pycache__/settings.cpython-310.pyc": "534dda5475297e7f32f78e0b5b6ae46ae77b2c068a50d9f6faaa07be94e36d72",
+  "__pycache__/settings.cpython-313.pyc": "feaa9bd08155e8b8128430499edd9f70fc91bad90d4abb1861fb6a4475cabcdc",
+  "__pycache__/worker.cpython-310.pyc": "f6237c53c9733db7795497c23d017ae10e3eacd3598d2c350c9376f6accfadb0"
+}

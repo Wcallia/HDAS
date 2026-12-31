@@ -1,0 +1,58 @@
+{
+  "dest": "D:\\hdas_t164u\\t178u_vis_test\\closeonly",
+  "exit_code": 0,
+  "seconds": 29.433152437210083,
+  "skip_visual": false,
+  "visualize_py_sha256": "48a00ff6a6512fe9c92f4f590aef6b62db1a202b433994bc528f0982de39a80c",
+  "skip_env": null,
+  "summary_sha256": "6df6498dc6ea02e82e58540bde4f5c3d76e926995b64d46d5a1599680283c64a",
+  "workflows_sha256": "9639ba4a5757e5a7c946cfed715a35e441642a9f1cfe0c16951e3c01a4e302da",
+  "episode_files": {
+    "25001": {
+      "actions": "2b5d3aa2f79b0788277cc94e583dcdfd22f82d1677b6b231d0c011425baed918",
+      "assignments": "9bdfb73db7fbf764fa8758701356af76bae88f57257518c2548c0979d04ea26a",
+      "decisions": "52ae315e0153dda168a73b70e976cb65d83b8760ca5da7ca110307dd26102278",
+      "exo": "633bdef1a81bc34d3b8b266f9ca628c591b22d7f323154d2d13fe13391365afd",
+      "exo_hashes": "1178e6bee416ce3d7f04b625df6801054085e704d6c6da8ddba00cdacea497e6"
+    },
+    "25002": {
+      "actions": "5adbd15bb40b31106d1820e2a5f22c476458319ee41f136a99983203d4270e64",
+      "assignments": "ee1b5502266a84c66a30802aea83397726042f911a22b2f5ae24a25062b0c1b4",
+      "decisions": "0d9d4c0cd19fe7df62437da14aea318673f7a39706b2ebb3d51121b4e8906bad",
+      "exo": "1a70ffc915f6e31b591771030999035b48776b6542c2a0f0828eac68d5fea617",
+      "exo_hashes": "742789e39be2ee8c4a3a0f274049c204b820bcca4b700b03280f99140dcf093c"
+    }
+  },
+  "episodes": [
+    {
+      "test_seed": 25001,
+      "arrived": 9,
+      "admitted": 9,
+      "completed": 9,
+      "success": 9,
+      "late": 0,
+      "failed": 0,
+      "unfinished": 0,
+      "WSR": 100.0,
+      "AMS": 2.2477236377451906,
+      "CDC": 3601.572422186966,
+      "final_slot": 361,
+      "exo_trail_sha256": "65137dc8ccc3f2e8e2bf6181fd12808eaac076fe0fddf4b51597287b2cdd7564"
+    },
+    {
+      "test_seed": 25002,
+      "arrived": 10,
+      "admitted": 10,
+      "completed": 10,
+      "success": 10,
+      "late": 0,
+      "failed": 0,
+      "unfinished": 0,
+      "WSR": 100.0,
+      "AMS": 2.5031410878677653,
+      "CDC": 3784.9847645860914,
+      "final_slot": 347,
+      "exo_trail_sha256": "eb758fa8015486f3ff8860256f185cf76995a60cf266d8f41d2e6ed82e7c67f1"
+    }
+  ]
+}

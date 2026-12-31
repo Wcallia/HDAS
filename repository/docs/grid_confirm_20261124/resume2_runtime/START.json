@@ -1,0 +1,28 @@
+{
+  "pid": 156468,
+  "utc": 1795516851.8603148,
+  "git": "251a45df5d1f38ac2b20b67217cd9020857f7998",
+  "budget_prior_charge": 10212.720008437987,
+  "remaining_jobs": 41,
+  "reused_jobs": [
+    "hdas_s1_n8_M4",
+    "hdas_s1_n8_M8",
+    "hdas_s1_n20_M4",
+    "hdas_s1_n20_M8",
+    "hdas_s2_n8_M4",
+    "hdas_s2_n8_M8",
+    "hdas_s2_n20_M4",
+    "hdas_s2_n20_M8",
+    "hdas_s3_n8_M4",
+    "hdas_s3_n8_M8",
+    "hdas_s3_n20_M4",
+    "hdas_s3_n20_M8",
+    "hdas_s4_n8_M4",
+    "hdas_s4_n8_M8",
+    "hdas_s4_n20_M4"
+  ],
+  "deadline_utc": 1795549839.1403065,
+  "sealed_wait_since_absence_seconds": 701.9135327339172,
+  "preflight_sha256": "56e8aea6312339ccf85e93bd03d04fd316de4c9faec17090fb337b0f7f3c10a7",
+  "heartbeat_contract": "append-only heartbeat.jsonl; no replace"
+}

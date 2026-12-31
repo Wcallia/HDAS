@@ -1,0 +1,5 @@
+{
+  "pass": true,
+  "diffs": [],
+  "scope": "2 already-used development inputs per cell; no final tests"
+}

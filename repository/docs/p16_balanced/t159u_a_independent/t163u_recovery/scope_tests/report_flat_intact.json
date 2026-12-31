@@ -1,0 +1,154 @@
+{
+  "ok": true,
+  "errors": [],
+  "n_jobs": 1,
+  "jobs": [
+    "flat_s1_C0"
+  ],
+  "job_specs": [
+    {
+      "name": "flat_s1_C0",
+      "arm": "flat",
+      "seed": 1,
+      "scenario": "C0",
+      "settings": {
+        "deadline_slack": 10,
+        "dag_num_tasks": 8,
+        "dag_ratio": 10
+      },
+      "dest": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\output\\eval\\flat_s1_C0",
+      "models": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models",
+      "source": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact",
+      "traces": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\traces\\C0\\settingC_25001-25020",
+      "cmd": [
+        "D:\\python\\python.exe",
+        "-B",
+        "-u",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\tools\\revision_experiment.py",
+        "evaluate",
+        "--output",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\output\\eval\\flat_s1_C0",
+        "--eval_episodes",
+        "20",
+        "--eval_seed_base",
+        "25001",
+        "--evaluation_dirname",
+        "evaluation",
+        "--workflow_trace_dir",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\traces\\C0\\settingC_25001-25020",
+        "--device",
+        "cuda"
+      ]
+    }
+  ],
+  "input_root": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact",
+  "output_root": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\output",
+  "eval_subprocesses_started": 0,
+  "fixture": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\t159u_a_independent\\t163u_recovery\\scope_tests\\fixture_flat_intact.json",
+  "seed_traces": 20,
+  "load_checks": [
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent0.pt",
+      "file": "actor_agent0.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent1.pt",
+      "file": "actor_agent1.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent2.pt",
+      "file": "actor_agent2.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent3.pt",
+      "file": "actor_agent3.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent4.pt",
+      "file": "actor_agent4.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent5.pt",
+      "file": "actor_agent5.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent6.pt",
+      "file": "actor_agent6.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent7.pt",
+      "file": "actor_agent7.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent8.pt",
+      "file": "actor_agent8.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\models\\actor_agent9.pt",
+      "file": "actor_agent9.pt",
+      "arm": "flat",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    }
+  ],
+  "load_check_count": 10,
+  "load_check_files": [
+    "actor_agent0.pt",
+    "actor_agent1.pt",
+    "actor_agent2.pt",
+    "actor_agent3.pt",
+    "actor_agent4.pt",
+    "actor_agent5.pt",
+    "actor_agent6.pt",
+    "actor_agent7.pt",
+    "actor_agent8.pt",
+    "actor_agent9.pt"
+  ]
+}

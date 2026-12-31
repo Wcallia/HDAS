@@ -1,0 +1,879 @@
+{
+  "audit_time_asia_shanghai": "2026-11-20 10:49:45",
+  "method": "Updated t159u identity audit: extract all identity JSON fields and path ranges; do not assume 26001 or any candidate a priori. Sealed 21001-21020 and 23001-23020 trace/frozen directories are not entered. Weight/tensor bytes are not grepped.",
+  "roots": [
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data",
+    "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\data"
+  ],
+  "identity_fields": [
+    "test_seed",
+    "eval_seed_base",
+    "seed_start",
+    "seed_end",
+    "eval_seed",
+    "replay_seed",
+    "seed_base",
+    "train_seed",
+    "generator_seed",
+    "workflow_seed"
+  ],
+  "commands": [
+    "stream all text/jsonl files >=50MB for identity fields only"
+  ],
+  "inaccessible": [],
+  "large_files": [
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\arch_v2\\logit_probe.jsonl",
+      "exists": true,
+      "bytes": 895737024,
+      "lines": 3139367,
+      "field_hits": 0,
+      "unique_values": [],
+      "n_unique": 0,
+      "examples": []
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\t146u_frozen_replay\\_failed\\heft_slack3_ts19001_wrongflags_20261112_151743\\t146u_trace.jsonl",
+      "exists": true,
+      "bytes": 94914608,
+      "lines": 234,
+      "field_hits": 0,
+      "unique_values": [],
+      "n_unique": 0,
+      "examples": []
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\t146u_frozen_replay\\_failed\\heft_slack3_ts19003_wrongflags_20261112_151743\\t146u_trace.jsonl",
+      "exists": true,
+      "bytes": 84571488,
+      "lines": 224,
+      "field_hits": 0,
+      "unique_values": [],
+      "n_unique": 0,
+      "examples": []
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p13_prior_scale_20261111\\t146u_frozen_replay\\_failed\\heft_slack3_ts19002_wrongflags_20261112_151743\\t146u_trace.jsonl",
+      "exists": true,
+      "bytes": 75555888,
+      "lines": 201,
+      "field_hits": 0,
+      "unique_values": [],
+      "n_unique": 0,
+      "examples": []
+    }
+  ],
+  "volume": {
+    "n_files_seen": 170220,
+    "n_dirs_seen": 8910,
+    "binary_or_media_files": 61886,
+    "binary_or_media_bytes": 57338643730,
+    "binary_or_media_GiB": 53.401,
+    "settingC_dirs": [
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\c0_r1\\va_confirmation_20261102\\traces\\settingC_11001-11020",
+        "range": "11001-11020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\c0_r1\\va_confirmation_20261102\\traces\\settingC_12001-12020",
+        "range": "12001-12020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_10021-10040",
+        "range": "10021-10040"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_10041-10060",
+        "range": "10041-10060"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_13001-13020",
+        "range": "13001-13020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_14001-14020",
+        "range": "14001-14020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_17001-17020",
+        "range": "17001-17020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_18001-18020",
+        "range": "18001-18020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_19001-19020",
+        "range": "19001-19020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_20001-20020",
+        "range": "20001-20020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_20001-20020_ratio20",
+        "range": "20001-20020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_20001-20020_slack3",
+        "range": "20001-20020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_20001-20020_stress",
+        "range": "20001-20020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_22001-22020",
+        "range": "22001-22020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_22001-22020_ratio20",
+        "range": "22001-22020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_22001-22020_slack3",
+        "range": "22001-22020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\frozen_traces\\settingC_22001-22020_stress",
+        "range": "22001-22020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t161u_recover1\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t161u_recover1\\traces\\ratio20\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t161u_recover1\\traces\\slack3\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t161u_recover1\\traces\\stress\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t162u_eval1\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t162u_eval1\\traces\\ratio20\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t162u_eval1\\traces\\slack3\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t162u_eval1\\traces\\stress\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t163u_eval1\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t163u_eval1\\traces\\ratio20\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t163u_eval1\\traces\\slack3\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t163u_eval1\\traces\\stress\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\badhash\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\intact\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_bad_actor\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_bad_ts\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_intact\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_bad_ts\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_intact\\traces\\C0\\settingC_25001-25020",
+        "range": "25001-25020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_balanced_20261117\\traces\\C0\\settingC_24001-24020",
+        "range": "24001-24020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_balanced_20261117\\traces\\ratio20\\settingC_24001-24020",
+        "range": "24001-24020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_balanced_20261117\\traces\\slack3\\settingC_24001-24020",
+        "range": "24001-24020"
+      },
+      {
+        "dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_balanced_20261117\\traces\\stress\\settingC_24001-24020",
+        "range": "24001-24020"
+      }
+    ]
+  },
+  "stats": {
+    "scanned": 108302,
+    "jsonl": 72429,
+    "skipped_bin": 61886,
+    "skipped_sealed_dirs": 0,
+    "skipped_large_streamed": 4,
+    "read_fail": 0,
+    "files_with_fields": 0,
+    "seconds": 525.7302529811859
+  },
+  "read_fail_examples": [],
+  "skipped_sealed_dirs": [],
+  "ledgers_checked": [
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p10_decision_diag\\REPLAY_LEDGER.md",
+      "size": 2844
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p11_heft_residual\\REPLAY_LEDGER.md",
+      "size": 852
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p12_eft_prior\\REPLAY_LEDGER.md",
+      "size": 1479
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p13_prior_scale\\REPLAY_LEDGER.md",
+      "size": 1812
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p14_eft_kl\\REPLAY_LEDGER.md",
+      "size": 5174
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p14_eft_kl\\REPLAY_LEDGER_AMENDMENT.md",
+      "size": 1315
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p15_eft_kl\\REPLAY_LEDGER.md",
+      "size": 6887
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\REPLAY_LEDGER.md",
+      "size": 1778
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\recovery\\REPLAY_LEDGER_RECOVERY3.md",
+      "size": 2376
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p6_mixed_attribution\\REPLAY_LEDGER.md",
+      "size": 7061
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p7_training_dynamics\\REPLAY_LEDGER.md",
+      "size": 7061
+    },
+    {
+      "path": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p9_hdas_vs_heft\\REPLAY_LEDGER.md",
+      "size": 7061
+    }
+  ],
+  "occupied_intervals": [
+    {
+      "start": 1,
+      "end": 4,
+      "n": 4
+    },
+    {
+      "start": 13,
+      "end": 13,
+      "n": 1
+    },
+    {
+      "start": 1154,
+      "end": 1155,
+      "n": 2
+    },
+    {
+      "start": 10001,
+      "end": 10060,
+      "n": 60
+    },
+    {
+      "start": 11001,
+      "end": 12020,
+      "n": 1020
+    },
+    {
+      "start": 13001,
+      "end": 13020,
+      "n": 20
+    },
+    {
+      "start": 14001,
+      "end": 14060,
+      "n": 60
+    },
+    {
+      "start": 15001,
+      "end": 15060,
+      "n": 60
+    },
+    {
+      "start": 16001,
+      "end": 16020,
+      "n": 20
+    },
+    {
+      "start": 17001,
+      "end": 19020,
+      "n": 2020
+    },
+    {
+      "start": 19901,
+      "end": 19904,
+      "n": 4
+    },
+    {
+      "start": 20001,
+      "end": 20040,
+      "n": 40
+    },
+    {
+      "start": 21001,
+      "end": 21020,
+      "n": 20
+    },
+    {
+      "start": 21901,
+      "end": 21904,
+      "n": 4
+    },
+    {
+      "start": 21911,
+      "end": 21911,
+      "n": 1
+    },
+    {
+      "start": 22001,
+      "end": 22020,
+      "n": 20
+    },
+    {
+      "start": 23001,
+      "end": 23020,
+      "n": 20
+    },
+    {
+      "start": 24001,
+      "end": 24020,
+      "n": 20
+    },
+    {
+      "start": 25001,
+      "end": 25020,
+      "n": 20
+    },
+    {
+      "start": 25931,
+      "end": 25938,
+      "n": 8
+    },
+    {
+      "start": 26931,
+      "end": 26931,
+      "n": 1
+    }
+  ],
+  "n_occupied_ids": 3425,
+  "n_unique_source_ids": 336,
+  "max_eval_like_id_ge_10001": 26931,
+  "clean_200_windows_10000_39999_disjoint_sample": [
+    {
+      "start": 10061,
+      "end": 10260
+    },
+    {
+      "start": 10261,
+      "end": 10460
+    },
+    {
+      "start": 10461,
+      "end": 10660
+    },
+    {
+      "start": 10661,
+      "end": 10860
+    },
+    {
+      "start": 12021,
+      "end": 12220
+    },
+    {
+      "start": 12221,
+      "end": 12420
+    },
+    {
+      "start": 12421,
+      "end": 12620
+    },
+    {
+      "start": 12621,
+      "end": 12820
+    },
+    {
+      "start": 13021,
+      "end": 13220
+    },
+    {
+      "start": 13221,
+      "end": 13420
+    },
+    {
+      "start": 13421,
+      "end": 13620
+    },
+    {
+      "start": 13621,
+      "end": 13820
+    },
+    {
+      "start": 14061,
+      "end": 14260
+    },
+    {
+      "start": 14261,
+      "end": 14460
+    },
+    {
+      "start": 14461,
+      "end": 14660
+    },
+    {
+      "start": 14661,
+      "end": 14860
+    },
+    {
+      "start": 15061,
+      "end": 15260
+    },
+    {
+      "start": 15261,
+      "end": 15460
+    },
+    {
+      "start": 15461,
+      "end": 15660
+    },
+    {
+      "start": 15661,
+      "end": 15860
+    },
+    {
+      "start": 16021,
+      "end": 16220
+    },
+    {
+      "start": 16221,
+      "end": 16420
+    },
+    {
+      "start": 16421,
+      "end": 16620
+    },
+    {
+      "start": 16621,
+      "end": 16820
+    },
+    {
+      "start": 19021,
+      "end": 19220
+    },
+    {
+      "start": 19221,
+      "end": 19420
+    },
+    {
+      "start": 19421,
+      "end": 19620
+    },
+    {
+      "start": 19621,
+      "end": 19820
+    },
+    {
+      "start": 20041,
+      "end": 20240
+    },
+    {
+      "start": 20241,
+      "end": 20440
+    },
+    {
+      "start": 20441,
+      "end": 20640
+    },
+    {
+      "start": 20641,
+      "end": 20840
+    },
+    {
+      "start": 21021,
+      "end": 21220
+    },
+    {
+      "start": 21221,
+      "end": 21420
+    },
+    {
+      "start": 21421,
+      "end": 21620
+    },
+    {
+      "start": 21621,
+      "end": 21820
+    },
+    {
+      "start": 22021,
+      "end": 22220
+    },
+    {
+      "start": 22221,
+      "end": 22420
+    },
+    {
+      "start": 22421,
+      "end": 22620
+    },
+    {
+      "start": 22621,
+      "end": 22820
+    }
+  ],
+  "n_clean_200_windows_recorded": 121,
+  "conventional_next_thousand_start": 27001,
+  "recommended_range": {
+    "start": 27001,
+    "end": 27200
+  },
+  "recommendation_reason": "first conventional next-thousand 200-block starting at 27001, above max occupied/reserved eval-like id 26931; confirmed unused in this inventory",
+  "forbidden_policy": "occupied identities + sealed 21001-21020 and 23001-23020 + explicit exclusion of used 25001-25020",
+  "settingC_or_ledger_ranges_unique": [
+    [
+      1154,
+      1155,
+      "ledger_or_protocol_range"
+    ],
+    [
+      10001,
+      10005,
+      "ledger_or_protocol_range"
+    ],
+    [
+      10001,
+      10020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      10001,
+      10040,
+      "ledger_or_protocol_range"
+    ],
+    [
+      10001,
+      10060,
+      "ledger_or_protocol_range"
+    ],
+    [
+      10021,
+      10040,
+      "dir_settingC"
+    ],
+    [
+      10021,
+      10040,
+      "ledger_or_protocol_range"
+    ],
+    [
+      10021,
+      10040,
+      "text_settingC"
+    ],
+    [
+      10041,
+      10060,
+      "dir_settingC"
+    ],
+    [
+      10041,
+      10060,
+      "ledger_or_protocol_range"
+    ],
+    [
+      10041,
+      10060,
+      "text_settingC"
+    ],
+    [
+      11001,
+      11020,
+      "dir_settingC"
+    ],
+    [
+      11001,
+      11020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      11001,
+      11020,
+      "text_settingC"
+    ],
+    [
+      11001,
+      12020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      12001,
+      12020,
+      "dir_settingC"
+    ],
+    [
+      12001,
+      12020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      12001,
+      12020,
+      "text_settingC"
+    ],
+    [
+      13001,
+      13020,
+      "dir_settingC"
+    ],
+    [
+      13001,
+      13020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      13001,
+      13020,
+      "text_settingC"
+    ],
+    [
+      14001,
+      14020,
+      "dir_settingC"
+    ],
+    [
+      14001,
+      14020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      14001,
+      14020,
+      "text_settingC"
+    ],
+    [
+      14001,
+      14060,
+      "ledger_or_protocol_range"
+    ],
+    [
+      15001,
+      15020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      15001,
+      15020,
+      "text_settingC"
+    ],
+    [
+      15021,
+      15060,
+      "ledger_or_protocol_range"
+    ],
+    [
+      16001,
+      16020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      17001,
+      17010,
+      "ledger_or_protocol_range"
+    ],
+    [
+      17001,
+      17020,
+      "dir_settingC"
+    ],
+    [
+      17001,
+      17020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      17001,
+      17020,
+      "text_settingC"
+    ],
+    [
+      17001,
+      19020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      18001,
+      18020,
+      "dir_settingC"
+    ],
+    [
+      18001,
+      18020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      18001,
+      18020,
+      "text_settingC"
+    ],
+    [
+      18901,
+      18904,
+      "ledger_or_protocol_range"
+    ],
+    [
+      19001,
+      19003,
+      "ledger_or_protocol_range"
+    ],
+    [
+      19001,
+      19020,
+      "dir_settingC"
+    ],
+    [
+      19001,
+      19020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      19001,
+      19020,
+      "text_settingC"
+    ],
+    [
+      19901,
+      19904,
+      "ledger_or_protocol_range"
+    ],
+    [
+      20001,
+      20020,
+      "dir_settingC"
+    ],
+    [
+      20001,
+      20020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      20001,
+      20020,
+      "text_settingC"
+    ],
+    [
+      21001,
+      21020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      21901,
+      21904,
+      "ledger_or_protocol_range"
+    ],
+    [
+      22001,
+      22020,
+      "dir_settingC"
+    ],
+    [
+      22001,
+      22020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      22001,
+      22020,
+      "text_settingC"
+    ],
+    [
+      23001,
+      23020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      24001,
+      24020,
+      "dir_settingC"
+    ],
+    [
+      24001,
+      24020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      24001,
+      24020,
+      "text_settingC"
+    ],
+    [
+      25001,
+      25020,
+      "dir_settingC"
+    ],
+    [
+      25001,
+      25020,
+      "ledger_or_protocol_range"
+    ],
+    [
+      25001,
+      25020,
+      "text_settingC"
+    ],
+    [
+      25931,
+      25938,
+      "ledger_or_protocol_range"
+    ]
+  ]
+}

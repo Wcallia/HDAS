@@ -1,0 +1,124 @@
+{
+  "pass": true,
+  "official_unchanged": true,
+  "results": [
+    {
+      "case": "flat_intact_training_state_hash_ok",
+      "exit_code": 0,
+      "started": 0,
+      "ok": true,
+      "errors": [],
+      "load_check_files": [
+        "actor_agent0.pt",
+        "actor_agent1.pt",
+        "actor_agent2.pt",
+        "actor_agent3.pt",
+        "actor_agent4.pt",
+        "actor_agent5.pt",
+        "actor_agent6.pt",
+        "actor_agent7.pt",
+        "actor_agent8.pt",
+        "actor_agent9.pt"
+      ],
+      "load_check_count": 10,
+      "pass": true
+    },
+    {
+      "case": "flat_training_state_hash_mismatch",
+      "exit_code": 1,
+      "started": 0,
+      "ok": false,
+      "errors": [
+        "hash mismatch: E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\flat_bad_ts\\models\\training_state.pt expected=7107a0b2fa1105804cc499f2ba456d34609a22b075ea3ed0fafeaa576fceb7c2 actual=c29a87239f1a4ef3703e736c1ae17d7c3e9b87d43221ddd91128cfe735c22ca8"
+      ],
+      "load_check_files": [
+        "actor_agent0.pt",
+        "actor_agent1.pt",
+        "actor_agent2.pt",
+        "actor_agent3.pt",
+        "actor_agent4.pt",
+        "actor_agent5.pt",
+        "actor_agent6.pt",
+        "actor_agent7.pt",
+        "actor_agent8.pt",
+        "actor_agent9.pt"
+      ],
+      "load_check_count": 10,
+      "pass": true,
+      "expected_sha256": "7107a0b2fa1105804cc499f2ba456d34609a22b075ea3ed0fafeaa576fceb7c2",
+      "actual_sha256": "c29a87239f1a4ef3703e736c1ae17d7c3e9b87d43221ddd91128cfe735c22ca8"
+    },
+    {
+      "case": "a_intact_training_state_hash_ok",
+      "exit_code": 0,
+      "started": 0,
+      "ok": true,
+      "errors": [],
+      "load_check_files": [
+        "actor_agent0.pt",
+        "actor_agent1.pt",
+        "actor_agent2.pt",
+        "actor_agent3.pt",
+        "actor_agent4.pt",
+        "actor_agent5.pt",
+        "actor_agent6.pt",
+        "actor_agent7.pt",
+        "actor_agent8.pt",
+        "actor_agent9.pt",
+        "meta_controller.pt"
+      ],
+      "load_check_count": 11,
+      "pass": true
+    },
+    {
+      "case": "a_training_state_hash_mismatch",
+      "exit_code": 1,
+      "started": 0,
+      "ok": false,
+      "errors": [
+        "hash mismatch: E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_bad_ts\\models\\training_state.pt expected=2db4f640b2c7c63b8a3d480705d702d7a18adb875500c55181f98eb1944c4d62 actual=f799be24dd5d42edf60a714535fa849b86aa75608b2c96d44c6011b09dee3434"
+      ],
+      "load_check_files": [
+        "actor_agent0.pt",
+        "actor_agent1.pt",
+        "actor_agent2.pt",
+        "actor_agent3.pt",
+        "actor_agent4.pt",
+        "actor_agent5.pt",
+        "actor_agent6.pt",
+        "actor_agent7.pt",
+        "actor_agent8.pt",
+        "actor_agent9.pt",
+        "meta_controller.pt"
+      ],
+      "load_check_count": 11,
+      "pass": true
+    },
+    {
+      "case": "a_actor_hash_mismatch",
+      "exit_code": 1,
+      "started": 0,
+      "ok": false,
+      "errors": [
+        "hash mismatch: E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent0.pt expected=eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe actual=1ff2b14deb66b8e3a24a65888963a61f5c934dbb69dd1057bc63d46f6e6b1aa7",
+        "torch.load failed: E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_bad_actor\\models\\checkpoint_slots_8000\\actor_agent0.pt: IndexError('pop from empty list')"
+      ],
+      "load_check_files": [
+        "actor_agent0.pt",
+        "actor_agent1.pt",
+        "actor_agent2.pt",
+        "actor_agent3.pt",
+        "actor_agent4.pt",
+        "actor_agent5.pt",
+        "actor_agent6.pt",
+        "actor_agent7.pt",
+        "actor_agent8.pt",
+        "actor_agent9.pt",
+        "meta_controller.pt"
+      ],
+      "load_check_count": 11,
+      "pass": true
+    }
+  ],
+  "work": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest"
+}

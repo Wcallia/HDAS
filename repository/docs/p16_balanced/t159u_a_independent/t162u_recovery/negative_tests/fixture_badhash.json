@@ -1,0 +1,55 @@
+{
+  "jobs": [
+    [
+      "A",
+      1,
+      "C0"
+    ]
+  ],
+  "scenarios": [
+    "C0"
+  ],
+  "input_root": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\badhash",
+  "output_root": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\badhash\\output",
+  "a_checkpoint": {
+    "1": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\badhash\\models\\checkpoint_slots_8000"
+  },
+  "a_source": {
+    "1": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\badhash"
+  },
+  "expected_a_sha256": {
+    "1": {
+      "actor_agent0.pt": "eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe",
+      "actor_agent1.pt": "2e4ba0fc10918b9759b0eaf4034d6495cac263e00448178e360017c6da370371",
+      "actor_agent2.pt": "eff09f66d8cdeed264325847812c989d7c06adb027d06841a20695a791150076",
+      "actor_agent3.pt": "4e27e0f26d839d8866e10960769dafbe4c97452e91ac9fc8f8f0dd1db7eadcd3",
+      "actor_agent4.pt": "49d778397cecaf358baf89662083ddbf0a469274b0f882be03f533241192a432",
+      "actor_agent5.pt": "737b6cc1f7ba8a2e23a76ca3464fe3befa6c5b2376af96d8b867e2a18871200e",
+      "actor_agent6.pt": "0a11b78e668018a754b87d137163acdf0d1c9e5059a12cd277de63d68845316b",
+      "actor_agent7.pt": "a2529d4f428e3081ef169156e5ab165caa6c6249be465bf6c5f105403d81a9ac",
+      "actor_agent8.pt": "47a97a99d759cb166a6a65b8837c30c8e37d4e16c4621d2fc81fa27aca6df99d",
+      "actor_agent9.pt": "9d6ba5cce45c73c37145a07c4f3867225fdf03c985ce3c62c2ffa7aa917a8593",
+      "critic_agent0.pt": "51925a1a133b2f2a305c156fd5c72bbf48c98043898b53e8863bf5ffbcf780f1",
+      "critic_agent1.pt": "7fd0e6ede0e279f21ae868c0b8c27843cda299c5963dd4d8901f3ece0587edd7",
+      "critic_agent2.pt": "047512c447fff15972b982809b230b32f44fed58b387f66dd1c8a253b0b5b4b1",
+      "critic_agent3.pt": "0f3ef22877a15362215846d16705d0546a50a0255fbb263ec5d5d86eb5136c0c",
+      "critic_agent4.pt": "4c5efe426352daabb08f3d94ec92e7ee36007f737adb81e4d0fe1fed19ba51be",
+      "critic_agent5.pt": "5c7c02479a672e57eefa84974d6fabf0b2cc047b66931cda2c65a984f8c9dd97",
+      "critic_agent6.pt": "2b34b06b012506aead4d5b03ece79bd16a09cbaab01fa95dc7874e9163dba8ad",
+      "critic_agent7.pt": "f2172b851083fb1d19003be2e72b7d9972f6d21ba1b101bfe7917d56fc8345e4",
+      "critic_agent8.pt": "74803f2286b09d0f73c00b8e91efaca9e3e114f78d23f25830ab48530ae01977",
+      "critic_agent9.pt": "8b354240e68b0a9a5174b720b2a1f235d633509f13540f37ef3083dd4d75917e",
+      "meta_controller.pt": "a6bb10d57f01ac7f443b1317f5fa91a2c6ec883fbddb89c5088c76ddff311c85",
+      "vnrom_agent0.pt": "dc2f8bb5837dcfc6d59229daea8ad200daa3d004b2ca73a6f6e4d7ff81783d40",
+      "vnrom_agent1.pt": "63a56e280c5bfe177df7c8ac8dddd0ae22f37cf8e233d2e566de3332bc78b9d3",
+      "vnrom_agent2.pt": "ba1f0d08dc9663537c0b6222a39489561ad56e60017d3b6f2d44ca459abc762a",
+      "vnrom_agent3.pt": "a0663e680d989c1006170738d35682adb33ef35d846fac325b5796b3af26fd03",
+      "vnrom_agent4.pt": "a051a714987359b19cad43e2dd6048ae080644f6ff58d2b2250c5a22829e8982",
+      "vnrom_agent5.pt": "d36487864a5404956d10e9678c9298f5deb8e762e94753ab178dc6ca1824be34",
+      "vnrom_agent6.pt": "d18aa372d593ee29fdf8b39dab0b32206e61cfba85e7e43b75480675d91c7a44",
+      "vnrom_agent7.pt": "5e4f026ebeec17de0c126e0dce70e6e8ce9536960e2020ab0410fcc65e62a623",
+      "vnrom_agent8.pt": "42b4e6818bd59519cc7e02e2a89e4fb5b5f366f2b233579cadfd1373b360d9cc",
+      "vnrom_agent9.pt": "7d0feea2f0588339864a5d1f53be0722fe4779456299af6fa4e29e9d3afeca86"
+    }
+  }
+}

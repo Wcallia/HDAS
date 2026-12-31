@@ -1,0 +1,160 @@
+{
+  "pass_": true,
+  "tests": [
+    {
+      "name": "pure_functions",
+      "rows": [
+        {
+          "m": 1,
+          "mm": 4,
+          "obs_dim": 13,
+          "action_dim": 6,
+          "ok": true
+        },
+        {
+          "m": 1,
+          "mm": 8,
+          "obs_dim": 17,
+          "action_dim": 10,
+          "ok": true
+        },
+        {
+          "m": 2,
+          "mm": 4,
+          "obs_dim": 13,
+          "action_dim": 6,
+          "ok": true
+        },
+        {
+          "m": 2,
+          "mm": 8,
+          "obs_dim": 17,
+          "action_dim": 10,
+          "ok": true
+        },
+        {
+          "m": 4,
+          "mm": 4,
+          "obs_dim": 13,
+          "action_dim": 6,
+          "ok": true
+        },
+        {
+          "m": 4,
+          "mm": 8,
+          "obs_dim": 17,
+          "action_dim": 10,
+          "ok": true
+        },
+        {
+          "m": 8,
+          "mm": 8,
+          "obs_dim": 17,
+          "action_dim": 10,
+          "ok": true
+        },
+        {
+          "m": 8,
+          "mm": 8,
+          "obs_dim": 17,
+          "action_dim": 10,
+          "ok": true
+        }
+      ],
+      "pass_": true
+    },
+    {
+      "name": "legacy_parity_m4",
+      "obs_dim": 13,
+      "n_act": 6,
+      "identical": true,
+      "pass_": true
+    },
+    {
+      "name": "padded_m8",
+      "obs_dim": 17,
+      "n_act": 10,
+      "mask_dim": 10,
+      "pass_": true
+    },
+    {
+      "name": "grid_mix",
+      "sequence": [
+        {
+          "label": "n20_M4",
+          "m": 4,
+          "n": 20,
+          "obs_dim": 17,
+          "n_act": 10
+        },
+        {
+          "label": "n20_M8",
+          "m": 8,
+          "n": 20,
+          "obs_dim": 17,
+          "n_act": 10
+        },
+        {
+          "label": "n8_M4",
+          "m": 4,
+          "n": 8,
+          "obs_dim": 17,
+          "n_act": 10
+        },
+        {
+          "label": "n8_M8",
+          "m": 8,
+          "n": 8,
+          "obs_dim": 17,
+          "n_act": 10
+        },
+        {
+          "label": "n8_M8",
+          "m": 8,
+          "n": 8,
+          "obs_dim": 17,
+          "n_act": 10
+        },
+        {
+          "label": "n20_M8",
+          "m": 8,
+          "n": 20,
+          "obs_dim": 17,
+          "n_act": 10
+        },
+        {
+          "label": "n20_M4",
+          "m": 4,
+          "n": 20,
+          "obs_dim": 17,
+          "n_act": 10
+        },
+        {
+          "label": "n8_M4",
+          "m": 4,
+          "n": 8,
+          "obs_dim": 17,
+          "n_act": 10
+        },
+        {
+          "label": "n8_M4",
+          "m": 4,
+          "n": 8,
+          "obs_dim": 17,
+          "n_act": 10
+        }
+      ],
+      "balanced": true,
+      "pass_": true
+    },
+    {
+      "name": "padded_actor_context",
+      "eft_shape": [
+        1,
+        10
+      ],
+      "fallback_padded": 9,
+      "pass_": true
+    }
+  ]
+}

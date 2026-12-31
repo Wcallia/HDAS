@@ -1,0 +1,289 @@
+{
+  "title": "t178u scheme-A official result index (unique citation, no cherry-pick)",
+  "authorized": "t178s727 / t178u: rerun three failed jobs in a new directory and continue the other 25; keep 800 and all old sites; failed jobs use only new complete results",
+  "written_asia_shanghai": "2026-11-20 18:25:06",
+  "rule": "Official 32-job / 6400-episode analysis uses exactly these sources. The four A_s1 jobs are cited only from the original OUT complete results. The other 28 jobs are cited only from t178u_attempt2 complete results (summary.json + workflows.jsonl with unique seeds 26001-26200). The first-attempt 328 per-seed files and *_FAIL.json remain read-only audit material and are never entered into WSR / t / Holm / CI / pass gates. No mixing, no preferring the better of old vs new, no rerunning the 800.",
+  "original_out_readonly": "D:\\hdas_t164u\\p16_a_independent_26001_20261120",
+  "attempt2_out": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2",
+  "original_stale_lock": "left in place, never released or overwritten by this recovery driver",
+  "trace_hashes_sha256": "5a8484fefd44082e9f1cfc2659ee88ecc4cbda0e73bf0788c86ca5ce4c745dab",
+  "n_official_jobs": 32,
+  "n_kept_from_original": 4,
+  "n_from_attempt2": 28,
+  "n_episode_records": 6400,
+  "jobs": {
+    "A_s1_C0": {
+      "source": "original_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_C0",
+      "arm": "A",
+      "checkpoint_seed": 1,
+      "scenario": "C0",
+      "rerun": false
+    },
+    "A_s1_slack3": {
+      "source": "original_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_slack3",
+      "arm": "A",
+      "checkpoint_seed": 1,
+      "scenario": "slack3",
+      "rerun": false
+    },
+    "A_s1_ratio20": {
+      "source": "original_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_ratio20",
+      "arm": "A",
+      "checkpoint_seed": 1,
+      "scenario": "ratio20",
+      "rerun": false
+    },
+    "A_s1_stress": {
+      "source": "original_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s1_stress",
+      "arm": "A",
+      "checkpoint_seed": 1,
+      "scenario": "stress",
+      "rerun": false
+    },
+    "A_s2_C0": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s2_C0",
+      "arm": "A",
+      "checkpoint_seed": 2,
+      "scenario": "C0",
+      "rerun": true
+    },
+    "A_s2_slack3": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s2_slack3",
+      "arm": "A",
+      "checkpoint_seed": 2,
+      "scenario": "slack3",
+      "rerun": true
+    },
+    "A_s2_ratio20": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s2_ratio20",
+      "arm": "A",
+      "checkpoint_seed": 2,
+      "scenario": "ratio20",
+      "rerun": true
+    },
+    "A_s2_stress": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s2_stress",
+      "arm": "A",
+      "checkpoint_seed": 2,
+      "scenario": "stress",
+      "rerun": true
+    },
+    "A_s3_C0": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s3_C0",
+      "arm": "A",
+      "checkpoint_seed": 3,
+      "scenario": "C0",
+      "rerun": true
+    },
+    "A_s3_slack3": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s3_slack3",
+      "arm": "A",
+      "checkpoint_seed": 3,
+      "scenario": "slack3",
+      "rerun": true
+    },
+    "A_s3_ratio20": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s3_ratio20",
+      "arm": "A",
+      "checkpoint_seed": 3,
+      "scenario": "ratio20",
+      "rerun": true
+    },
+    "A_s3_stress": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s3_stress",
+      "arm": "A",
+      "checkpoint_seed": 3,
+      "scenario": "stress",
+      "rerun": true
+    },
+    "A_s4_C0": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s4_C0",
+      "arm": "A",
+      "checkpoint_seed": 4,
+      "scenario": "C0",
+      "rerun": true
+    },
+    "A_s4_slack3": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s4_slack3",
+      "arm": "A",
+      "checkpoint_seed": 4,
+      "scenario": "slack3",
+      "rerun": true
+    },
+    "A_s4_ratio20": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s4_ratio20",
+      "arm": "A",
+      "checkpoint_seed": 4,
+      "scenario": "ratio20",
+      "rerun": true
+    },
+    "A_s4_stress": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\A_s4_stress",
+      "arm": "A",
+      "checkpoint_seed": 4,
+      "scenario": "stress",
+      "rerun": true
+    },
+    "heft_C0": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\heft_C0",
+      "arm": "heft",
+      "checkpoint_seed": 0,
+      "scenario": "C0",
+      "rerun": true
+    },
+    "heft_slack3": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\heft_slack3",
+      "arm": "heft",
+      "checkpoint_seed": 0,
+      "scenario": "slack3",
+      "rerun": true
+    },
+    "heft_ratio20": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\heft_ratio20",
+      "arm": "heft",
+      "checkpoint_seed": 0,
+      "scenario": "ratio20",
+      "rerun": true
+    },
+    "heft_stress": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\heft_stress",
+      "arm": "heft",
+      "checkpoint_seed": 0,
+      "scenario": "stress",
+      "rerun": true
+    },
+    "cloud_greedy_C0": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\cloud_greedy_C0",
+      "arm": "cloud_greedy",
+      "checkpoint_seed": 0,
+      "scenario": "C0",
+      "rerun": true
+    },
+    "cloud_greedy_slack3": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\cloud_greedy_slack3",
+      "arm": "cloud_greedy",
+      "checkpoint_seed": 0,
+      "scenario": "slack3",
+      "rerun": true
+    },
+    "cloud_greedy_ratio20": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\cloud_greedy_ratio20",
+      "arm": "cloud_greedy",
+      "checkpoint_seed": 0,
+      "scenario": "ratio20",
+      "rerun": true
+    },
+    "cloud_greedy_stress": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\cloud_greedy_stress",
+      "arm": "cloud_greedy",
+      "checkpoint_seed": 0,
+      "scenario": "stress",
+      "rerun": true
+    },
+    "flat_s1_C0": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\flat_s1_C0",
+      "arm": "flat",
+      "checkpoint_seed": 1,
+      "scenario": "C0",
+      "rerun": true
+    },
+    "flat_s1_slack3": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\flat_s1_slack3",
+      "arm": "flat",
+      "checkpoint_seed": 1,
+      "scenario": "slack3",
+      "rerun": true
+    },
+    "flat_s1_ratio20": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\flat_s1_ratio20",
+      "arm": "flat",
+      "checkpoint_seed": 1,
+      "scenario": "ratio20",
+      "rerun": true
+    },
+    "flat_s1_stress": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\flat_s1_stress",
+      "arm": "flat",
+      "checkpoint_seed": 1,
+      "scenario": "stress",
+      "rerun": true
+    },
+    "madqn_s1_C0": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\madqn_s1_C0",
+      "arm": "madqn",
+      "checkpoint_seed": 1,
+      "scenario": "C0",
+      "rerun": true
+    },
+    "madqn_s1_slack3": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\madqn_s1_slack3",
+      "arm": "madqn",
+      "checkpoint_seed": 1,
+      "scenario": "slack3",
+      "rerun": true
+    },
+    "madqn_s1_ratio20": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\madqn_s1_ratio20",
+      "arm": "madqn",
+      "checkpoint_seed": 1,
+      "scenario": "ratio20",
+      "rerun": true
+    },
+    "madqn_s1_stress": {
+      "source": "t178u_attempt2_only_if_complete",
+      "official_path": "D:\\hdas_t164u\\p16_a_independent_26001_20261120_t178u_attempt2\\eval\\madqn_s1_stress",
+      "arm": "madqn",
+      "checkpoint_seed": 1,
+      "scenario": "stress",
+      "rerun": true
+    }
+  },
+  "audit_only_not_in_official_stats": {
+    "A_s2_C0": {
+      "first_attempt_eval_dir": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_C0",
+      "first_attempt_fail_json": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_C0_FAIL.json",
+      "use": "read-only audit / optional actions-exo comparison; never official WSR"
+    },
+    "A_s2_slack3": {
+      "first_attempt_eval_dir": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_slack3",
+      "first_attempt_fail_json": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_slack3_FAIL.json",
+      "use": "read-only audit / optional actions-exo comparison; never official WSR"
+    },
+    "A_s2_ratio20": {
+      "first_attempt_eval_dir": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\eval\\A_s2_ratio20",
+      "first_attempt_fail_json": "D:\\hdas_t164u\\p16_a_independent_26001_20261120\\logs\\A_s2_ratio20_FAIL.json",
+      "use": "read-only audit / optional actions-exo comparison; never official WSR"
+    }
+  }
+}

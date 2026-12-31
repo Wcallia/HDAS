@@ -1,0 +1,100 @@
+{
+  "pass": true,
+  "errors": [],
+  "jobs": [
+    {
+      "job": "hdas_s1_n8_M4",
+      "episodes": 200,
+      "summary_sha256": "d448058dfc1f2c4fb163052b6bbb7abfcb1d05cdb8f152705a90354768991039",
+      "workflows_sha256": "fc57b018164171cb9ae7a6f4bae85447a9b13f1dd0c556c16a6ae2f36f57aeef"
+    },
+    {
+      "job": "hdas_s1_n8_M8",
+      "episodes": 200,
+      "summary_sha256": "2b440c1d4ce562a9a3827fa76cec515f11167d35b930c43ba1a32f9ba0d5a80d",
+      "workflows_sha256": "caf224782b78917584e01e2eef36cfa25a6f9c353176a857f1cbfef929bbc278"
+    },
+    {
+      "job": "hdas_s1_n20_M4",
+      "episodes": 200,
+      "summary_sha256": "22551534ea5ebdf380ddbddc9cbd8173b1a9d409a906fe3d167cfbfcfc4d8949",
+      "workflows_sha256": "16a86625bf1296e39fb403f42471a1e41f7fd4d11a72f6f03b7157573fc0de88"
+    },
+    {
+      "job": "hdas_s1_n20_M8",
+      "episodes": 200,
+      "summary_sha256": "720de4b91af2127be85446dc04337dc2cae2f591b7d1710ded8d10ba3b692608",
+      "workflows_sha256": "0ad55ab610f9cabaa6ff416174cd061de57bd8357ff9eb0bb030c1a66aec455f"
+    },
+    {
+      "job": "hdas_s2_n8_M4",
+      "episodes": 200,
+      "summary_sha256": "c1df53bff21cfc0d2208b2d43f6fec2669214251f9f0e93d1fcdf6df0dcb83bf",
+      "workflows_sha256": "17b4a9a5fbddd085769c18858efaa63560e4515e32df5f34102763a69f57e851"
+    },
+    {
+      "job": "hdas_s2_n8_M8",
+      "episodes": 200,
+      "summary_sha256": "43d1af9149212c89a50882f9fd49a90ea1474525f55eac105eb0c7d248f1ab50",
+      "workflows_sha256": "18e3656553d1690365336e011fbaa718fa849fa6ff9199a4451c5f9907e71515"
+    },
+    {
+      "job": "hdas_s2_n20_M4",
+      "episodes": 200,
+      "summary_sha256": "2f0b981ddf7e4d210e0d42bef3c27c36249cf686c0b85b693a186b3a74b9a683",
+      "workflows_sha256": "b204e7f9b65489e8a9b972f2f9e4e8487da1acc638306a0e5a8e34d200a4a733"
+    },
+    {
+      "job": "hdas_s2_n20_M8",
+      "episodes": 200,
+      "summary_sha256": "2d8f8d83cee6bc1b6e0b699144ec8c5bec8bfd28c9be40bc3d118ca65ff9dfac",
+      "workflows_sha256": "ca72b8564d1425cedb3668629e88b515e74e47f037ce4dfec55dac17795566e3"
+    },
+    {
+      "job": "hdas_s3_n8_M4",
+      "episodes": 200,
+      "summary_sha256": "5de0c0e11fac9ebd15f773162e0202eb3138133ca89b1b86e73e713bab118440",
+      "workflows_sha256": "a10a57ed32c65bd609c13ab0206df542464b72f6414b58d92c96e5f811fa8965"
+    },
+    {
+      "job": "hdas_s3_n8_M8",
+      "episodes": 200,
+      "summary_sha256": "8897591b4b2657dc6ce88e8e7509ab70ed1dc27d2e77cfd93f5b751bfcfe3376",
+      "workflows_sha256": "b514661298b4c752fc83fe818b2b1efe0cf32a277bb7ee035e4b2a5b1cfba58c"
+    },
+    {
+      "job": "hdas_s3_n20_M4",
+      "episodes": 200,
+      "summary_sha256": "e6a02a98b7a78939756b9a48b8c694459ce6aab790b35c9149ca32fb20f5cd57",
+      "workflows_sha256": "6625550601e4bd7231df7c204e82686dc49fcc111407cc747795303afa9917aa"
+    },
+    {
+      "job": "hdas_s3_n20_M8",
+      "episodes": 200,
+      "summary_sha256": "8548aef066a44e09cf8312dfc5c525d1bf8befb2dea8406108790a3c9f2dbc36",
+      "workflows_sha256": "12db11f46e2b65ddc2e0efdf295bcb49e3bcc64ffea573f5dc004c8ddc80946d"
+    },
+    {
+      "job": "hdas_s4_n8_M4",
+      "episodes": 200,
+      "summary_sha256": "d01e305adf82f167782714423a3d70675cec1f74b1df88477a65aac6a9da4991",
+      "workflows_sha256": "b2097b5128bcda31ddaddba73451a2ec50f5079e7afb0aea4c38140429b068dc"
+    },
+    {
+      "job": "hdas_s4_n8_M8",
+      "episodes": 200,
+      "summary_sha256": "ef9c8e8121c52957b02c70effdfaefd53b60eee56b66ecaef3a94bfc359f8350",
+      "workflows_sha256": "0fbe1f012fd0dfef0a09936a8ecc1367073616260766ceed2436a6d704c424f0"
+    },
+    {
+      "job": "hdas_s4_n20_M4",
+      "episodes": 200,
+      "summary_sha256": "1600277b70f6a5d732aa06818539cbc8957350ce00bea978a30ac28185cc73b7",
+      "workflows_sha256": "ed2985e284ae1754da6f2366286969b02a96933c25b8b2433ee2640ba636134e"
+    }
+  ],
+  "episodes": 3000,
+  "seconds": 4.875,
+  "utc": 1795516959.5152862,
+  "scope": "15 completed jobs only; no aggregate performance verdict; final audit still requires all 56 jobs"
+}

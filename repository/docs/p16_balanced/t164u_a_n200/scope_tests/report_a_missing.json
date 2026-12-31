@@ -1,0 +1,168 @@
+{
+  "ok": false,
+  "errors": [
+    "missing required file: D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent1.pt",
+    "torch.load failed: D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent1.pt: FileNotFoundError(2, 'No such file or directory')"
+  ],
+  "n_jobs": 1,
+  "jobs": [
+    "A_s1_C0"
+  ],
+  "job_specs": [
+    {
+      "name": "A_s1_C0",
+      "arm": "A",
+      "seed": 1,
+      "scenario": "C0",
+      "settings": {
+        "deadline_slack": 10,
+        "dag_num_tasks": 8,
+        "dag_ratio": 10
+      },
+      "dest": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\output\\eval\\A_s1_C0",
+      "models": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000",
+      "source": "D:\\hdas_t164u\\t164u_negtest\\a_missing",
+      "traces": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\input\\traces\\C0\\settingC_26001-26200",
+      "cmd": [
+        "D:\\python\\python.exe",
+        "-B",
+        "-u",
+        "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\tools\\revision_experiment.py",
+        "evaluate",
+        "--output",
+        "D:\\hdas_t164u\\t164u_negtest\\a_missing\\output\\eval\\A_s1_C0",
+        "--eval_episodes",
+        "200",
+        "--eval_seed_base",
+        "26001",
+        "--evaluation_dirname",
+        "evaluation",
+        "--workflow_trace_dir",
+        "D:\\hdas_t164u\\t164u_negtest\\a_missing\\input\\traces\\C0\\settingC_26001-26200",
+        "--device",
+        "cuda"
+      ]
+    }
+  ],
+  "input_root": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\input",
+  "output_root": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\output",
+  "eval_subprocesses_started": 0,
+  "fixture": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\t164u_a_n200\\scope_tests\\fixture_a_missing.json",
+  "seed_traces": 0,
+  "load_checks": [
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent0.pt",
+      "file": "actor_agent0.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent1.pt",
+      "file": "actor_agent1.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": false,
+      "error": "FileNotFoundError(2, 'No such file or directory')"
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent2.pt",
+      "file": "actor_agent2.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent3.pt",
+      "file": "actor_agent3.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent4.pt",
+      "file": "actor_agent4.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent5.pt",
+      "file": "actor_agent5.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent6.pt",
+      "file": "actor_agent6.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent7.pt",
+      "file": "actor_agent7.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent8.pt",
+      "file": "actor_agent8.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\actor_agent9.pt",
+      "file": "actor_agent9.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    },
+    {
+      "path": "D:\\hdas_t164u\\t164u_negtest\\a_missing\\models\\checkpoint_slots_8000\\meta_controller.pt",
+      "file": "meta_controller.pt",
+      "arm": "A",
+      "map_location": "cuda",
+      "weights_only": true,
+      "entry": "tools/revision_experiment.py:evaluate",
+      "ok": true
+    }
+  ],
+  "load_check_count": 11,
+  "load_check_files": [
+    "actor_agent0.pt",
+    "actor_agent1.pt",
+    "actor_agent2.pt",
+    "actor_agent3.pt",
+    "actor_agent4.pt",
+    "actor_agent5.pt",
+    "actor_agent6.pt",
+    "actor_agent7.pt",
+    "actor_agent8.pt",
+    "actor_agent9.pt",
+    "meta_controller.pt"
+  ]
+}

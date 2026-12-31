@@ -1,0 +1,3 @@
+PREFLIGHT FAIL errors 2 started 0
+ERROR hash mismatch: E:\project\504.74\HDAS_20261021\HDAS_20261021\data\revision_runs_20261024\p16_a_independent_25001_t163u_negtest\a_bad_actor\models\checkpoint_slots_8000\actor_agent0.pt expected=eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe actual=1ff2b14deb66b8e3a24a65888963a61f5c934dbb69dd1057bc63d46f6e6b1aa7
+ERROR torch.load failed: E:\project\504.74\HDAS_20261021\HDAS_20261021\data\revision_runs_20261024\p16_a_independent_25001_t163u_negtest\a_bad_actor\models\checkpoint_slots_8000\actor_agent0.pt: IndexError('pop from empty list')

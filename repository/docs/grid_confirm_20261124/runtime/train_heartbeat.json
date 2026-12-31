@@ -1,0 +1,19 @@
+{
+  "pid": 137744,
+  "utc": 1795493983.1679924,
+  "phase": "training",
+  "elapsed_execution_seconds": 2944.875,
+  "deadline_utc": 1795519838.2872918,
+  "completed": [
+    "flat_s2",
+    "flat_s1",
+    "flat_s4",
+    "flat_s3",
+    "madqn_s1",
+    "madqn_s2",
+    "madqn_s3",
+    "madqn_s4"
+  ],
+  "failed": [],
+  "running": []
+}

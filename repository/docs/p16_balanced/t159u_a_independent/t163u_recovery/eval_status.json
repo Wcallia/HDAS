@@ -1,0 +1,166 @@
+{
+  "jobs": [
+    {
+      "name": "A_s1_slack3",
+      "seconds": 673.3652760982513,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s1_stress",
+      "seconds": 878.5474915504456,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s1_C0",
+      "seconds": 883.8590528964996,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s1_ratio20",
+      "seconds": 1049.8849155902863,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s2_slack3",
+      "seconds": 722.1736378669739,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s2_C0",
+      "seconds": 939.7996802330017,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s2_stress",
+      "seconds": 980.4373586177826,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s2_ratio20",
+      "seconds": 1172.1076893806458,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s3_slack3",
+      "seconds": 679.0417828559875,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s3_C0",
+      "seconds": 984.6432301998138,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s3_stress",
+      "seconds": 866.1721298694611,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s3_ratio20",
+      "seconds": 990.6868643760681,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s4_slack3",
+      "seconds": 500.7698585987091,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s4_C0",
+      "seconds": 807.5317041873932,
+      "exit_code": 0
+    },
+    {
+      "name": "heft_slack3",
+      "seconds": 34.82838177680969,
+      "exit_code": 0
+    },
+    {
+      "name": "heft_C0",
+      "seconds": 50.85783767700195,
+      "exit_code": 0
+    },
+    {
+      "name": "heft_stress",
+      "seconds": 41.94648504257202,
+      "exit_code": 0
+    },
+    {
+      "name": "heft_ratio20",
+      "seconds": 54.59674382209778,
+      "exit_code": 0
+    },
+    {
+      "name": "cloud_greedy_slack3",
+      "seconds": 32.401384353637695,
+      "exit_code": 0
+    },
+    {
+      "name": "cloud_greedy_C0",
+      "seconds": 47.42124700546265,
+      "exit_code": 0
+    },
+    {
+      "name": "cloud_greedy_stress",
+      "seconds": 38.52294898033142,
+      "exit_code": 0
+    },
+    {
+      "name": "cloud_greedy_ratio20",
+      "seconds": 50.754924297332764,
+      "exit_code": 0
+    },
+    {
+      "name": "flat_s1_slack3",
+      "seconds": 165.82871222496033,
+      "exit_code": 0
+    },
+    {
+      "name": "flat_s1_C0",
+      "seconds": 239.10877776145935,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s4_stress",
+      "seconds": 504.2167658805847,
+      "exit_code": 0
+    },
+    {
+      "name": "A_s4_ratio20",
+      "seconds": 615.3375813961029,
+      "exit_code": 0
+    },
+    {
+      "name": "madqn_s1_slack3",
+      "seconds": 35.55003547668457,
+      "exit_code": 0
+    },
+    {
+      "name": "madqn_s1_C0",
+      "seconds": 52.70840263366699,
+      "exit_code": 0
+    },
+    {
+      "name": "madqn_s1_stress",
+      "seconds": 42.71995830535889,
+      "exit_code": 0
+    },
+    {
+      "name": "flat_s1_ratio20",
+      "seconds": 182.64507961273193,
+      "exit_code": 0
+    },
+    {
+      "name": "madqn_s1_ratio20",
+      "seconds": 55.38033723831177,
+      "exit_code": 0
+    },
+    {
+      "name": "flat_s1_stress",
+      "seconds": 122.33155512809753,
+      "exit_code": 0
+    }
+  ],
+  "failed": null,
+  "pass_complete": true
+}

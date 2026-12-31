@@ -1,0 +1,54 @@
+{
+  "schema": "c0_effective_config_v1",
+  "env": {
+    "cloud_freq": 20.0,
+    "cloud_max_concurrency": 2,
+    "cloud_backhaul_mbps": 50.0,
+    "deadline_slack": 10.0,
+    "fix_edge_queue": true,
+    "assign_before_decision": true,
+    "cdc_count_cloud_transfer": true,
+    "cloud_requires_edge_uplink": true,
+    "fix_cloud_load_obs": true,
+    "dag_ratio": 10.0,
+    "dag_type": "general",
+    "dag_num_tasks": 8,
+    "episode_length": 200,
+    "num_agents": 10,
+    "slot_time": null,
+    "workflow_trace_dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\traces\\n8\\settingC_32001-32200",
+    "reference_frequency_Hz_code_default": 10000000000.0,
+    "reference_frequency_note": "DAGGenerator default reference_frequency=10e9 Hz (10 GHz). Paper claims f_ref=20 GHz. Not overridden by settingC preset.",
+    "WSR_definition": "100 * sum(success) / len(all_admitted_workflows); unfinished (not completed and not failed) count as not-success in the denominator (revision_experiment.py summary).",
+    "fault_schedule_default": "empty / unset unless explicitly injected; settingC preset does not enable faults"
+  },
+  "training_protocol": {
+    "num_env_steps": 32000,
+    "seed": 2,
+    "lr": 0.0005,
+    "ppo_epoch": 15,
+    "num_mini_batch": 1
+  },
+  "units": {
+    "cloud_freq": "GHz (code flag --cloud_freq; NOT Mbps)",
+    "cloud_backhaul_mbps": "Mbps (code flag --cloud_backhaul_mbps)",
+    "deadline_slack": "dimensionless rho_D multiplier on critical-path time",
+    "reference_frequency": "Hz in DAGGenerator"
+  },
+  "paper_vs_code_notes": {
+    "cloud_freq": "paper table: Cloud 50 GHz; code settingC: --cloud_freq 20 (GHz)",
+    "cloud_backhaul": "paper table: Edge-Cloud Backhaul (One Way) = 30 ms latency; code settingC: --cloud_backhaul_mbps 50 (bandwidth Mbps). Different quantities.",
+    "deadline_slack": "paper: rho_D=5; code settingC: --deadline_slack 10 (recalib commit 3e37b9a)",
+    "f_ref": "paper: 20 GHz; code DAGGenerator default: 10e9 Hz",
+    "training_steps": "paper: 8000 env steps; recalib/arch_v2 manifests: num_env_steps=24000 (training protocol, not C0 env)"
+  },
+  "extra": {
+    "git_commit": "9ea5f3fb8b660c91d7519265e5089174241615d3",
+    "workflow_trace_dir": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\grid_confirm_20261124\\traces\\n8\\settingC_32001-32200",
+    "eval_seed_base": 32001,
+    "eval_episodes": 200,
+    "baseline": null,
+    "training_seed": 2,
+    "training_steps_protocol": 32000
+  }
+}

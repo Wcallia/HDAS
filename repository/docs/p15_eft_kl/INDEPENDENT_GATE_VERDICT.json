@@ -1,0 +1,1822 @@
+{
+  "source": "independent_recompute_p15_22001.py; does not import aggregate_p15_22001.py",
+  "metric": "per-episode WSR as fraction (official percent / 100); WSR_w = 0.25 * sum of 4 scenario means",
+  "prereg": "371b917",
+  "frozen_eval_script": "9a64fbc",
+  "controls": {
+    "eft_rule": {
+      "statistic": "deterministic_single",
+      "WSR_w": 0.6535884927182081
+    },
+    "cloud_greedy": {
+      "statistic": "deterministic_single",
+      "WSR_w": 0.34761155111938363
+    },
+    "flat_mappo": {
+      "statistic": "max_over_seeds_1_3",
+      "max_seed": 1,
+      "WSR_w": 0.5112243057335768,
+      "per_seed": {
+        "1": 0.5112243057335768,
+        "2": 0.3754018965369669,
+        "3": 0.4592718339726012
+      }
+    },
+    "adapted_madqn": {
+      "statistic": "max_over_seeds_1_3",
+      "max_seed": 1,
+      "WSR_w": 0.4085416209962246,
+      "per_seed": {
+        "1": 0.4085416209962246,
+        "2": 0.33137555958415926,
+        "3": 0.36174396792051844
+      }
+    }
+  },
+  "P15": {
+    "1": {
+      "P15_WSR_w": 0.6484987157746109,
+      "vs_control_frac": {
+        "eft_rule": -0.005089776943597135,
+        "cloud_greedy": 0.3008871646552273,
+        "flat_mappo": 0.13727441004103413,
+        "adapted_madqn": 0.23995709477838634
+      },
+      "vs_control_pp": {
+        "eft_rule": -0.5089776943597135,
+        "cloud_greedy": 30.08871646552273,
+        "flat_mappo": 13.727441004103413,
+        "adapted_madqn": 23.995709477838634
+      },
+      "beats_each_control": {
+        "eft_rule": false,
+        "cloud_greedy": true,
+        "flat_mappo": true,
+        "adapted_madqn": true
+      },
+      "beats_all_controls": false,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 1.0,
+          "mean_ep_wsr_pp": 100.0,
+          "mean_ep_B_success_over_admitted": 1.0,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 100.0,
+          "AMS_mean": 2.325463107017223,
+          "CDC_mean": 3729.897847989641,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 204,
+            "failed": 0,
+            "unfinished": 0,
+            "completed": 204
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.46966866466866464,
+          "mean_ep_wsr_pp": 46.96686646686646,
+          "mean_ep_B_success_over_admitted": 0.46966866466866464,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 46.07843137254902,
+          "AMS_mean": 2.2283715274463463,
+          "CDC_mean": 3622.661896976197,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 94,
+            "failed": 5,
+            "unfinished": 13,
+            "completed": 186
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.9743893385197733,
+          "mean_ep_wsr_pp": 97.43893385197732,
+          "mean_ep_B_success_over_admitted": 0.9743893385197733,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 97.06601466992664,
+          "AMS_mean": 3.2143713083323298,
+          "CDC_mean": 3819.7068358297765,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 397,
+            "failed": 0,
+            "unfinished": 0,
+            "completed": 409
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.1499368599100057,
+          "mean_ep_wsr_pp": 14.993685991000568,
+          "mean_ep_B_success_over_admitted": 0.1499368599100057,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 14.180929095354523,
+          "AMS_mean": 5.221022612655478,
+          "CDC_mean": 6227.592880909112,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 58,
+            "failed": 0,
+            "unfinished": 153,
+            "completed": 256
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      },
+      "per_scenario_minus_rule_frac": {
+        "C0": 0.004166666666666763,
+        "slack3": -0.002027139527139621,
+        "ratio20": -0.012480550850116012,
+        "stress": -0.01001808406380017
+      },
+      "per_scenario_minus_rule_pp": {
+        "C0": 0.4166666666666763,
+        "slack3": -0.2027139527139621,
+        "ratio20": -1.2480550850116012,
+        "stress": -1.001808406380017
+      }
+    },
+    "2": {
+      "P15_WSR_w": 0.6441696208026132,
+      "vs_control_frac": {
+        "eft_rule": -0.009418871915594873,
+        "cloud_greedy": 0.29655806968322956,
+        "flat_mappo": 0.1329453150690364,
+        "adapted_madqn": 0.2356279998063886
+      },
+      "vs_control_pp": {
+        "eft_rule": -0.9418871915594873,
+        "cloud_greedy": 29.655806968322956,
+        "flat_mappo": 13.29453150690364,
+        "adapted_madqn": 23.56279998063886
+      },
+      "beats_each_control": {
+        "eft_rule": false,
+        "cloud_greedy": true,
+        "flat_mappo": true,
+        "adapted_madqn": true
+      },
+      "beats_all_controls": false,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 1.0,
+          "mean_ep_wsr_pp": 100.0,
+          "mean_ep_B_success_over_admitted": 1.0,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 100.0,
+          "AMS_mean": 2.4135799644105753,
+          "CDC_mean": 3533.685535194876,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 204,
+            "failed": 0,
+            "unfinished": 0,
+            "completed": 204
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.43125152625152624,
+          "mean_ep_wsr_pp": 43.12515262515262,
+          "mean_ep_B_success_over_admitted": 0.43125152625152624,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 41.666666666666664,
+          "AMS_mean": 2.264097960768911,
+          "CDC_mean": 3660.8560312782693,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 85,
+            "failed": 3,
+            "unfinished": 9,
+            "completed": 192
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.98789898989899,
+          "mean_ep_wsr_pp": 98.789898989899,
+          "mean_ep_B_success_over_admitted": 0.98789898989899,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 98.53300733496333,
+          "AMS_mean": 3.2484090210974133,
+          "CDC_mean": 3654.9627394516583,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 403,
+            "failed": 0,
+            "unfinished": 1,
+            "completed": 408
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.15752796705993638,
+          "mean_ep_wsr_pp": 15.752796705993639,
+          "mean_ep_B_success_over_admitted": 0.15752796705993638,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 14.91442542787286,
+          "AMS_mean": 5.2534484207725445,
+          "CDC_mean": 5888.911633452787,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 61,
+            "failed": 0,
+            "unfinished": 154,
+            "completed": 255
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      },
+      "per_scenario_minus_rule_frac": {
+        "C0": 0.004166666666666763,
+        "slack3": -0.04044427794427802,
+        "ratio20": 0.0010291005291007682,
+        "stress": -0.0024269769138694774
+      },
+      "per_scenario_minus_rule_pp": {
+        "C0": 0.4166666666666763,
+        "slack3": -4.0444277944278015,
+        "ratio20": 0.10291005291007682,
+        "stress": -0.24269769138694774
+      }
+    },
+    "3": {
+      "P15_WSR_w": 0.6558953301008926,
+      "vs_control_frac": {
+        "eft_rule": 0.0023068373826845567,
+        "cloud_greedy": 0.308283778981509,
+        "flat_mappo": 0.14467102436731583,
+        "adapted_madqn": 0.24735370910466803
+      },
+      "vs_control_pp": {
+        "eft_rule": 0.23068373826845567,
+        "cloud_greedy": 30.8283778981509,
+        "flat_mappo": 14.467102436731583,
+        "adapted_madqn": 24.735370910466802
+      },
+      "beats_each_control": {
+        "eft_rule": true,
+        "cloud_greedy": true,
+        "flat_mappo": true,
+        "adapted_madqn": true
+      },
+      "beats_all_controls": true,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.9958333333333332,
+          "mean_ep_wsr_pp": 99.58333333333333,
+          "mean_ep_B_success_over_admitted": 0.9958333333333332,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 99.50980392156863,
+          "AMS_mean": 2.36561101143186,
+          "CDC_mean": 3637.697368405429,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 203,
+            "failed": 0,
+            "unfinished": 0,
+            "completed": 204
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.48111832611832606,
+          "mean_ep_wsr_pp": 48.111832611832604,
+          "mean_ep_B_success_over_admitted": 0.48111832611832606,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 45.09803921568628,
+          "AMS_mean": 2.2339435530257776,
+          "CDC_mean": 3714.471808956257,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 92,
+            "failed": 9,
+            "unfinished": 9,
+            "completed": 186
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.9869687035991384,
+          "mean_ep_wsr_pp": 98.69687035991383,
+          "mean_ep_B_success_over_admitted": 0.9869687035991384,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 98.53300733496333,
+          "AMS_mean": 3.1921613796970836,
+          "CDC_mean": 3677.403695318014,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 403,
+            "failed": 0,
+            "unfinished": 0,
+            "completed": 409
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.15966095735277325,
+          "mean_ep_wsr_pp": 15.966095735277325,
+          "mean_ep_B_success_over_admitted": 0.15966095735277325,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 15.158924205378973,
+          "AMS_mean": 5.198284505465223,
+          "CDC_mean": 5868.2490757942605,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 62,
+            "failed": 0,
+            "unfinished": 154,
+            "completed": 255
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      },
+      "per_scenario_minus_rule_frac": {
+        "C0": 0.0,
+        "slack3": 0.009422521922521798,
+        "ratio20": 9.88142292490668e-05,
+        "stress": -0.0002939866210326103
+      },
+      "per_scenario_minus_rule_pp": {
+        "C0": 0.0,
+        "slack3": 0.9422521922521798,
+        "ratio20": 0.00988142292490668,
+        "stress": -0.02939866210326103
+      }
+    },
+    "4": {
+      "P15_WSR_w": 0.6514692524073917,
+      "vs_control_frac": {
+        "eft_rule": -0.0021192403108163393,
+        "cloud_greedy": 0.3038577012880081,
+        "flat_mappo": 0.14024494667381493,
+        "adapted_madqn": 0.24292763141116713
+      },
+      "vs_control_pp": {
+        "eft_rule": -0.21192403108163393,
+        "cloud_greedy": 30.38577012880081,
+        "flat_mappo": 14.024494667381493,
+        "adapted_madqn": 24.292763141116712
+      },
+      "beats_each_control": {
+        "eft_rule": false,
+        "cloud_greedy": true,
+        "flat_mappo": true,
+        "adapted_madqn": true
+      },
+      "beats_all_controls": false,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 1.0,
+          "mean_ep_wsr_pp": 100.0,
+          "mean_ep_B_success_over_admitted": 1.0,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 100.0,
+          "AMS_mean": 2.35342721021168,
+          "CDC_mean": 3561.771399620481,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 204,
+            "failed": 0,
+            "unfinished": 0,
+            "completed": 204
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.45683483183483187,
+          "mean_ep_wsr_pp": 45.68348318348319,
+          "mean_ep_B_success_over_admitted": 0.45683483183483187,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 44.6078431372549,
+          "AMS_mean": 2.277826138473426,
+          "CDC_mean": 3694.8444360982685,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 91,
+            "failed": 3,
+            "unfinished": 9,
+            "completed": 192
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.9802460003764351,
+          "mean_ep_wsr_pp": 98.02460003764351,
+          "mean_ep_B_success_over_admitted": 0.9802460003764351,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 97.79951100244499,
+          "AMS_mean": 3.224379472326823,
+          "CDC_mean": 3589.504951975973,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 400,
+            "failed": 0,
+            "unfinished": 2,
+            "completed": 407
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.1687961774183002,
+          "mean_ep_wsr_pp": 16.879617741830018,
+          "mean_ep_B_success_over_admitted": 0.1687961774183002,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 16.13691931540342,
+          "AMS_mean": 5.314755526986007,
+          "CDC_mean": 5919.083983766717,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 66,
+            "failed": 0,
+            "unfinished": 157,
+            "completed": 252
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      },
+      "per_scenario_minus_rule_frac": {
+        "C0": 0.004166666666666763,
+        "slack3": -0.014860972360972391,
+        "ratio20": -0.00662388899345423,
+        "stress": 0.008841233444494334
+      },
+      "per_scenario_minus_rule_pp": {
+        "C0": 0.4166666666666763,
+        "slack3": -1.486097236097239,
+        "ratio20": -0.662388899345423,
+        "stress": 0.8841233444494334
+      }
+    }
+  },
+  "rule": {
+    "WSR_w": 0.6535884927182081,
+    "per_scenario": {
+      "C0": {
+        "n": 20,
+        "mean_ep_wsr_frac": 0.9958333333333332,
+        "mean_ep_wsr_pp": 99.58333333333333,
+        "mean_ep_B_success_over_admitted": 0.9958333333333332,
+        "A_equals_B": true,
+        "A_B_mismatches": [],
+        "official_summary_WSR_percent": 99.50980392156863,
+        "AMS_mean": 2.4932825031260357,
+        "CDC_mean": 3587.021011437921,
+        "cost_episode_means": {},
+        "action_distribution_pct": {
+          "0": 0.008660508083140877,
+          "1": 1.1244226327944573,
+          "2": 9.92349884526559,
+          "3": 14.4385103926097,
+          "4": 15.499422632794458,
+          "5": 59.00548498845266
+        },
+        "summary_counts": {
+          "admitted": 204,
+          "successful": 203,
+          "failed": 0,
+          "unfinished": 0,
+          "completed": 204
+        },
+        "audit": {
+          "n_episodes": 20,
+          "n_unique_test_seeds": 20,
+          "n_duplicate_test_seeds": 0,
+          "missing_test_seeds": [],
+          "extra_test_seeds": [],
+          "n_action_files": 20,
+          "action_file_dups": 0,
+          "complete_20": true
+        }
+      },
+      "slack3": {
+        "n": 20,
+        "mean_ep_wsr_frac": 0.47169580419580426,
+        "mean_ep_wsr_pp": 47.16958041958043,
+        "mean_ep_B_success_over_admitted": 0.47169580419580426,
+        "A_equals_B": true,
+        "A_B_mismatches": [],
+        "official_summary_WSR_percent": 48.03921568627451,
+        "AMS_mean": 2.3070657946944353,
+        "CDC_mean": 3602.8354760068905,
+        "cost_episode_means": {},
+        "action_distribution_pct": {
+          "0": 0.01933404940923738,
+          "1": 1.518796992481203,
+          "2": 9.40923737916219,
+          "3": 15.370569280343716,
+          "4": 16.91514500537057,
+          "5": 56.766917293233085
+        },
+        "summary_counts": {
+          "admitted": 204,
+          "successful": 98,
+          "failed": 7,
+          "unfinished": 8,
+          "completed": 189
+        },
+        "audit": {
+          "n_episodes": 20,
+          "n_unique_test_seeds": 20,
+          "n_duplicate_test_seeds": 0,
+          "missing_test_seeds": [],
+          "extra_test_seeds": [],
+          "n_action_files": 20,
+          "action_file_dups": 0,
+          "complete_20": true
+        }
+      },
+      "ratio20": {
+        "n": 20,
+        "mean_ep_wsr_frac": 0.9868698893698893,
+        "mean_ep_wsr_pp": 98.68698893698893,
+        "mean_ep_B_success_over_admitted": 0.9868698893698893,
+        "A_equals_B": true,
+        "A_B_mismatches": [],
+        "official_summary_WSR_percent": 98.53300733496333,
+        "AMS_mean": 3.191258894772933,
+        "CDC_mean": 3659.0963049061975,
+        "cost_episode_means": {},
+        "action_distribution_pct": {
+          "0": 0.007010656197420078,
+          "1": 1.0445877734155917,
+          "2": 10.947840717891195,
+          "3": 14.54991587212563,
+          "4": 15.075715086932137,
+          "5": 58.37492989343803
+        },
+        "summary_counts": {
+          "admitted": 409,
+          "successful": 403,
+          "failed": 0,
+          "unfinished": 0,
+          "completed": 409
+        },
+        "audit": {
+          "n_episodes": 20,
+          "n_unique_test_seeds": 20,
+          "n_duplicate_test_seeds": 0,
+          "missing_test_seeds": [],
+          "extra_test_seeds": [],
+          "n_action_files": 20,
+          "action_file_dups": 0,
+          "complete_20": true
+        }
+      },
+      "stress": {
+        "n": 20,
+        "mean_ep_wsr_frac": 0.15995494397380586,
+        "mean_ep_wsr_pp": 15.995494397380586,
+        "mean_ep_B_success_over_admitted": 0.15995494397380586,
+        "A_equals_B": true,
+        "A_B_mismatches": [],
+        "official_summary_WSR_percent": 14.91442542787286,
+        "AMS_mean": 5.323546895333776,
+        "CDC_mean": 5834.712286436009,
+        "cost_episode_means": {},
+        "action_distribution_pct": {
+          "0": 0.04224058769513315,
+          "1": 1.6069788797061524,
+          "2": 9.70615243342516,
+          "3": 15.476584022038567,
+          "4": 13.915518824609734,
+          "5": 59.25252525252525
+        },
+        "summary_counts": {
+          "admitted": 409,
+          "successful": 61,
+          "failed": 0,
+          "unfinished": 160,
+          "completed": 249
+        },
+        "audit": {
+          "n_episodes": 20,
+          "n_unique_test_seeds": 20,
+          "n_duplicate_test_seeds": 0,
+          "missing_test_seeds": [],
+          "extra_test_seeds": [],
+          "n_action_files": 20,
+          "action_file_dups": 0,
+          "complete_20": true
+        }
+      }
+    }
+  },
+  "cloud_greedy": {
+    "WSR_w": 0.34761155111938363,
+    "per_scenario": {
+      "C0": {
+        "n": 20,
+        "mean_ep_wsr_frac": 0.9027522477522478,
+        "mean_ep_wsr_pp": 90.27522477522479,
+        "mean_ep_B_success_over_admitted": 0.9027522477522478,
+        "A_equals_B": true,
+        "A_B_mismatches": [],
+        "official_summary_WSR_percent": 88.23529411764706,
+        "AMS_mean": 4.753633136654474,
+        "CDC_mean": 6796.1591377853965,
+        "cost_episode_means": {},
+        "action_distribution_pct": {
+          "0": 0.0,
+          "1": 0.1688799076212471,
+          "2": 0.4618937644341801,
+          "3": 0.33342956120092376,
+          "4": 0.5658198614318707,
+          "5": 98.46997690531178
+        },
+        "summary_counts": {
+          "admitted": 204,
+          "successful": 180,
+          "failed": 0,
+          "unfinished": 3,
+          "completed": 201
+        },
+        "audit": {
+          "n_episodes": 20,
+          "n_unique_test_seeds": 20,
+          "n_duplicate_test_seeds": 0,
+          "missing_test_seeds": [],
+          "extra_test_seeds": [],
+          "n_action_files": 20,
+          "action_file_dups": 0,
+          "complete_20": true
+        }
+      },
+      "slack3": {
+        "n": 20,
+        "mean_ep_wsr_frac": 0.0,
+        "mean_ep_wsr_pp": 0.0,
+        "mean_ep_B_success_over_admitted": 0.0,
+        "A_equals_B": true,
+        "A_B_mismatches": [],
+        "official_summary_WSR_percent": 0.0,
+        "AMS_mean": 4.316519858174063,
+        "CDC_mean": 6674.834579702276,
+        "cost_episode_means": {},
+        "action_distribution_pct": {
+          "0": 0.0,
+          "1": 0.18259935553168635,
+          "2": 0.2857142857142857,
+          "3": 0.5069817400644469,
+          "4": 0.556390977443609,
+          "5": 98.46831364124597
+        },
+        "summary_counts": {
+          "admitted": 204,
+          "successful": 0,
+          "failed": 25,
+          "unfinished": 64,
+          "completed": 115
+        },
+        "audit": {
+          "n_episodes": 20,
+          "n_unique_test_seeds": 20,
+          "n_duplicate_test_seeds": 0,
+          "missing_test_seeds": [],
+          "extra_test_seeds": [],
+          "n_action_files": 20,
+          "action_file_dups": 0,
+          "complete_20": true
+        }
+      },
+      "ratio20": {
+        "n": 20,
+        "mean_ep_wsr_frac": 0.4876939567252867,
+        "mean_ep_wsr_pp": 48.769395672528674,
+        "mean_ep_B_success_over_admitted": 0.4876939567252867,
+        "A_equals_B": true,
+        "A_B_mismatches": [],
+        "official_summary_WSR_percent": 46.45476772616137,
+        "AMS_mean": 6.787206861913347,
+        "CDC_mean": 6557.468315279124,
+        "cost_episode_means": {},
+        "action_distribution_pct": {
+          "0": 0.0,
+          "1": 0.3295008412787437,
+          "2": 0.49495232753785756,
+          "3": 0.5075715086932137,
+          "4": 0.7305103757711722,
+          "5": 97.93746494671902
+        },
+        "summary_counts": {
+          "admitted": 409,
+          "successful": 190,
+          "failed": 0,
+          "unfinished": 105,
+          "completed": 304
+        },
+        "audit": {
+          "n_episodes": 20,
+          "n_unique_test_seeds": 20,
+          "n_duplicate_test_seeds": 0,
+          "missing_test_seeds": [],
+          "extra_test_seeds": [],
+          "n_action_files": 20,
+          "action_file_dups": 0,
+          "complete_20": true
+        }
+      },
+      "stress": {
+        "n": 20,
+        "mean_ep_wsr_frac": 0.0,
+        "mean_ep_wsr_pp": 0.0,
+        "mean_ep_B_success_over_admitted": 0.0,
+        "A_equals_B": true,
+        "A_B_mismatches": [],
+        "official_summary_WSR_percent": 0.0,
+        "AMS_mean": 7.996736553972866,
+        "CDC_mean": 10138.391788399622,
+        "cost_episode_means": {},
+        "action_distribution_pct": {
+          "0": 0.0,
+          "1": 0.24793388429752067,
+          "2": 0.4903581267217631,
+          "3": 0.36363636363636365,
+          "4": 0.5674931129476584,
+          "5": 98.3305785123967
+        },
+        "summary_counts": {
+          "admitted": 409,
+          "successful": 0,
+          "failed": 0,
+          "unfinished": 283,
+          "completed": 126
+        },
+        "audit": {
+          "n_episodes": 20,
+          "n_unique_test_seeds": 20,
+          "n_duplicate_test_seeds": 0,
+          "missing_test_seeds": [],
+          "extra_test_seeds": [],
+          "n_action_files": 20,
+          "action_file_dups": 0,
+          "complete_20": true
+        }
+      }
+    }
+  },
+  "flat": {
+    "1": {
+      "WSR_w": 0.5112243057335768,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.9197999222999222,
+          "mean_ep_wsr_pp": 91.97999222999222,
+          "mean_ep_B_success_over_admitted": 0.9197999222999222,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 92.6470588235294,
+          "AMS_mean": 4.393165628040437,
+          "CDC_mean": 3099.905121910307,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 189,
+            "failed": 5,
+            "unfinished": 0,
+            "completed": 199
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.08552308802308803,
+          "mean_ep_wsr_pp": 8.552308802308803,
+          "mean_ep_B_success_over_admitted": 0.08552308802308803,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 7.8431372549019605,
+          "AMS_mean": 2.436917032486599,
+          "CDC_mean": 3810.7449344991037,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 16,
+            "failed": 149,
+            "unfinished": 4,
+            "completed": 51
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.9425675465838509,
+          "mean_ep_wsr_pp": 94.25675465838509,
+          "mean_ep_B_success_over_admitted": 0.9425675465838509,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 94.1320293398533,
+          "AMS_mean": 4.482324046814987,
+          "CDC_mean": 2735.1286011712627,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 385,
+            "failed": 10,
+            "unfinished": 2,
+            "completed": 397
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.09700666602744608,
+          "mean_ep_wsr_pp": 9.700666602744608,
+          "mean_ep_B_success_over_admitted": 0.09700666602744608,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 9.290953545232274,
+          "AMS_mean": 4.987834595106044,
+          "CDC_mean": 5073.196207053819,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 38,
+            "failed": 266,
+            "unfinished": 29,
+            "completed": 114
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      }
+    },
+    "2": {
+      "WSR_w": 0.3754018965369669,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.7409817959817959,
+          "mean_ep_wsr_pp": 74.0981795981796,
+          "mean_ep_B_success_over_admitted": 0.7409817959817959,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 73.03921568627452,
+          "AMS_mean": 5.746406531796048,
+          "CDC_mean": 2360.342816188608,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 149,
+            "failed": 38,
+            "unfinished": 2,
+            "completed": 164
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.005,
+          "mean_ep_wsr_pp": 0.5,
+          "mean_ep_B_success_over_admitted": 0.005,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 0.49019607843137253,
+          "AMS_mean": 2.303784151117514,
+          "CDC_mean": 2972.0183258754146,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 1,
+            "failed": 198,
+            "unfinished": 0,
+            "completed": 6
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.7351783291303752,
+          "mean_ep_wsr_pp": 73.51783291303752,
+          "mean_ep_B_success_over_admitted": 0.7351783291303752,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 73.59413202933985,
+          "AMS_mean": 5.843726488804246,
+          "CDC_mean": 2078.346176230647,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 301,
+            "failed": 85,
+            "unfinished": 2,
+            "completed": 322
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.020447461035696328,
+          "mean_ep_wsr_pp": 2.044746103569633,
+          "mean_ep_B_success_over_admitted": 0.020447461035696328,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 1.7114914425427872,
+          "AMS_mean": 5.583919807515306,
+          "CDC_mean": 4238.8497125204,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 7,
+            "failed": 381,
+            "unfinished": 4,
+            "completed": 24
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      }
+    },
+    "3": {
+      "WSR_w": 0.4592718339726012,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.881182706182706,
+          "mean_ep_wsr_pp": 88.1182706182706,
+          "mean_ep_B_success_over_admitted": 0.881182706182706,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 89.70588235294117,
+          "AMS_mean": 5.113544573008797,
+          "CDC_mean": 2174.181042709478,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 183,
+            "failed": 12,
+            "unfinished": 2,
+            "completed": 190
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.006666666666666666,
+          "mean_ep_wsr_pp": 0.6666666666666666,
+          "mean_ep_B_success_over_admitted": 0.006666666666666666,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 0.9803921568627451,
+          "AMS_mean": 3.5730783920500726,
+          "CDC_mean": 1658.2808933511071,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 2,
+            "failed": 195,
+            "unfinished": 2,
+            "completed": 7
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.9211791868735603,
+          "mean_ep_wsr_pp": 92.11791868735602,
+          "mean_ep_B_success_over_admitted": 0.9211791868735603,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 92.42053789731051,
+          "AMS_mean": 4.970556131481237,
+          "CDC_mean": 1884.66921461575,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 378,
+            "failed": 22,
+            "unfinished": 1,
+            "completed": 386
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.02805877616747182,
+          "mean_ep_wsr_pp": 2.805877616747182,
+          "mean_ep_B_success_over_admitted": 0.02805877616747182,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 2.93398533007335,
+          "AMS_mean": 5.112251692055812,
+          "CDC_mean": 4438.813044025166,
+          "cost_episode_means": {},
+          "action_distribution_pct": null,
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 12,
+            "failed": 346,
+            "unfinished": 4,
+            "completed": 59
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      }
+    }
+  },
+  "madqn": {
+    "1": {
+      "WSR_w": 0.4085416209962246,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.8193750693750694,
+          "mean_ep_wsr_pp": 81.93750693750694,
+          "mean_ep_B_success_over_admitted": 0.8193750693750694,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 82.3529411764706,
+          "AMS_mean": 5.354665164434929,
+          "CDC_mean": 2744.0796749292094,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 27.61403002309469,
+            "1": 13.078810623556581,
+            "2": 10.487875288683602,
+            "3": 9.883083140877599,
+            "4": 16.06524249422633,
+            "5": 22.870958429561203
+          },
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 168,
+            "failed": 19,
+            "unfinished": 2,
+            "completed": 183
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.0035714285714285718,
+          "mean_ep_wsr_pp": 0.35714285714285715,
+          "mean_ep_B_success_over_admitted": 0.0035714285714285713,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 0.49019607843137253,
+          "AMS_mean": 2.4227230149908823,
+          "CDC_mean": 3740.8111962855464,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 31.108485499462944,
+            "1": 11.218045112781954,
+            "2": 8.867883995703545,
+            "3": 9.003222341568206,
+            "4": 16.564983888292158,
+            "5": 23.237379162191193
+          },
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 1,
+            "failed": 196,
+            "unfinished": 0,
+            "completed": 8
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.787825834899684,
+          "mean_ep_wsr_pp": 78.7825834899684,
+          "mean_ep_B_success_over_admitted": 0.787825834899684,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 77.50611246943765,
+          "AMS_mean": 5.5686773457286245,
+          "CDC_mean": 2630.9924954194294,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 24.733595064498036,
+            "1": 14.404094223219293,
+            "2": 11.974200785193494,
+            "3": 10.730510375771173,
+            "4": 15.475322490185082,
+            "5": 22.682277061132922
+          },
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 317,
+            "failed": 38,
+            "unfinished": 1,
+            "completed": 370
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.023394151138716353,
+          "mean_ep_wsr_pp": 2.3394151138716355,
+          "mean_ep_B_success_over_admitted": 0.023394151138716353,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 2.2004889975550124,
+          "AMS_mean": 5.456504628055671,
+          "CDC_mean": 4744.8798170975915,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 25.388429752066116,
+            "1": 13.715335169880625,
+            "2": 12.203856749311294,
+            "3": 10.593204775022956,
+            "4": 15.735537190082646,
+            "5": 22.363636363636363
+          },
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 9,
+            "failed": 352,
+            "unfinished": 10,
+            "completed": 47
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      }
+    },
+    "2": {
+      "WSR_w": 0.33137555958415926,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.614669497169497,
+          "mean_ep_wsr_pp": 61.466949716949706,
+          "mean_ep_B_success_over_admitted": 0.614669497169497,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 63.72549019607843,
+          "AMS_mean": 5.896676038242002,
+          "CDC_mean": 2624.7232291121477,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 21.58054272517321,
+            "1": 17.170900692840647,
+            "2": 14.764722863741339,
+            "3": 17.308025404157043,
+            "4": 9.933602771362587,
+            "5": 19.242205542725173
+          },
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 130,
+            "failed": 40,
+            "unfinished": 7,
+            "completed": 157
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.0,
+          "mean_ep_wsr_pp": 0.0,
+          "mean_ep_B_success_over_admitted": 0.0,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 0.0,
+          "AMS_mean": 2.508784821111931,
+          "CDC_mean": 3660.521657297293,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 22.618689581095595,
+            "1": 15.937701396348013,
+            "2": 14.274973147153599,
+            "3": 17.465091299677766,
+            "4": 10.41890440386681,
+            "5": 19.284640171858218
+          },
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 0,
+            "failed": 193,
+            "unfinished": 3,
+            "completed": 8
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.6862328345378217,
+          "mean_ep_wsr_pp": 68.62328345378216,
+          "mean_ep_B_success_over_admitted": 0.6862328345378217,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 67.72616136919315,
+          "AMS_mean": 5.8331048313039116,
+          "CDC_mean": 2657.633926856786,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 19.737801458216488,
+            "1": 17.400448681996636,
+            "2": 15.539820527201346,
+            "3": 16.79192372406057,
+            "4": 10.27621985417835,
+            "5": 20.253785754346605
+          },
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 277,
+            "failed": 82,
+            "unfinished": 6,
+            "completed": 321
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.024599906629318397,
+          "mean_ep_wsr_pp": 2.4599906629318395,
+          "mean_ep_B_success_over_admitted": 0.024599906629318397,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 2.444987775061125,
+          "AMS_mean": 5.0348878843073575,
+          "CDC_mean": 5335.52410465371,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 20.446280991735538,
+            "1": 17.12947658402204,
+            "2": 16.084481175390266,
+            "3": 16.859504132231404,
+            "4": 9.985307621671257,
+            "5": 19.494949494949495
+          },
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 10,
+            "failed": 355,
+            "unfinished": 15,
+            "completed": 39
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      }
+    },
+    "3": {
+      "WSR_w": 0.36174396792051844,
+      "per_scenario": {
+        "C0": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.6843661893661894,
+          "mean_ep_wsr_pp": 68.43661893661894,
+          "mean_ep_B_success_over_admitted": 0.6843661893661894,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 72.05882352941177,
+          "AMS_mean": 6.070109371944936,
+          "CDC_mean": 2308.740854395946,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 35.304561200923786,
+            "1": 7.608256351039261,
+            "2": 12.959006928406467,
+            "3": 11.056581986143186,
+            "4": 11.125866050808314,
+            "5": 21.945727482678983
+          },
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 147,
+            "failed": 35,
+            "unfinished": 3,
+            "completed": 166
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "slack3": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.013636363636363636,
+          "mean_ep_wsr_pp": 1.3636363636363635,
+          "mean_ep_B_success_over_admitted": 0.013636363636363636,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 1.4705882352941178,
+          "AMS_mean": 2.533700149428154,
+          "CDC_mean": 3108.1915551191933,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 37.68421052631579,
+            "1": 6.234156820622986,
+            "2": 11.484425349087003,
+            "3": 11.07626208378088,
+            "4": 10.998925886143931,
+            "5": 22.52201933404941
+          },
+          "summary_counts": {
+            "admitted": 204,
+            "successful": 3,
+            "failed": 198,
+            "unfinished": 1,
+            "completed": 5
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "ratio20": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.7439733186795207,
+          "mean_ep_wsr_pp": 74.39733186795206,
+          "mean_ep_B_success_over_admitted": 0.7439733186795207,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 74.5721271393643,
+          "AMS_mean": 5.746270840660286,
+          "CDC_mean": 2201.9215766194175,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 33.88250140213124,
+            "1": 8.839035333707235,
+            "2": 13.433819405496354,
+            "3": 11.200224340998318,
+            "4": 11.821368480089737,
+            "5": 20.823051037577116
+          },
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 305,
+            "failed": 58,
+            "unfinished": 1,
+            "completed": 350
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        },
+        "stress": {
+          "n": 20,
+          "mean_ep_wsr_frac": 0.005,
+          "mean_ep_wsr_pp": 0.5,
+          "mean_ep_B_success_over_admitted": 0.005,
+          "A_equals_B": true,
+          "A_B_mismatches": [],
+          "official_summary_WSR_percent": 0.4889975550122249,
+          "AMS_mean": 5.998320627004972,
+          "CDC_mean": 3905.7887508444533,
+          "cost_episode_means": {},
+          "action_distribution_pct": {
+            "0": 35.25068870523416,
+            "1": 7.426997245179064,
+            "2": 12.96418732782369,
+            "3": 10.892561983471074,
+            "4": 11.226813590449954,
+            "5": 22.238751147842056
+          },
+          "summary_counts": {
+            "admitted": 409,
+            "successful": 2,
+            "failed": 383,
+            "unfinished": 5,
+            "completed": 21
+          },
+          "audit": {
+            "n_episodes": 20,
+            "n_unique_test_seeds": 20,
+            "n_duplicate_test_seeds": 0,
+            "missing_test_seeds": [],
+            "extra_test_seeds": [],
+            "n_action_files": 20,
+            "action_file_dups": 0,
+            "complete_20": true
+          }
+        }
+      }
+    }
+  },
+  "scenario_protection_pp": {
+    "C0": 0.3125000000000072,
+    "slack3": -1.1977466977467057,
+    "ratio20": -0.4494131271305102,
+    "stress": -0.09744535385519809
+  },
+  "scenario_protection_threshold_pp": -2.0,
+  "gate": {
+    "each_P15_seed_exceeds_each_control": false,
+    "scenario_protection_vs_rule": true,
+    "pass": false
+  },
+  "input_digest_ok": true,
+  "independent_A_equals_B": true,
+  "episode_audits_all_complete_20": true,
+  "note": "AMS, CDC, official action_distribution_pct, t143u first-submission ratios, pairing diffs and cost fields are reported but do not replace the main gate. Blind ranges 21001-21020 and 23001-23020 were not generated or opened. "
+}

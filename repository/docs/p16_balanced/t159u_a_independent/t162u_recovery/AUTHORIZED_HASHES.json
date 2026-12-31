@@ -1,0 +1,18 @@
+{
+  "authorized_modified": {
+    "docs/p16_balanced/t159u_a_independent/run_eval_32.py": {
+      "e32230f_sha256": "0fb0ccc4224cee268a317c6de35c5b58658c9e4de3fdc8b12e3d6f43d207ac2c",
+      "t162u_sha256": "2de32a1f50a55d6c06ec062c34c490dfaf88c94f73f555d5e0b2cc2f15713fc4",
+      "note": "Authorized inventory/preflight fix. Do not claim the old hash is unchanged."
+    }
+  },
+  "unchanged_vs_e32230f": {
+    "stats.py": "7ee38f8c6d2e4781c047384817f50639d5ba31ce77ca8e2d50fb86d0025b3fbe",
+    "common.py": "4675135cdf7223cabd7975df70bc9a75a37b6706fed98551f847c87948ae3c3e",
+    "generate_traces.py": "8b42e53d7533bd8d0ae20bd7f8e3a3211f8a945d10d302ad93baffaf168bfae3",
+    "independent_recompute.py": "75603f4da90a18cbcbb59f62401a6260a87e9fe51220bb6a73fb7d2b12005de6",
+    "test_stats_synthetic.py": "6ebf0610636b12f8a1ff9c5e554da5712a03ac722ccff038746b74206592171d",
+    "PROTOCOL.md": "7ba77dbb7f5674963a22a872353dbbba8eb352b1ddfeb41efdbf2b1bdbd49a7d",
+    "FREEZE_MANIFEST.json": "0267f03600a6c51535d089e5231325200454c22a47a7bac8e334aaec3cf88380"
+  }
+}

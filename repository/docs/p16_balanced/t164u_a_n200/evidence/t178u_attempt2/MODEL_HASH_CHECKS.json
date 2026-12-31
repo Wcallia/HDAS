@@ -1,0 +1,242 @@
+{
+  "A_s1_C0": {
+    "name": "A_s1_C0",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s1_slack3": {
+    "name": "A_s1_slack3",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s1_ratio20": {
+    "name": "A_s1_ratio20",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s1_stress": {
+    "name": "A_s1_stress",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s2_C0": {
+    "name": "A_s2_C0",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s2_slack3": {
+    "name": "A_s2_slack3",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s2_ratio20": {
+    "name": "A_s2_ratio20",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s2_stress": {
+    "name": "A_s2_stress",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s3_C0": {
+    "name": "A_s3_C0",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s3_slack3": {
+    "name": "A_s3_slack3",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s3_ratio20": {
+    "name": "A_s3_ratio20",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s3_stress": {
+    "name": "A_s3_stress",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s4_C0": {
+    "name": "A_s4_C0",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s4_slack3": {
+    "name": "A_s4_slack3",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s4_ratio20": {
+    "name": "A_s4_ratio20",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "A_s4_stress": {
+    "name": "A_s4_stress",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "heft_C0": {
+    "name": "heft_C0",
+    "has_models": false,
+    "note": "heuristic baseline; no learned checkpoint",
+    "ok": true
+  },
+  "heft_slack3": {
+    "name": "heft_slack3",
+    "has_models": false,
+    "note": "heuristic baseline; no learned checkpoint",
+    "ok": true
+  },
+  "heft_ratio20": {
+    "name": "heft_ratio20",
+    "has_models": false,
+    "note": "heuristic baseline; no learned checkpoint",
+    "ok": true
+  },
+  "heft_stress": {
+    "name": "heft_stress",
+    "has_models": false,
+    "note": "heuristic baseline; no learned checkpoint",
+    "ok": true
+  },
+  "cloud_greedy_C0": {
+    "name": "cloud_greedy_C0",
+    "has_models": false,
+    "note": "heuristic baseline; no learned checkpoint",
+    "ok": true
+  },
+  "cloud_greedy_slack3": {
+    "name": "cloud_greedy_slack3",
+    "has_models": false,
+    "note": "heuristic baseline; no learned checkpoint",
+    "ok": true
+  },
+  "cloud_greedy_ratio20": {
+    "name": "cloud_greedy_ratio20",
+    "has_models": false,
+    "note": "heuristic baseline; no learned checkpoint",
+    "ok": true
+  },
+  "cloud_greedy_stress": {
+    "name": "cloud_greedy_stress",
+    "has_models": false,
+    "note": "heuristic baseline; no learned checkpoint",
+    "ok": true
+  },
+  "flat_s1_C0": {
+    "name": "flat_s1_C0",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "flat_s1_slack3": {
+    "name": "flat_s1_slack3",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "flat_s1_ratio20": {
+    "name": "flat_s1_ratio20",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "flat_s1_stress": {
+    "name": "flat_s1_stress",
+    "has_models": true,
+    "n_pt": 31,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "madqn_s1_C0": {
+    "name": "madqn_s1_C0",
+    "has_models": true,
+    "n_pt": 1,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "madqn_s1_slack3": {
+    "name": "madqn_s1_slack3",
+    "has_models": true,
+    "n_pt": 1,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "madqn_s1_ratio20": {
+    "name": "madqn_s1_ratio20",
+    "has_models": true,
+    "n_pt": 1,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  },
+  "madqn_s1_stress": {
+    "name": "madqn_s1_stress",
+    "has_models": true,
+    "n_pt": 1,
+    "matches_complete_json": true,
+    "matches_official_source": true,
+    "ok": true
+  }
+}

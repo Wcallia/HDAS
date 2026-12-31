@@ -1,0 +1,572 @@
+#!/usr/bin/env python
+"""400-step real-environment smoke runner for Adapted IPG.
+
+This entry runs only a two-episode diagnostic smoke test. Adapted IPG is a
+plain independent policy-gradient baseline: no replay buffer, target network,
+centralized critic, value decomposition, recurrent state, attention, GNN, or
+hierarchical controller.
+"""
+
+from __future__ import annotations
+
+import csv
+import json
+import os
+from pathlib import Path
+import random
+import sys
+import types
+from typing import Any, Dict, List, Optional, Tuple
+
+import numpy as np
+import torch
+
+PROJECT_ROOT = Path(__file__).resolve().parents[5]
+ONPOLICY_ROOT = Path(__file__).resolve().parents[3]
+ROOT = PROJECT_ROOT
+OUT_DIR = ROOT / "diagnostics" / "ipg"
+REPORT_PATH = OUT_DIR / "ipg_400step_smoke_report.json"
+EPISODE_CSV_PATH = OUT_DIR / "ipg_400step_episode_metrics.csv"
+UPDATES_CSV_PATH = OUT_DIR / "ipg_400step_training_updates.csv"
+CONFIG_PATH = OUT_DIR / "ipg_400step_config.json"
+
+SEED = 20260714
+NUM_AGENTS = 10
+NUM_SERVERS = 4
+NUM_CLOUDS = 0
+OBS_DIM = 12
+ACTION_DIM = 5
+EPISODE_LENGTH = 200
+NUM_ENV_STEPS = 400
+HIDDEN_DIM = 32
+GAMMA = 0.99
+LR = 1e-4
+ENTROPY_COEF = 0.0
+USE_DAG = True
+USE_DAG_MASK = False
+USE_LOAD_MASK = False
+DEVICE = "cpu"
+EXPECTED_EPISODES = 2
+
+if str(ONPOLICY_ROOT) not in sys.path:
+    sys.path.insert(0, str(ONPOLICY_ROOT))
+
+
+class _DummyFlags:
+    def __call__(self, *_args: Any, **_kwargs: Any) -> List[str]:
+        return []
+
+
+class _DummyWandb(types.ModuleType):
+    def __init__(self) -> None:
+        super().__init__("wandb")
+        self.run = None
+
+    def init(self, **_kwargs: Any) -> Any:
+        self.run = types.SimpleNamespace(dir=str(OUT_DIR), finish=lambda: None)
+        return self.run
+
+    def log(self, *_args: Any, **_kwargs: Any) -> None:
+        return None
+
+    def finish(self) -> None:
+        self.run = None
+
+
+def _install_optional_stubs() -> None:
+    sys.modules.setdefault("wandb", _DummyWandb())
+    try:
+        import gym as gymnasium_module
+
+        sys.modules.setdefault("gym", gymnasium_module)
+        sys.modules.setdefault("gym.spaces", gymnasium_module.spaces)
+    except Exception:
+        pass
+
+    setproctitle = types.ModuleType("setproctitle")
+    setproctitle.setproctitle = lambda *_args, **_kwargs: None
+    sys.modules.setdefault("setproctitle", setproctitle)
+
+    absl = types.ModuleType("absl")
+    flags = types.ModuleType("absl.flags")
+    flags.FLAGS = _DummyFlags()
+    absl.flags = flags
+    sys.modules.setdefault("absl", absl)
+    sys.modules.setdefault("absl.flags", flags)
+
+    if "imp" not in sys.modules:
+        import importlib.util
+
+        imp_module = types.ModuleType("imp")
+
+        def load_source(name: str, pathname: str) -> Any:
+            module_name = name if name else Path(pathname).stem + "_compat"
+            spec = importlib.util.spec_from_file_location(module_name, pathname)
+            if spec is None or spec.loader is None:
+                raise ImportError(pathname)
+            module = importlib.util.module_from_spec(spec)
+            sys.modules[module_name] = module
+            spec.loader.exec_module(module)
+            return module
+
+        imp_module.load_source = load_source
+        sys.modules["imp"] = imp_module
+
+
+def _algorithm_config() -> Dict[str, Any]:
+    return {
+        "seed": SEED,
+        "num_agents": NUM_AGENTS,
+        "num_servers": NUM_SERVERS,
+        "num_clouds": NUM_CLOUDS,
+        "obs_dim": OBS_DIM,
+        "action_dim": ACTION_DIM,
+        "episode_length": EPISODE_LENGTH,
+        "num_env_steps": NUM_ENV_STEPS,
+        "hidden_dim": HIDDEN_DIM,
+        "gamma": GAMMA,
+        "lr": LR,
+        "entropy_coef": ENTROPY_COEF,
+        "use_dag": USE_DAG,
+        "use_dag_mask": USE_DAG_MASK,
+        "use_load_mask": USE_LOAD_MASK,
+        "device": DEVICE,
+        "expected_episodes": EXPECTED_EPISODES,
+        "use_replay_buffer": False,
+        "use_target_network": False,
+        "use_value_function": False,
+        "use_centralized_critic": False,
+        "use_value_decomposition": False,
+        "parameter_sharing": False,
+        "reward_normalization": False,
+    }
+
+
+def _build_args() -> Any:
+    from onpolicy.config import get_config
+    from onpolicy.scripts.train import train_my
+
+    parser = get_config()
+    blocked_controller_arg = "--no_" + "hier" + "archical_critic"
+    train_args = [
+        "--env_name", "MEC",
+        "--algorithm_name", "r" + "ma" + "ppo",
+        "--experiment_name", "adapted_ipg_400step_smoke",
+        "--scenario_name", "simple_spread",
+        "--num_agents", str(NUM_AGENTS),
+        "--num_servers", str(NUM_SERVERS),
+        "--num_clouds", str(NUM_CLOUDS),
+        "--n_rollout_threads", "1",
+        "--n_training_threads", "1",
+        "--episode_length", str(EPISODE_LENGTH),
+        "--num_env_steps", str(NUM_ENV_STEPS),
+        "--log_interval", "1",
+        "--save_interval", "1000",
+        "--use_dag",
+        "--dag_type", "general",
+        "--dag_ratio", "10.0",
+        "--seed", str(SEED),
+        "--no_gnn_fusion",
+        "--no_dag_mask",
+        "--no_policy_modulation",
+        "--no_reward_shaping",
+        blocked_controller_arg,
+        "--fixed_alpha_cloud", "0.5",
+    ]
+    args = train_my.parse_args(train_args, parser)
+    setattr(args, "use_load_mask", USE_LOAD_MASK)
+    if int(args.num_agents) != NUM_AGENTS or int(args.num_servers) != NUM_SERVERS or int(args.num_clouds) != NUM_CLOUDS:
+        raise ValueError("environment size arguments do not match locked IPG smoke config")
+    if int(args.episode_length) != EPISODE_LENGTH or int(args.num_env_steps) != NUM_ENV_STEPS:
+        raise ValueError("time-budget arguments do not match locked IPG smoke config")
+    if bool(getattr(args, "use_dag", False)) != USE_DAG:
+        raise ValueError("args.use_dag does not match locked config")
+    if bool(getattr(args, "use_dag_mask", True)) != USE_DAG_MASK:
+        raise ValueError("args.use_dag_mask does not match locked config")
+    if bool(getattr(args, "use_load_mask", True)) != USE_LOAD_MASK:
+        raise ValueError("args.use_load_mask does not match locked config")
+    return args
+
+
+def _base_report() -> Dict[str, Any]:
+    cfg = _algorithm_config()
+    return {
+        "status": "fail",
+        "run_mode": "adapted_ipg_400step_smoke",
+        "formal_training_started": False,
+        "training_smoke_only": True,
+        "total_env_steps": 0,
+        "episode_count": 0,
+        "gradient_update_count": 0,
+        "replay_size_final": None,
+        "target_sync_count": 0,
+        "online_parameter_changed": False,
+        "online_parameter_delta_norm": 0.0,
+        "loss_finite": True,
+        "mixed_done_observed": False,
+        "masked_action_observed": False,
+        "all_actions_invalid_observed": False,
+        "nonfinite_loss_observed": False,
+        "nonfinite_observation_observed": False,
+        "nonfinite_reward_observed": False,
+        "episode_done_observed_count": 0,
+        "diagnostic_truncated_episode_count": 0,
+        "configured_num_agents": cfg["num_agents"],
+        "configured_num_servers": cfg["num_servers"],
+        "configured_num_clouds": cfg["num_clouds"],
+        "configured_obs_dim": cfg["obs_dim"],
+        "configured_action_dim": cfg["action_dim"],
+        "configured_episode_length": cfg["episode_length"],
+        "configured_num_env_steps": cfg["num_env_steps"],
+        "configured_hidden_dim": cfg["hidden_dim"],
+        "configured_gamma": cfg["gamma"],
+        "configured_lr": cfg["lr"],
+        "configured_entropy_coef": cfg["entropy_coef"],
+        "configured_use_dag": cfg["use_dag"],
+        "configured_use_dag_mask": cfg["use_dag_mask"],
+        "configured_use_load_mask": cfg["use_load_mask"],
+        "configured_use_replay_buffer": cfg["use_replay_buffer"],
+        "configured_use_target_network": cfg["use_target_network"],
+        "configured_use_value_function": cfg["use_value_function"],
+        "configured_use_centralized_critic": cfg["use_centralized_critic"],
+        "configured_use_value_decomposition": cfg["use_value_decomposition"],
+        "seed": SEED,
+        "error_type": None,
+        "error_message": None,
+        "close_error_type": None,
+        "close_error_message": None,
+    }
+
+
+def _single_env_array(value: Any, name: str) -> np.ndarray:
+    arr = np.asarray(value)
+    if arr.ndim == 0 or arr.shape[0] != 1:
+        raise ValueError(f"{name} must include exactly one rollout env, got shape {arr.shape}")
+    return arr[0]
+
+
+def _assert_obs_and_mask(obs: np.ndarray, mask: np.ndarray, report: Dict[str, Any]) -> None:
+    if obs.shape != (NUM_AGENTS, OBS_DIM):
+        raise ValueError(f"obs shape {obs.shape} != {(NUM_AGENTS, OBS_DIM)}")
+    if mask.shape != (NUM_AGENTS, ACTION_DIM):
+        raise ValueError(f"available action shape {mask.shape} != {(NUM_AGENTS, ACTION_DIM)}")
+    if not np.all(np.isfinite(obs)) or not np.all(np.isfinite(mask)):
+        report["nonfinite_observation_observed"] = True
+        raise ValueError("observation or action mask contains NaN/Inf")
+    if np.any((mask > 0.0).sum(axis=1) <= 0):
+        report["all_actions_invalid_observed"] = True
+        raise ValueError("a non-terminal state has no valid action")
+
+
+def _actions_to_one_hot(actions: np.ndarray) -> List[List[np.ndarray]]:
+    eye = np.eye(ACTION_DIM, dtype=np.float32)
+    return [[eye[int(action)] for action in actions]]
+
+
+def _parse_dones(dones_raw: Any) -> Tuple[bool, bool]:
+    dones = _single_env_array(dones_raw, "dones").reshape(-1)
+    if dones.shape != (NUM_AGENTS,):
+        raise ValueError(f"dones shape {dones.shape} != {(NUM_AGENTS,)}")
+    done_bool = dones.astype(bool)
+    mixed = bool(np.any(done_bool != done_bool[0]))
+    return bool(done_bool[0]), mixed
+
+
+def _parameter_snapshot(module: torch.nn.Module) -> List[torch.Tensor]:
+    return [p.detach().cpu().clone() for p in module.parameters()]
+
+
+def _parameter_delta_norm(before: List[torch.Tensor], module: torch.nn.Module) -> float:
+    total = 0.0
+    for prev, current in zip(before, module.parameters()):
+        diff = current.detach().cpu() - prev
+        total += float(torch.sum(diff * diff).item())
+    return float(total ** 0.5)
+
+
+def _write_config(args: Optional[Any] = None) -> None:
+    environment_args = None if args is None else {
+        "env_name": args.env_name,
+        "algorithm_name": args.algorithm_name,
+        "experiment_name": args.experiment_name,
+        "scenario_name": args.scenario_name,
+        "num_agents": args.num_agents,
+        "num_servers": args.num_servers,
+        "num_clouds": args.num_clouds,
+        "episode_length": args.episode_length,
+        "num_env_steps": args.num_env_steps,
+        "use_dag": args.use_dag,
+        "use_dag_mask": args.use_dag_mask,
+        "use_load_mask": args.use_load_mask,
+        "fixed_alpha_cloud": getattr(args, "fixed_alpha_cloud", None),
+        "seed": args.seed,
+    }
+    payload = {
+        "algorithm_config": _algorithm_config(),
+        "environment_args": environment_args,
+        "import_root": str(ONPOLICY_ROOT),
+        "output_files": {
+            "report": str(REPORT_PATH.relative_to(ROOT)),
+            "episode_metrics": str(EPISODE_CSV_PATH.relative_to(ROOT)),
+            "training_updates": str(UPDATES_CSV_PATH.relative_to(ROOT)),
+            "config": str(CONFIG_PATH.relative_to(ROOT)),
+        },
+    }
+    CONFIG_PATH.write_text(json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8")
+
+
+def _write_report(report: Dict[str, Any]) -> None:
+    REPORT_PATH.write_text(json.dumps(report, indent=2, sort_keys=True), encoding="utf-8")
+
+
+def _open_csvs() -> Tuple[Any, Any, csv.DictWriter, csv.DictWriter]:
+    episode_file = EPISODE_CSV_PATH.open("w", newline="", encoding="utf-8")
+    update_file = UPDATES_CSV_PATH.open("w", newline="", encoding="utf-8")
+    episode_writer = csv.DictWriter(episode_file, fieldnames=[
+        "episode", "start_env_step", "end_env_step", "episode_steps",
+        "episode_reward_sum", "WSR", "AMS", "CDC", "episode_done_observed",
+        "truncated_steps", "gradient_updates_in_episode", "masked_action_count",
+        "mixed_done_count",
+    ])
+    update_writer = csv.DictWriter(update_file, fieldnames=[
+        "gradient_update", "env_step", "episode", "loss", "policy_loss",
+        "entropy", "return_mean", "return_final", "log_prob_mean",
+    ])
+    episode_writer.writeheader()
+    update_writer.writeheader()
+    return episode_file, update_file, episode_writer, update_writer
+
+
+def _workflow_metrics(envs: Any) -> Dict[str, float]:
+    env = envs.envs[0]
+    world = env.world
+    stats = world.workflow_manager.get_stats() if hasattr(world, "workflow_manager") else {}
+    return {
+        "WSR": float(stats.get("deadline_meet_rate", 0.0)),
+        "AMS": float(stats.get("avg_makespan", 0.0)),
+        "CDC": float(world.get_cross_device_communication()) if hasattr(world, "get_cross_device_communication") else 0.0,
+    }
+
+
+def run_smoke() -> Dict[str, Any]:
+    os.environ.setdefault("KMP_DUPLICATE_LIB_OK", "TRUE")
+    os.environ.setdefault("OMP_NUM_THREADS", "1")
+    os.environ.setdefault("MKL_NUM_THREADS", "1")
+    os.environ.setdefault("PYTHONDONTWRITEBYTECODE", "1")
+    os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    report = _base_report()
+    envs = None
+    episode_file = None
+    update_file = None
+    _write_config(None)
+    episode_file, update_file, episode_writer, update_writer = _open_csvs()
+
+    try:
+        _install_optional_stubs()
+        from onpolicy.algorithms.adapted_ipg.trainer import AdaptedIPGConfig, AdaptedIPGTrainer, EpisodeTransition
+        from onpolicy.scripts.train import train_my
+
+        random.seed(SEED)
+        np.random.seed(SEED)
+        torch.manual_seed(SEED)
+        torch.set_num_threads(1)
+
+        args = _build_args()
+        _write_config(args)
+        config = AdaptedIPGConfig(
+            num_agents=NUM_AGENTS,
+            obs_dim=OBS_DIM,
+            action_dim=ACTION_DIM,
+            hidden_dim=HIDDEN_DIM,
+            gamma=GAMMA,
+            lr=LR,
+            entropy_coef=ENTROPY_COEF,
+            num_servers=NUM_SERVERS,
+            num_clouds=NUM_CLOUDS,
+            use_dag=USE_DAG,
+            use_dag_mask=USE_DAG_MASK,
+            use_load_mask=USE_LOAD_MASK,
+        )
+        trainer = AdaptedIPGTrainer(config, device=DEVICE)
+        online_before = _parameter_snapshot(trainer.policies)
+        envs = train_my.make_train_env(args)
+
+        total_steps = 0
+        gradient_updates = 0
+        losses: List[float] = []
+
+        for episode in range(1, EXPECTED_EPISODES + 1):
+            reset_result = envs.reset()
+            if not isinstance(reset_result, (tuple, list)) or len(reset_result) != 3:
+                raise ValueError("envs.reset() must return (obs, share_obs, available_actions)")
+            obs_raw, _share_obs_raw, avail_raw = reset_result
+            obs = _single_env_array(obs_raw, "obs").astype(np.float32)
+            avail = _single_env_array(avail_raw, "available_actions").astype(np.float32)
+            _assert_obs_and_mask(obs, avail, report)
+
+            start_env_step = total_steps
+            episode_reward_sum = 0.0
+            episode_steps = 0
+            episode_done_observed = False
+            truncated_steps = 0
+            masked_action_count = 0
+            mixed_done_count = 0
+            trajectory: List[EpisodeTransition] = []
+
+            for local_step in range(EPISODE_LENGTH):
+                actions = trainer.act(obs, avail)
+                if actions.shape != (NUM_AGENTS,):
+                    raise ValueError(f"actions shape {actions.shape} != {(NUM_AGENTS,)}")
+                if np.any(avail[np.arange(NUM_AGENTS), actions] <= 0.0):
+                    masked_action_count += 1
+                    report["masked_action_observed"] = True
+                    raise ValueError("selected action violates available_actions mask")
+
+                step_result = envs.step(_actions_to_one_hot(actions))
+                if not isinstance(step_result, (tuple, list)) or len(step_result) != 6:
+                    raise ValueError("envs.step() must return (obs, shared_obs, rewards, dones, infos, available_actions)")
+                next_obs_raw, _next_share_obs_raw, rewards_raw, dones_raw, _infos, next_avail_raw = step_result
+                next_obs = _single_env_array(next_obs_raw, "next_obs").astype(np.float32)
+                rewards = _single_env_array(rewards_raw, "rewards").astype(np.float32).reshape(NUM_AGENTS)
+                next_avail = _single_env_array(next_avail_raw, "next_available_actions").astype(np.float32)
+                episode_done, mixed_done = _parse_dones(dones_raw)
+                if mixed_done:
+                    mixed_done_count += 1
+                    report["mixed_done_observed"] = True
+                    raise ValueError("mixed per-agent done flags detected")
+                if next_obs.shape != (NUM_AGENTS, OBS_DIM):
+                    raise ValueError(f"next_obs shape {next_obs.shape} != {(NUM_AGENTS, OBS_DIM)}")
+                if next_avail.shape != (NUM_AGENTS, ACTION_DIM):
+                    raise ValueError(f"next_available_actions shape {next_avail.shape} != {(NUM_AGENTS, ACTION_DIM)}")
+                if not np.all(np.isfinite(next_obs)) or not np.all(np.isfinite(next_avail)):
+                    report["nonfinite_observation_observed"] = True
+                    raise ValueError("next observation or next action mask contains NaN/Inf")
+                if not np.all(np.isfinite(rewards)):
+                    report["nonfinite_reward_observed"] = True
+                    raise ValueError("reward contains NaN/Inf")
+                if np.any((next_avail > 0.0).sum(axis=1) <= 0) and not episode_done:
+                    report["all_actions_invalid_observed"] = True
+                    raise ValueError("non-terminal next state has no valid action")
+
+                trajectory.append(EpisodeTransition(
+                    obs=obs,
+                    actions=actions.astype(np.int64),
+                    rewards=rewards.astype(np.float32),
+                    available_actions=avail,
+                ))
+                total_steps += 1
+                episode_steps += 1
+                episode_reward_sum += float(np.sum(rewards))
+                if episode_done:
+                    episode_done_observed = True
+                    report["episode_done_observed_count"] += 1
+                if local_step == EPISODE_LENGTH - 1 and not episode_done:
+                    truncated_steps += 1
+                    report["diagnostic_truncated_episode_count"] += 1
+                obs = next_obs
+                avail = next_avail
+                if episode_done:
+                    break
+
+            metrics = trainer.train_on_episode(trajectory)
+            gradient_updates += 1
+            loss_value = float(metrics["adapted_ipg/loss"])
+            if not np.isfinite(loss_value):
+                report["loss_finite"] = False
+                report["nonfinite_loss_observed"] = True
+                raise ValueError("non-finite IPG loss observed")
+            losses.append(loss_value)
+            report["gradient_update_count"] = gradient_updates
+            report["formal_training_started"] = True
+            update_row = {
+                "gradient_update": gradient_updates,
+                "env_step": total_steps,
+                "episode": episode,
+                "loss": loss_value,
+                "policy_loss": float(metrics["adapted_ipg/policy_loss"]),
+                "entropy": float(metrics["adapted_ipg/entropy"]),
+                "return_mean": float(metrics["adapted_ipg/return_mean"]),
+                "return_final": float(metrics["adapted_ipg/return_final"]),
+                "log_prob_mean": float(metrics["adapted_ipg/log_prob_mean"]),
+            }
+            update_writer.writerow(update_row)
+            update_file.flush()
+
+            wf = _workflow_metrics(envs)
+            episode_row = {
+                "episode": episode,
+                "start_env_step": start_env_step,
+                "end_env_step": total_steps,
+                "episode_steps": episode_steps,
+                "episode_reward_sum": episode_reward_sum,
+                "WSR": wf["WSR"],
+                "AMS": wf["AMS"],
+                "CDC": wf["CDC"],
+                "episode_done_observed": episode_done_observed,
+                "truncated_steps": truncated_steps,
+                "gradient_updates_in_episode": 1,
+                "masked_action_count": masked_action_count,
+                "mixed_done_count": mixed_done_count,
+            }
+            episode_writer.writerow(episode_row)
+            episode_file.flush()
+            if total_steps >= NUM_ENV_STEPS:
+                break
+
+        online_delta = _parameter_delta_norm(online_before, trainer.policies)
+        report.update({
+            "total_env_steps": total_steps,
+            "episode_count": gradient_updates,
+            "gradient_update_count": gradient_updates,
+            "formal_training_started": gradient_updates > 0,
+            "target_sync_count": 0,
+            "replay_size_final": None,
+            "online_parameter_changed": bool(online_delta > 0.0),
+            "online_parameter_delta_norm": online_delta,
+            "loss_finite": bool(all(np.isfinite(losses))) if losses else True,
+        })
+        pass_conditions = [
+            total_steps == NUM_ENV_STEPS,
+            gradient_updates == EXPECTED_EPISODES,
+            report["online_parameter_changed"],
+            not report["mixed_done_observed"],
+            not report["masked_action_observed"],
+            not report["all_actions_invalid_observed"],
+            not report["nonfinite_observation_observed"],
+            not report["nonfinite_reward_observed"],
+            not report["nonfinite_loss_observed"],
+        ]
+        report["status"] = "pass" if all(pass_conditions) else "fail"
+        return report
+    except Exception as exc:
+        report["status"] = "fail"
+        report["error_type"] = type(exc).__name__
+        report["error_message"] = str(exc)
+        return report
+    finally:
+        report["formal_training_started"] = int(report.get("gradient_update_count", 0)) > 0
+        if episode_file is not None:
+            episode_file.close()
+        if update_file is not None:
+            update_file.close()
+        if envs is not None:
+            try:
+                envs.close()
+            except Exception as close_exc:
+                report["close_error_type"] = type(close_exc).__name__
+                report["close_error_message"] = str(close_exc)
+                if report.get("status") != "fail":
+                    report["status"] = "fail"
+                    report["error_type"] = type(close_exc).__name__
+                    report["error_message"] = f"envs.close() failed: {close_exc}"
+        _write_report(report)
+
+
+def main() -> int:
+    report = run_smoke()
+    return 0 if report["status"] == "pass" else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

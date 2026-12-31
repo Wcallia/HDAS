@@ -1,0 +1,20 @@
+{
+  "jobs": [
+    [
+      "A",
+      1,
+      "C0"
+    ]
+  ],
+  "scenarios": [
+    "C0"
+  ],
+  "input_root": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_bad_ts",
+  "output_root": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_bad_ts\\output2",
+  "a_checkpoint": {
+    "1": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_bad_ts\\models\\checkpoint_slots_8000"
+  },
+  "a_source": {
+    "1": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t163u_negtest\\a_bad_ts"
+  }
+}

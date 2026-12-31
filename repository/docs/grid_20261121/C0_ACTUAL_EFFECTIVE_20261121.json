@@ -1,0 +1,61 @@
+{
+  "schema": "c0_actual_effective_v1",
+  "created": "2026-11-21T17:35:26+08:00",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "provenance": {
+    "frozen_env_config": "data\\revision_runs_20261024\\fairness_protocol\\c0_freeze\\C0_effective_config_frozen.json",
+    "frozen_env_config_sha256": "7f9fb0aa3c20a2e6c989105bf412498e86f193f90db0c4407007215a0fb3b582",
+    "p16_eval_effective_config": "data\\revision_runs_20261024\\p16_balanced_20261117\\eval\\A_s1_C0\\evaluation\\effective_config.json",
+    "p16_eval_effective_config_sha256": "fd396bf211e4a2fad32da15b520ac1411499941460865733e67373f40ebf6677",
+    "p16_train_manifest_A_s1": "data\\revision_runs_20261024\\p16_balanced_20261117\\train\\A_s1\\manifest.json",
+    "p16_train_manifest_A_s1_sha256": "099a776e14f123e6637f07048ef83933016f1c0305e6c20107c9d2a24848ecb9",
+    "p15_train_manifest_seed1": "data\\revision_runs_20261024\\p15_eft_kl_20261113\\runs_p15\\seed1\\manifest.json",
+    "p15_train_manifest_seed1_sha256": "e033cbc26416b5a10b75d98fa21a96d19101e481aaf5bef2955dfdba60b8c2e6"
+  },
+  "code": {
+    "repo": "code/c0_r1_p0_20261103",
+    "commit": "b8b5355016d4ea74d0aaf23d96323c85e370be8c",
+    "branch": "exp/grid-20261121",
+    "dirty": true
+  },
+  "env": {
+    "preset": "settingC",
+    "cloud_freq_GHz": 20.0,
+    "cloud_max_concurrency": 2,
+    "cloud_backhaul_mbps": 50.0,
+    "cloud_latency_s_one_way": 0.03,
+    "deadline_slack": 10.0,
+    "dag_ratio": 10.0,
+    "dag_type": "general",
+    "dag_num_tasks": 8,
+    "num_servers": 4,
+    "num_clouds": 1,
+    "num_agents": 10,
+    "episode_length": 200,
+    "reference_frequency_Hz": 10000000000.0,
+    "fix_edge_queue": true,
+    "assign_before_decision": true,
+    "cdc_count_cloud_transfer": true,
+    "cloud_requires_edge_uplink": true,
+    "fix_cloud_load_obs": true,
+    "failures": "off"
+  },
+  "training_protocol_current": {
+    "num_env_steps": 8000,
+    "train_scenario_mix": true,
+    "train_scenario_balanced": false,
+    "method": "H-DAS P14 (fixed EFT prior + KL) on C0/slack3/ratio20/stress mix"
+  },
+  "evaluation_protocol_current": {
+    "action_selection": "deterministic_argmax",
+    "wsr": "100 * sum(success) / len(admitted); unfinished and failed count as not-success",
+    "ams": "mean makespan over completed workflows",
+    "cdc": "mean placement-based KB over completed workflows",
+    "eval_window": "arrivals stop after slot 200; drain until all admitted deadlines expire (cap 2000)"
+  },
+  "notes": [
+    "C0 env values are unchanged from the frozen fairness protocol and the p16 C0 evaluation.",
+    "num_servers/num_clouds are recorded from the p16 A_s1 training manifest (num_servers=4, num_clouds=1); the p16 effective_config export omits them.",
+    "Cloud max concurrency is effectively 2 (CLI passes 4 then 2; the later value wins)."
+  ]
+}

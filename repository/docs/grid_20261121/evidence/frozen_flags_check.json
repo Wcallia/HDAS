@@ -1,0 +1,30 @@
+{
+  "pass_": true,
+  "checks": {
+    "steps_32000": true,
+    "max_servers_8": true,
+    "grid_mix_on": true,
+    "legacy_mix_off": true,
+    "obs_17": true,
+    "action_10": true,
+    "c0_slack_ratio": true,
+    "cell_legal": true
+  },
+  "observed": {
+    "num_env_steps": 32000,
+    "seed": 1,
+    "num_servers_cli": 8,
+    "max_servers": 8,
+    "train_grid_mix": true,
+    "train_grid_balanced": true,
+    "train_scenario_mix": false,
+    "eft_fixed_prior": true,
+    "eft_kl_beta": 0.020537156734731235,
+    "deadline_slack": 10.0,
+    "dag_ratio": 10.0,
+    "obs_dim": 17,
+    "action_dim": 10,
+    "initial_cell": "n20_M8",
+    "initial_servers": 8
+  }
+}

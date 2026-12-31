@@ -1,0 +1,11 @@
+{
+  "schema": "hdas_core_package_v3_ablation_merge",
+  "utc": 1795763006.9899657,
+  "reason": "Merge verified ablation_20261127 component study into 20261127 core package while keeping 20261126 archive read-only",
+  "source_archive": "E:\\project\\504.74\\outputs\\hdas_core_experiments_20261126\\HDAS_CORE_EXPERIMENTS_6_SCENES_20261126.zip",
+  "source_archive_sha256": "e44fadddd8ec2be73f2d5ac21e79e2e1e75f10746a53d1897409da6431b8f35a",
+  "retained_original_members": 117755,
+  "added_ablation_members": 25855,
+  "original_archive_preserved": true,
+  "historical_results_unchanged": true
+}

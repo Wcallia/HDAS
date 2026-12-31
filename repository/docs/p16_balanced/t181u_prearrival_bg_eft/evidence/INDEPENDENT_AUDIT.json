@@ -1,0 +1,515 @@
+{
+  "n": 40,
+  "seeds": [
+    27001,
+    27040
+  ],
+  "hash_audit": {
+    "n_issues": 0,
+    "issues": [],
+    "freeze_sha_in_trace_stamp": "ef02645cc2e1179ff4f017ac4a5c2cb87f0526de",
+    "official_A_ckpt_matches_freeze_and_dest": true
+  },
+  "job_audits": {
+    "A_s1_slack3": {
+      "issues": {
+        "proposed_A_ne_official_action": 132
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "A_s2_slack3": {
+      "issues": {
+        "proposed_A_ne_official_action": 116
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "A_s3_slack3": {
+      "issues": {
+        "proposed_A_ne_official_action": 130
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "A_s4_slack3": {
+      "issues": {
+        "proposed_A_ne_official_action": 110
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "heft_slack3": {
+      "issues": {
+        "proposed_A_ne_official_action": 140
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "I_s1_slack3": {
+      "issues": {
+        "proposed_A_ne_official_action": 118
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 130,
+      "changed_slots": 71,
+      "episodes_with_change": 33,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "I_s2_slack3": {
+      "issues": {
+        "proposed_A_ne_official_action": 111
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 113,
+      "changed_slots": 70,
+      "episodes_with_change": 33,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "I_s3_slack3": {
+      "issues": {
+        "proposed_A_ne_official_action": 131
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 162,
+      "changed_slots": 96,
+      "episodes_with_change": 36,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "I_s4_slack3": {
+      "issues": {
+        "proposed_A_ne_official_action": 126
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 153,
+      "changed_slots": 77,
+      "episodes_with_change": 36,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "A_s1_stress": {
+      "issues": {
+        "proposed_A_ne_official_action": 213
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "A_s2_stress": {
+      "issues": {
+        "proposed_A_ne_official_action": 197
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "A_s3_stress": {
+      "issues": {
+        "proposed_A_ne_official_action": 176
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "A_s4_stress": {
+      "issues": {
+        "proposed_A_ne_official_action": 187
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "heft_stress": {
+      "issues": {
+        "proposed_A_ne_official_action": 190
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 0,
+      "changed_slots": 0,
+      "episodes_with_change": 0,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "I_s1_stress": {
+      "issues": {
+        "proposed_A_ne_official_action": 214
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 89,
+      "changed_slots": 38,
+      "episodes_with_change": 32,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "I_s2_stress": {
+      "issues": {
+        "proposed_A_ne_official_action": 183
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 75,
+      "changed_slots": 36,
+      "episodes_with_change": 31,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "I_s3_stress": {
+      "issues": {
+        "proposed_A_ne_official_action": 184
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 99,
+      "changed_slots": 40,
+      "episodes_with_change": 34,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    },
+    "I_s4_stress": {
+      "issues": {
+        "proposed_A_ne_official_action": 205
+      },
+      "details_head": [],
+      "leftovers": [
+        {
+          "file": "episode_unknown.json",
+          "n_action_records": 0,
+          "n_submit_records": 10,
+          "n_changed_placements": 0,
+          "submit_events": {
+            "bind": 10
+          },
+          "owners": [
+            "env0:ep1"
+          ]
+        }
+      ],
+      "changed_placements": 104,
+      "changed_slots": 38,
+      "episodes_with_change": 34,
+      "episodes_with_snapshot": 40,
+      "n_episodes": 40
+    }
+  },
+  "wsr": {},
+  "admission": {},
+  "limitations": [
+    "Each official evaluate dest also flushed one leftover episode_unknown.json from runner.envs.close(): test_seed=None, 0 placements, 10 slot-0 background binds on env0:ep1. These are not official test episodes and were excluded from metrics.",
+    "Hooks do not themselves step the actor/RNN; proposed_A is checked against official actions jsonl written by evaluate before env.step. Post-arrival action identity between original A and I is not required, because pre-arrival placement can change later state."
+  ],
+  "wsr_recompute_mismatches": [],
+  "wsr_recompute_ok": true,
+  "paired_independent": {
+    "slack3": {
+      "admission_mismatch_blocks_across_A_I_EFT": 0,
+      "mean_dI_4ckpt_equal": 0.0032731795369663015,
+      "mean_dAE_4ckpt_equal": -0.028238371106018165,
+      "mean_dI_fraction": "98717/30159360",
+      "mean_dAE_fraction": "-266141/9424800",
+      "per_ckpt_mean_dI": {
+        "A_s1": 0.022817460317460316,
+        "A_s2": -0.030063051735845853,
+        "A_s3": -0.001471384008148714,
+        "A_s4": 0.021809693574399457
+      },
+      "per_ckpt_mean_dAE": {
+        "A_s1": -0.027888906436700556,
+        "A_s2": -0.025604256854256855,
+        "A_s3": -0.022145389332889332,
+        "A_s4": -0.037314931800225916
+      },
+      "n_blocks": 40
+    },
+    "stress": {
+      "admission_mismatch_blocks_across_A_I_EFT": 0,
+      "mean_dI_4ckpt_equal": 0.007633827529720576,
+      "mean_dAE_4ckpt_equal": -0.012575428013908705,
+      "mean_dI_fraction": "4990840147/653779526400",
+      "mean_dAE_fraction": "-1577874647/125472838400",
+      "per_ckpt_mean_dI": {
+        "A_s1": 0.0034070210031813208,
+        "A_s2": 0.004074548275889943,
+        "A_s3": 0.016039499752679928,
+        "A_s4": 0.007014241087131112
+      },
+      "per_ckpt_mean_dAE": {
+        "A_s1": -0.003954946020163412,
+        "A_s2": -0.007449390957250997,
+        "A_s3": -0.01971150724290215,
+        "A_s4": -0.019185867835318265
+      },
+      "n_blocks": 40
+    }
+  }
+}

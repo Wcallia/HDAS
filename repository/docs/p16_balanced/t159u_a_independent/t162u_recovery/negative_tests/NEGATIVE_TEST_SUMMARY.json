@@ -1,0 +1,31 @@
+{
+  "pass": true,
+  "results": [
+    {
+      "case": "missing_required_valuenorm",
+      "exit_code": 1,
+      "started": 0,
+      "pass": true,
+      "errors": [
+        "missing required file: E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\missing\\models\\checkpoint_slots_8000\\vnrom_agent0.pt"
+      ]
+    },
+    {
+      "case": "hash_mismatch_actor",
+      "exit_code": 1,
+      "started": 0,
+      "pass": true,
+      "errors": [
+        "hash mismatch: E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest\\badhash\\models\\checkpoint_slots_8000\\actor_agent0.pt expected=eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe actual=1ff2b14deb66b8e3a24a65888963a61f5c934dbb69dd1057bc63d46f6e6b1aa7"
+      ],
+      "actual_sha256": "1ff2b14deb66b8e3a24a65888963a61f5c934dbb69dd1057bc63d46f6e6b1aa7",
+      "expected_sha256": "eade1b4d4b916257b16f8b2617c1753b9c80f7ca166c18ae5a282d4c762617fe"
+    }
+  ],
+  "work": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_t162u_negtest",
+  "official_unchanged": true,
+  "eval_subprocesses_started_each": [
+    0,
+    0
+  ]
+}

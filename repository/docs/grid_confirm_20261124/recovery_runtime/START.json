@@ -1,0 +1,18 @@
+{
+  "pid": 162784,
+  "utc": 1795507673.4447737,
+  "prior_eval_seconds": 1642.0,
+  "development_seconds": 90.21799999987707,
+  "input_generation_seconds": 2.4380000000819564,
+  "budget_prior_charge": 1734.655999999959,
+  "prior_completed": [
+    "hdas_s1_n8_M4",
+    "hdas_s1_n20_M4",
+    "hdas_s1_n20_M8"
+  ],
+  "remaining_jobs": 53,
+  "git": "bea619f848f1000a52e4de177e5dc48b8ad1fac4",
+  "waiting_not_execution_seconds": 972.405122756958,
+  "streaming_hash_equivalence": true,
+  "deadline_utc": 1795549138.7887738
+}

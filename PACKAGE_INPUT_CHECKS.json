@@ -1,0 +1,48 @@
+{
+  "grid_confirmation": {
+    "complete": true,
+    "verdict": "PASS",
+    "jobs": 56,
+    "episodes": 11200,
+    "final_commit": "275317885e33844f98e297028a647774853a72f5",
+    "report_sha256": "7d7cb8e0d09ecf5dfcab1fd91aaf671b87bde416e9dedc213ddd8df34507d13b"
+  },
+  "original_confirmation": {
+    "complete": true,
+    "original_full_four_scene_verdict": "FAIL",
+    "official_jobs": 32,
+    "episodes": 6400,
+    "core_selected_scenes": [
+      "ratio20",
+      "stress"
+    ],
+    "core_jobs": 16,
+    "core_episodes": 3200,
+    "result_commit": "a1c5891a909967f95ed521406b6469ef8d530906"
+  },
+  "ablation_confirmation": {
+    "complete": true,
+    "cells": [
+      "n20_M4",
+      "n20_M8"
+    ],
+    "arms": [
+      "full",
+      "no_gnn",
+      "no_temporal",
+      "no_grc"
+    ],
+    "seeds": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "episodes_per_job": 100,
+    "total_eval_jobs": 32,
+    "total_eval_episodes": 3200,
+    "recompute_mismatches": 0,
+    "report_sha256": "3b7c81969599591c3222be9df1318b64c39213b4798ced3b5d640cc111318001",
+    "results_json_sha256": "8283b00574561bea687779248c9e66e263e8c819e06916c1de2851e3a51c52bf"
+  }
+}

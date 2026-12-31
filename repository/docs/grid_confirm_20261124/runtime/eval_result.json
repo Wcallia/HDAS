@@ -1,0 +1,19 @@
+{
+  "complete": false,
+  "completed": [
+    "hdas_s1_n8_M4",
+    "hdas_s1_n20_M8",
+    "hdas_s1_n20_M4"
+  ],
+  "failed": [
+    {
+      "job": "hdas_s1_n8_M8",
+      "pid": 162664,
+      "exit": 1,
+      "seconds": 5.016000000294298,
+      "ok": false
+    }
+  ],
+  "seconds": 1642.0,
+  "git": "c752e6f619b13a48e7cfcc79d4f36223e2837729"
+}

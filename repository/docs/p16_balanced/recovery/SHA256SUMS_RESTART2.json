@@ -1,0 +1,75 @@
+{
+  "archive": "p16_restart2_evidence.zip",
+  "sha256": "2fe34f1296716fe35f2a26693c0deea0a648f7d5a08cb8d230fafa60d600fe39",
+  "source_dir": "actual_restart2",
+  "status": {
+    "status": "budget_stop",
+    "phase": "train",
+    "pid": 128012,
+    "supervisor_pid": 44656,
+    "started": "2026-11-18T08:09:50.894984+00:00",
+    "git_commit": "6a385fe3b13038f09ce56efe8adda770d8b66085",
+    "original_charge_seconds": 1320.9,
+    "phase_deadline_monotonic": 1914207.3953215,
+    "jobs": [
+      {
+        "name": "preflight",
+        "pid": 52324,
+        "exit_code": 0,
+        "seconds": 5.8359224000014365,
+        "finished": "2026-11-18T08:09:56.731667+00:00"
+      },
+      {
+        "name": "train_B_s1_restart2",
+        "pid": 135040,
+        "exit_code": 0,
+        "seconds": 902.5711219999939,
+        "finished": "2026-11-18T08:24:59.322216+00:00"
+      },
+      {
+        "name": "train_A_s2",
+        "pid": 20344,
+        "exit_code": 0,
+        "seconds": 896.747077499982,
+        "finished": "2026-11-18T08:39:56.072713+00:00"
+      },
+      {
+        "name": "train_B_s2",
+        "pid": 3292,
+        "exit_code": 0,
+        "seconds": 940.3550324998796,
+        "finished": "2026-11-18T08:55:36.436073+00:00"
+      },
+      {
+        "name": "train_A_s3",
+        "pid": 61756,
+        "exit_code": 0,
+        "seconds": 821.0699890998658,
+        "finished": "2026-11-18T09:09:17.514321+00:00"
+      },
+      {
+        "name": "train_B_s3",
+        "pid": 134948,
+        "exit_code": 1,
+        "seconds": 1000.3146435001399,
+        "interrupted": true,
+        "finished": "2026-11-18T09:25:57.838216+00:00"
+      }
+    ],
+    "active": {},
+    "reused": [
+      "A_s1"
+    ],
+    "training_limit": 8400,
+    "evaluation_limit": 14400.0,
+    "heartbeat_utc": "2026-11-18T09:25:57.844215+00:00",
+    "heartbeat_monotonic": 1911695.3250831,
+    "recovery_elapsed_seconds": 4567.029761600075,
+    "training_charged_seconds": 5887.929761600075,
+    "phase_deadline_utc": "2026-11-18T10:07:49.914453+00:00",
+    "reason": "TimeoutError('job hard limit train_B_s3')",
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\recovery\\driver.py\", line 108, in main\n    one(f'train_{arm}_s{seed}' + ('_restart2' if (arm, seed) == ('B', 1) else ''), ['train', arm, str(seed)], SEED_CAP)\n  File \"E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\recovery\\driver.py\", line 93, in one\n    reap()\n  File \"E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103\\docs\\p16_balanced\\recovery\\driver.py\", line 77, in reap\n    raise TimeoutError('job hard limit ' + name)\nTimeoutError: job hard limit train_B_s3\n",
+    "finished": "2026-11-18T09:25:57.844215+00:00",
+    "teardown_elapsed_seconds": 1.559988595545292e-05
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "enable_skip_visual_render": true,
+  "written_asia_shanghai": "2026-11-20 18:28:25",
+  "visualize_py_sha256_before": "e923782a8c11568979497c2e4c37a5fddcd00d5283f9341e0c8d22f8d7bfb8d0",
+  "visualize_py_sha256_after": "48a00ff6a6512fe9c92f4f590aef6b62db1a202b433994bc528f0982de39a80c",
+  "test": {
+    "kind": "non-blind official evaluate, 2 episodes",
+    "traces": "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\data\\revision_runs_20261024\\p16_a_independent_25001_20261119_t163u_eval1\\traces\\C0\\settingC_25001-25020",
+    "seeds": [
+      25001,
+      25002
+    ],
+    "checkpoint": "official A_s1 8k",
+    "device": "cuda",
+    "not_used": "26001-26200 t164u evaluation traces; no training; no new trace generation",
+    "baseline_vs_closeonly": "IDENTICAL summary/workflows/actions/assignments/decisions/exo hashes and episode metrics",
+    "baseline_vs_skip": "IDENTICAL summary/workflows/actions/assignments/decisions/exo hashes and episode metrics",
+    "baseline_seconds": 36.181967973709106,
+    "closeonly_seconds": 29.433152437210083,
+    "skip_seconds": 26.656648635864258
+  },
+  "limitations": "Proof is for two C0 episodes on the official A_s1 checkpoint versus an unpatched baseline, not a bitwise guarantee for all 28 jobs, all scenes, 200-episode process lifetime, or CUDA micro-nondeterminism beyond this comparison. It does show that skip-render and finally plt.close('all') did not change actions, exogenous trails, workflow records, or official episode metrics on this official evaluate path.",
+  "recovery_wrapper_will_set": "HDAS_T178U_SKIP_VISUAL_RENDER=1",
+  "ratio20_unknown_exit": "A_s2_ratio20 first attempt exit=4294967295 remains unexplained; not used as a reason to change device/N/workers."
+}

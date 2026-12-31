@@ -1,0 +1,24 @@
+---
+pid: 130740
+cwd: "E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103"
+command: "# Start frozen eval driver. Do not wait for completion. Record start time in Asia/Shanghai.\n$repo='E:\\project\\504.74\\HDAS_20261021\\HDAS_20261021\\code\\c0_r1_p0_20261103'\n$py='D:\\python\\python.exe'\n$out='D:\\hdas_t164u\\p16_a_independent_26001_20261120'\nSet-Location $repo\n$existing = Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -and ($_.CommandLine -match 't164u_a_n200\\\\run_t164u.py eval|t164u_a_n200\\\\run_eval_32.py') }\nif ($existing) { $existing | Format-List; throw 'refusing second driver' }\n$start = Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz'\nWrite-Host \"EVAL_START_LOCAL $start\"\n# also write a launch stamp (does not overwrite traces)\n$stamp = @{ started_asia_shanghai = $start; entry = 'docs/p16_balanced/t164u_a_n200/run_t164u.py eval'; cwd = $repo; note = 't168u authorized start; frozen 32x200; raw output stays on D:' } | ConvertTo-Json\n# Use python for utf8 json to avoid PS issues\n& $py -c \"import json; from datetime import datetime,timezone,timedelta; from pathlib import Path; p=Path(r'$out')/'t168u_eval_launch.json'; p.write_text(json.dumps({'started_asia_shanghai': datetime.now(timezone(timedelta(hours=8))).strftime('%Y-%m-%d %H:%M:%S'), 'entry':'docs/p16_balanced/t164u_a_n200/run_t164u.py eval','cwd':r'$repo','authorized':'t168u'}, indent=2)+chr(10), encoding='utf-8'); print('WROTE', p)\"\n& $py -B -u 'docs/p16_balanced/t164u_a_n200/run_t164u.py' eval\nWrite-Host \"EVAL_WRAPPER_EXIT $LASTEXITCODE\"\n"
+status: failed   
+started_at: 2026-11-20T06:17:20.693Z
+running_for_ms: 9112169  
+---
+EVAL_START_LOCAL 2026-11-20 14:17:22 +08:00
+WROTE D:\hdas_t164u\p16_a_independent_26001_20261120\t168u_eval_launch.json
+RUN D:\python\python.exe -B -u E:\project\504.74\HDAS_20261021\HDAS_20261021\code\c0_r1_p0_20261103\docs\p16_balanced\t164u_a_n200\run_eval_32.py run --report D:\hdas_t164u\p16_a_independent_26001_20261120\preflight.json
+PREFLIGHT PASS errors 0
+DONE A_s1_slack3 4479.857745409012
+DONE A_s1_stress 6117.69979262352
+DONE A_s1_C0 6268.847292661667
+STOP after failure: EVAL FAIL A_s2_ratio20 exit=4294967295
+EVAL FAIL A_s2_ratio20 exit=4294967295
+EVAL_WRAPPER_EXIT 1
+
+---
+exit_code: 1
+elapsed_ms: 9112169
+ended_at: 2026-11-20T08:49:12.861Z
+---
