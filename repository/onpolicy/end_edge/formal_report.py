@@ -10,7 +10,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 from matplotlib import pyplot as plt
-from matplotlib.ticker import PercentFormatter
+from matplotlib.ticker import MaxNLocator, PercentFormatter
 import numpy as np
 
 
@@ -161,8 +161,9 @@ def _effect_plot(labels, intervals, path, xlabel):
     ax.set_yticks(positions, labels)
     ax.invert_yaxis()
     ax.set_xlabel(xlabel)
+    ax.xaxis.set_major_locator(MaxNLocator(nbins=6, prune="both"))
     ax.grid(axis="x", alpha=0.15)
-    fig.savefig(path, dpi=220)
+    fig.savefig(path, dpi=220, bbox_inches="tight", pad_inches=0.06)
     plt.close(fig)
 
 
