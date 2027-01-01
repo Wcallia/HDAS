@@ -16,7 +16,7 @@ python -m pip install matplotlib
 python onpolicy/end_edge/plot_results.py /path/to/new_smoke_run
 ```
 
-冒烟轨迹验证训练、执行、筛查和出表流程。正式评估使用 [正式配置模板](formal_template.json)，其中的空值需按研究方案填写并冻结。复制配置到工作树以外，填写已核定参数后传给同一个实验入口。记录版本的入口从 Git 读取提交号并检查源码目录。用 `mode=development` 做开发预试验，`mode=test` 使用独立随机种子命名空间。团队项目的实验输出应留在 Stella 的运行目录。
+冒烟轨迹验证训练、执行、筛查和出表流程。本轮的独立开发标定、正式分析口径及已冻结配置见 [正式实验配置](formal/CALIBRATION.md)。新一轮研究可从 [正式配置模板](formal_template.json) 起步。复制配置到工作树以外，填写已核定参数后传给同一个实验入口。记录版本的入口从 Git 读取提交号并检查源码目录。用 `mode=development` 做开发预试验，`mode=test` 使用独立随机种子命名空间。团队项目的实验输出应留在 Stella 的运行目录。
 
 ## 端边环境
 
