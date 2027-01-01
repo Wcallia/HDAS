@@ -5,7 +5,8 @@
   "trajectories_per_regime": 20,
   "offline_updates": null,
   "offline_events": null,
-  "bootstrap_draws": 2000,
+  "bootstrap_draws": 5000,
+  "estimator_alpha": null,
   "scenario": {
     "requests": null,
     "deadline_multiple": null,

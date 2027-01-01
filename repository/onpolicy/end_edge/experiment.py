@@ -5,6 +5,7 @@ from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict, replace
 from datetime import datetime, timezone
 from itertools import product
+from multiprocessing import get_context
 import json
 from pathlib import Path
 import platform
@@ -88,6 +89,8 @@ def _validate_config(config):
     torch.set_num_threads(1)
     Objective(**config["objective"])
     Control(**config["control"])
+    if not 0 < config.get("estimator_alpha", 0.2) <= 1:
+        raise ValueError("estimator_alpha must be between zero and one")
     Learning(**config["offline_learning"])
     Learning(**config["online_learning"])
     for setting in ("offline_updates", "offline_events", "bootstrap_draws"):
@@ -188,13 +191,15 @@ def _world(job):
         archive = Archive(path / _slug(variant))
         write_json(archive.directory / "settings.json", {
             "method": method, "variant": variant, "objective": asdict(objective),
+            "estimator_alpha": config.get("estimator_alpha", 0.2) if method in METHODS[2:] else None,
             "online_control": asdict(run_control) if method == "Online H-DAS" else None,
             "online_learning": asdict(run_learning) if method == "Online H-DAS" else None,
             "initial_sha256": parameter_hash(model) if model is not None else None,
         })
         try:
             run = run_trajectory(trace, method, model, objective, archive=archive,
-                                 control=run_control, learning=run_learning)
+                                 control=run_control, learning=run_learning,
+                                 estimator_alpha=config.get("estimator_alpha", 0.2))
             archive.complete(run)
         finally:
             archive.close()
@@ -242,7 +247,7 @@ def run_experiment(config, output, workers):
                 worlds.append(_world(job))
                 print(f"Paired worlds {len(worlds)}/{len(jobs)}", flush=True)
         else:
-            with ProcessPoolExecutor(max_workers=workers) as pool:
+            with ProcessPoolExecutor(max_workers=workers, mp_context=get_context("spawn")) as pool:
                 for world in pool.map(_world, jobs):
                     worlds.append(world)
                     print(f"Paired worlds {len(worlds)}/{len(jobs)}", flush=True)

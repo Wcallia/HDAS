@@ -54,7 +54,7 @@ class GraphCache:
         return self.nodes, self.graphs
 
 
-def _probe(candidate, active, trace, objective, config, attempt, archive):
+def _probe(candidate, active, trace, objective, config, attempt, archive, estimator_alpha):
     differences, divergences, times = [], [], []
     violations = 0
     probe_counts = []
@@ -67,7 +67,7 @@ def _probe(candidate, active, trace, objective, config, attempt, archive):
             target = archive.probe(attempt, probe, label, test) if archive else None
             try:
                 run = run_trajectory(test, "State Update", policy, objective,
-                                     archive=target, compare=(candidate, active))
+                                     archive=target, compare=(candidate, active), estimator_alpha=estimator_alpha)
                 if target:
                     target.complete(run)
             finally:
@@ -92,7 +92,7 @@ def _probe(candidate, active, trace, objective, config, attempt, archive):
 
 def run_trajectory(trace, method, policy, objective, *, control=None, learning=None,
                    archive=None, collect=False, max_events=None, behavior_version=0,
-                   compare=None):
+                   compare=None, estimator_alpha=0.2):
     if method not in METHODS:
         raise ValueError(f"Unknown method: {method}")
     fixed = method == "Fixed EFT"
@@ -100,7 +100,7 @@ def run_trajectory(trace, method, policy, objective, *, control=None, learning=N
     if (not fixed and policy is None) or (online and (control is None or learning is None)):
         raise ValueError("Required policy or online configuration missing")
     state_updates = method in ("State Update", "Online H-DAS")
-    env = ServiceEnvironment(trace, update_estimates=state_updates)
+    env = ServiceEnvironment(trace, update_estimates=state_updates, estimate_alpha=estimator_alpha)
     rng = np.random.default_rng(np.random.SeedSequence((*trace.seed, 91)))
     graphs = GraphInputs.from_trace(trace) if not fixed else None
     cache = GraphCache(policy, graphs) if not fixed else None
@@ -159,17 +159,19 @@ def run_trajectory(trace, method, policy, objective, *, control=None, learning=N
                 decision_ms = (perf_counter() - begin) * 1000 + snapshot.build_ms
             pair = snapshot.pairs[action]
             prior = -current.eft_scale * snapshot.eft_seconds if current is not None else -snapshot.eft_seconds
-            if compare is not None:
+            if compare is not None and decision is not None:
+                # The candidate and active policy share the frozen encoders.
+                # Score both on the same already encoded state without a
+                # second feature pass. The probe still executes its own action.
                 candidate, active = compare
-                selected_model = current
-                if selected_model is candidate:
-                    candidate_decision = decision
-                    active_decision = evaluate_at(active, snapshot, hidden)
-                else:
-                    candidate_decision = evaluate_at(candidate, snapshot, hidden)
-                    active_decision = decision
-                if candidate_decision is not None and active_decision is not None:
-                    divergences.append(float(version_kl(candidate_decision.logits, active_decision.logits)))
+                other = active if current is candidate else candidate
+                eft = torch.from_numpy(snapshot.eft_seconds)
+                with torch.no_grad():
+                    logits, _ = other.score(decision.encoded, eft, torch.ones_like(eft, dtype=torch.bool))
+                    if current is candidate:
+                        divergences.append(float(version_kl(decision.logits, logits)))
+                    else:
+                        divergences.append(float(version_kl(logits, decision.logits)))
             try:
                 env.dispatch(pair, version if kind == "learned" else -1)
             except HardConstraintError:
@@ -214,7 +216,8 @@ def run_trajectory(trace, method, policy, objective, *, control=None, learning=N
                     details["batch_behavior_version"] = training.samples[0].behavior_version
                     if control.screen:
                         started = perf_counter()
-                        details.update(_probe(candidate, active, trace, objective, control, attempt, archive))
+                        details.update(_probe(candidate, active, trace, objective, control, attempt, archive,
+                                              estimator_alpha))
                         details["screen_ms"] = (perf_counter() - started) * 1000
                     return details
 

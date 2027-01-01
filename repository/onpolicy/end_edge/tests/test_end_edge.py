@@ -10,6 +10,7 @@ import torch
 
 from onpolicy.end_edge.archive import Archive, write_trace
 from onpolicy.end_edge.audit_actor import inventory
+from onpolicy.end_edge.calibrate import _quality, _reward
 from onpolicy.end_edge.environment import HardConstraintError, Objective, ServiceEnvironment
 from onpolicy.end_edge.experiment import _case_design, _validate_config
 from onpolicy.end_edge.learning import Learning, Rollout, optimize
@@ -233,6 +234,21 @@ def test_formal_design_covers_required_axes_and_explicit_parameter_values():
     template["trajectories_per_regime"] = 19
     with pytest.raises(ValueError, match="20 independent trajectories"):
         _case_design(template)
+
+
+def test_calibration_coefficients_are_positive_and_quality_is_persistent():
+    rows = [
+        {"residence": [1.0, 2.0], "transfer": [0.5, 1.0], "miss_residence": [2.0],
+         "on_time_rate": 0.5, "outcomes": [True, False] * 72},
+        {"residence": [1.0, 2.0], "transfer": [0.5, 1.0], "miss_residence": [2.0],
+         "on_time_rate": 0.0, "outcomes": [False] * 144},
+    ]
+    objective, scale = _reward(rows)
+    assert objective["residence"] == pytest.approx(0.05 / scale["median_normalized_residence"], abs=1e-6)
+    assert objective["transfer"] == pytest.approx(0.02 / scale["median_normalized_transfer"], abs=1e-6)
+    window, floor, strikes, diagnostic = _quality(rows)
+    assert window == 24 and floor >= 1 / 24 and strikes == 4
+    assert diagnostic["alert_fraction"][strikes] == 0.5
 
 
 def test_bootstrap_resamples_paired_trajectory_differences():
