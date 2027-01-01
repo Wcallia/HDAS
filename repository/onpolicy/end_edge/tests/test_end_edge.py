@@ -1,4 +1,5 @@
 from copy import deepcopy
+from pathlib import Path
 from dataclasses import replace
 import gzip
 import json
@@ -10,6 +11,7 @@ import torch
 from onpolicy.end_edge.archive import Archive, write_trace
 from onpolicy.end_edge.audit_actor import inventory
 from onpolicy.end_edge.environment import HardConstraintError, Objective, ServiceEnvironment
+from onpolicy.end_edge.experiment import _case_design, _validate_config
 from onpolicy.end_edge.learning import Learning, Rollout, optimize
 from onpolicy.end_edge.policy import ONLINE_PREFIXES, Policy, knowledge_kl, parameter_hash, version_kl
 from onpolicy.end_edge.runner import run_trajectory
@@ -197,6 +199,40 @@ def test_runtime_updates_log_independent_interactions(tmp_path):
     assert all(event["action"] == event["legal_pairs"][event["action_index"]] for event in events)
     assert len(set(event["behavior_version"] for event in events)) > 1
     assert len({result.request for result in run.results}) == len(trace.requests)
+
+
+def test_service_quality_alert_without_previous_version_preserves_ablation():
+    model = Policy(use_prior=False)
+    manager = Versions(model, CONTROL, lambda *args: None)
+    try:
+        assert not manager.rollback(10, 1.0, "service_quality")
+        assert not manager.safe_only
+        assert manager.log[-1]["action"] == "rollback_unavailable"
+        assert manager.rollback(11, 1.1, "decision_budget")
+        assert manager.safe_only
+    finally:
+        manager.close(11, 1.1)
+
+
+def test_formal_design_covers_required_axes_and_explicit_parameter_values():
+    directory = Path(__file__).resolve().parents[1]
+    template = json.loads((directory / "formal_template.json").read_text(encoding="utf-8"))
+    with pytest.raises(ValueError, match="scenario.deadline_multiple"):
+        _validate_config(template)
+    smoke = json.loads((directory / "smoke.json").read_text(encoding="utf-8"))
+    template["scenario"] = smoke["scenario"]
+    cases = _case_design(template)
+    assert len(cases) == 100
+    assert {scenario.nodes for _, scenario in cases} == {4, 8}
+    assert {scenario.tasks for _, scenario in cases} == {8, 14, 20}
+    assert {scenario.load for _, scenario in cases} == {0.6, 0.9, 1.2}
+    for regime in ("stable", "load_step", "capacity_drop", "link_shift", "joint"):
+        regimes = [scenario for _, scenario in cases if scenario.regime == regime]
+        assert len(regimes) == 20
+        assert {scenario.structure for scenario in regimes} == {"pipeline", "fork_join", "general"}
+    template["trajectories_per_regime"] = 19
+    with pytest.raises(ValueError, match="20 independent trajectories"):
+        _case_design(template)
 
 
 def test_bootstrap_resamples_paired_trajectory_differences():

@@ -69,7 +69,19 @@ def _case_design(config):
     return designs
 
 
-def _verify_publication(config):
+def _unset_fields(mapping, parent=""):
+    for key, value in mapping.items():
+        name = f"{parent}.{key}" if parent else key
+        if isinstance(value, dict):
+            yield from _unset_fields(value, name)
+        elif value is None:
+            yield name
+
+
+def _validate_config(config):
+    unset = list(_unset_fields(config))
+    if unset:
+        raise ValueError(f"Set the run configuration values for {', '.join(unset)}")
     mode = config["mode"]
     if mode not in ("smoke", "development", "test"):
         raise ValueError("Expected smoke, development or test mode")
@@ -196,7 +208,7 @@ def _world(job):
 
 
 def run_experiment(config, output, workers):
-    _verify_publication(config)
+    _validate_config(config)
     commit = _git_commit()
     design = _case_design(config)
     output.mkdir(parents=True)

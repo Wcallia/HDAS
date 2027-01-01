@@ -90,7 +90,9 @@ def summarize(worlds, comparisons, *, seed, draws):
         pairs = []
         for variant, reference in comparisons:
             for window in WINDOWS:
-                for metric in ("on_time_rate", "delivery_p95_s", "residence_mean_s", "failure_rate"):
+                for metric in means[reference][window]:
+                    if metric == "requests":
+                        continue
                     paired = [(world["regime"], world["methods"][variant][window][metric],
                                world["methods"][reference][window][metric]) for world in subset]
                     pairs.append({"variant": variant, "reference": reference, "window": window,

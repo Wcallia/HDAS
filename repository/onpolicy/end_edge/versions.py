@@ -147,6 +147,9 @@ class Versions:
 
     def rollback(self, event, time, reason):
         if len(self.stack) <= 1:
+            if reason == "service_quality":
+                self._record(event, time, "rollback_unavailable", reason=reason)
+                return False
             if not self.safe_only:
                 self.safe_only = True
                 self._new_behavior()

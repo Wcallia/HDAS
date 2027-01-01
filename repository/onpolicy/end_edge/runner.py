@@ -144,6 +144,9 @@ def run_trajectory(trace, method, policy, objective, *, control=None, learning=N
                         buffer.clear()
                     decision = None
                     kind = "fixed_eft_safety"
+            if decision is None:
+                action = int(snapshot.eft_seconds.argmin())
+                log_probability = 0.0
             decision_ms = (perf_counter() - begin) * 1000 + snapshot.build_ms
             if online and decision is not None and decision_ms > control.decision_ms:
                 breaches += 1
@@ -151,9 +154,9 @@ def run_trajectory(trace, method, policy, objective, *, control=None, learning=N
                 buffer.clear()
                 decision = None
                 kind = "fixed_eft_safety"
-            if decision is None:
                 action = int(snapshot.eft_seconds.argmin())
                 log_probability = 0.0
+                decision_ms = (perf_counter() - begin) * 1000 + snapshot.build_ms
             pair = snapshot.pairs[action]
             prior = -current.eft_scale * snapshot.eft_seconds if current is not None else -snapshot.eft_seconds
             if compare is not None:
