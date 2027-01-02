@@ -32,3 +32,7 @@ python onpolicy/end_edge/diagnostic/plot_results.py /path/to/diagnostic-run
 ```
 
 `diagnostic_key_results.json` 保存配置、汇总、每个配对世界的交付计数和 A1/A3 一致性。逐派发记录与每条轨迹的完整输入、请求账本和指标位于各世界目录。
+
+## 本轮报告
+
+20 条诊断轨迹、A1/A3 逐事件一致性结果与采样和残差的配对差见 [诊断报告（Markdown）](../reports/HDAS_DIAG_20270102_R01/report.md)、[可编辑 Word](../reports/HDAS_DIAG_20270102_R01/report.docx)和[关键结果 JSON](../reports/HDAS_DIAG_20270102_R01/diagnostic_key_results.json)。
