@@ -1,0 +1,7856 @@
+{
+  "manifest": {
+    "run_id": "HDAS_FORMAL_20270101_R01",
+    "mode": "test",
+    "status": "complete",
+    "start_utc": "2027-01-01T15:18:42.199556+00:00",
+    "git_commit": "637f5ed4af8f12186633bc96d4f1caea26302b88",
+    "seed": 7010201,
+    "planned_worlds": 100,
+    "workers": 8,
+    "environment": {
+      "host": "Stella",
+      "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+      "processor": "x86_64",
+      "python": "3.11.15",
+      "torch": "2.8.0+cpu",
+      "numpy": "2.2.6",
+      "networkx": "3.6.1",
+      "torch_threads_per_worker": 1
+    },
+    "source_entry": "python -m onpolicy.end_edge.experiment",
+    "initial_checkpoints": {
+      "full": {
+        "file": "offline/full/initial.pt",
+        "parameter_sha256": "17fffe47cb00cd601cb280c52fb5141ab40b3a116354c349b0e6ce468363ddf7"
+      },
+      "No EFT prior": {
+        "file": "offline/no_eft_prior/initial.pt",
+        "parameter_sha256": "7535b2c35f38b33bdd03a1f8f7c4cc7345b904c797a097d543e413e604283dff"
+      },
+      "No DAG features": {
+        "file": "offline/no_dag_features/initial.pt",
+        "parameter_sha256": "ec6d735849ab90783b25f4cb93a6fc60d2776c2b9fadd4df2807490b6c64f92a"
+      }
+    },
+    "completed_worlds": 100,
+    "end_utc": "2027-01-01T15:35:29.763874+00:00"
+  },
+  "calibration": {
+    "start_utc": "2027-01-01T15:15:21.528790+00:00",
+    "git_commit": "637f5ed4af8f12186633bc96d4f1caea26302b88",
+    "status": "complete",
+    "environment": {
+      "deadline_fixed_eft_means": {
+        "1.5": 0.44196428571428575,
+        "2.0": 0.534970238095238,
+        "2.5": 0.5930059523809524,
+        "3.5": 0.6547619047619048,
+        "5.0": 0.7135416666666666,
+        "7.0": 0.7559523809523809
+      },
+      "arrival_realized_ratios": {
+        "1.25": 1.25,
+        "1.3333333333333333": 1.3333333333333335,
+        "1.5": 1.5000000000000004
+      },
+      "median_wire_s": 0.07434652705433398,
+      "median_edge_compute_s": 0.1499027804458145,
+      "target_wire_increase_s": 0.06424404876249194,
+      "dispatch_count_lower_decile": 437.2,
+      "median_normalized_residence": 1.9999999999999991,
+      "median_normalized_transfer": 0.09965147146333513,
+      "median_normalized_residence_for_misses": 2.0,
+      "requests": 192,
+      "deadline_multiple": 2.0,
+      "arrival_step": 1.3333333333333333,
+      "link_step": 0.5,
+      "objective": {
+        "residence": 0.025,
+        "transfer": 0.200699,
+        "failure": 0.05
+      }
+    },
+    "offline": {
+      "rankings": [
+        {
+          "index": 0,
+          "mean_on_time_rate": 0.26145833333333335,
+          "parameter_sha256": "17fffe47cb00cd601cb280c52fb5141ab40b3a116354c349b0e6ce468363ddf7",
+          "profile": {
+            "updates": 8,
+            "events": 512,
+            "lr": 0.0003,
+            "knowledge": 0.02
+          }
+        },
+        {
+          "index": 1,
+          "mean_on_time_rate": 0.2541666666666667,
+          "parameter_sha256": "f492d79c344fa39341acb43fe7f0800a41b7ce64bdd40375f9696693841316ff",
+          "profile": {
+            "updates": 16,
+            "events": 512,
+            "lr": 0.0003,
+            "knowledge": 0.02
+          }
+        },
+        {
+          "index": 2,
+          "mean_on_time_rate": 0.25364583333333335,
+          "parameter_sha256": "9dfec4cf8b8e916018e82dbc57cb73349ac24783b95b6cfef5685825f7af2470",
+          "profile": {
+            "updates": 16,
+            "events": 512,
+            "lr": 0.0001,
+            "knowledge": 0.02
+          }
+        }
+      ],
+      "selected": 0
+    },
+    "estimator": {
+      "0.1": 0.052552785445590444,
+      "0.2": 0.052639192615676136,
+      "0.4": 0.054888239256034456
+    },
+    "quality": {
+      "state_update_median_on_time": 0.15364583333333334,
+      "alert_fraction": {
+        "2": 0.5,
+        "3": 0.4,
+        "4": 0.3
+      }
+    },
+    "runtime": {
+      "trajectories": 15,
+      "candidate_attempts": 70,
+      "activated": 62,
+      "max_decision_ms": 75.07079397328198,
+      "max_update_ms": 2284.5440600067377,
+      "control": {
+        "decision_ms": 115,
+        "update_ms": 3500,
+        "quality_floor": 0.041666666666666664,
+        "quality_window": 24,
+        "quality_strikes": 4,
+        "screen_requests": 50,
+        "publication_events": 64,
+        "update_events": 256,
+        "max_kl": 0.02,
+        "max_drop": 0.01,
+        "screen": true
+      },
+      "online_learning": {
+        "lr": 0.0001,
+        "epochs": 2,
+        "batch_size": 64,
+        "knowledge_weight": 0.02,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "clip": 0.2,
+        "value_weight": 0.5,
+        "max_grad_norm": 0.5
+      }
+    },
+    "formal_config_sha256": "504e98314ca7eaf361567e2f42c1ebc1843b227d3f3e5eeb2e6164c4549d1743",
+    "end_utc": "2027-01-01T15:16:11.082380+00:00"
+  },
+  "plan": {
+    "anchor_requests": 112,
+    "anchor_profiles": 12,
+    "deadline_candidates": [
+      1.5,
+      2.0,
+      2.5,
+      3.5,
+      5.0,
+      7.0
+    ],
+    "deadline_target_stable_on_time": 0.5,
+    "arrival_step_candidates": [
+      1.25,
+      1.3333333333333333,
+      1.5
+    ],
+    "target_arrival_rate_ratio": 1.3333333333333333,
+    "link_step_candidates": [
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "horizon_probe_requests": 144,
+    "horizon_candidates": [
+      144,
+      168,
+      192,
+      216,
+      240
+    ],
+    "horizon_quantile": 0.1,
+    "horizon_target_dispatches_after_change": 576,
+    "residence_penalty_target": 0.05,
+    "transfer_penalty_target": 0.02,
+    "miss_penalty_target": 0.1,
+    "offline_profiles": [
+      {
+        "updates": 8,
+        "events": 512,
+        "lr": 0.0003,
+        "knowledge": 0.02
+      },
+      {
+        "updates": 16,
+        "events": 512,
+        "lr": 0.0003,
+        "knowledge": 0.02
+      },
+      {
+        "updates": 16,
+        "events": 512,
+        "lr": 0.0001,
+        "knowledge": 0.02
+      }
+    ],
+    "estimator_candidates": [
+      0.1,
+      0.2,
+      0.4
+    ],
+    "quality_windows": [
+      24,
+      32,
+      48
+    ],
+    "quality_min_expected_successes": 3,
+    "quality_alert_target": 0.2,
+    "quality_strike_candidates": [
+      2,
+      3,
+      4
+    ],
+    "budget_margin": 1.5,
+    "online_batch": 64,
+    "online_epochs": 2,
+    "publication_events": 64,
+    "runtime_probe_settings": [
+      {
+        "events": 128,
+        "lr": 1e-05
+      },
+      {
+        "events": 256,
+        "lr": 0.0001
+      },
+      {
+        "events": 512,
+        "lr": 0.0003
+      }
+    ],
+    "seed": 7010201,
+    "workers": 8,
+    "git_commit": "637f5ed4af8f12186633bc96d4f1caea26302b88",
+    "start_utc": "2027-01-01T15:15:21.528637+00:00",
+    "official_primary": "Online H-DAS minus State Update, mean trajectory on-time rate",
+    "official_n_per_regime": 20,
+    "official_bootstrap_draws": 5000,
+    "official_trace_role": "test"
+  },
+  "config": {
+    "mode": "test",
+    "seed": 7010201,
+    "design": "balanced",
+    "trajectories_per_regime": 20,
+    "bootstrap_draws": 5000,
+    "objective": {
+      "residence": 0.025,
+      "transfer": 0.200699,
+      "failure": 0.05
+    },
+    "scenario": {
+      "requests": 192,
+      "deadline_multiple": 2.0,
+      "arrival_step": 1.3333333333333333,
+      "link_step": 0.5
+    },
+    "offline_updates": 8,
+    "offline_events": 512,
+    "offline_learning": {
+      "lr": 0.0003,
+      "epochs": 2,
+      "batch_size": 64,
+      "knowledge_weight": 0.02
+    },
+    "estimator_alpha": 0.1,
+    "control": {
+      "decision_ms": 115,
+      "update_ms": 3500,
+      "quality_floor": 0.041666666666666664,
+      "quality_window": 24,
+      "quality_strikes": 4,
+      "screen_requests": 50,
+      "publication_events": 64,
+      "update_events": 256,
+      "max_kl": 0.02,
+      "max_drop": 0.01,
+      "screen": true
+    },
+    "online_learning": {
+      "lr": 0.0001,
+      "epochs": 2,
+      "batch_size": 64,
+      "knowledge_weight": 0.02,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip": 0.2,
+      "value_weight": 0.5,
+      "max_grad_norm": 0.5
+    }
+  },
+  "cohort": {
+    "stable": 20,
+    "load_step": 20,
+    "capacity_drop": 20,
+    "link_shift": 20,
+    "joint": 20
+  },
+  "profiles": {
+    "tasks": {
+      "8": 35,
+      "14": 35,
+      "20": 30
+    },
+    "nodes": {
+      "4": 50,
+      "8": 50
+    },
+    "structure": {
+      "pipeline": 35,
+      "fork_join": 35,
+      "general": 30
+    },
+    "load": {
+      "0.6": 40,
+      "0.9": 30,
+      "1.2": 30
+    }
+  },
+  "request_counts": {
+    "Fixed EFT": {
+      "requests": 19200,
+      "on_time": 7710,
+      "timeouts": 11490,
+      "failed": 0,
+      "decisions": 204695,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "Frozen H-DAS": {
+      "requests": 19200,
+      "on_time": 4371,
+      "timeouts": 14829,
+      "failed": 0,
+      "decisions": 186066,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "State Update": {
+      "requests": 19200,
+      "on_time": 4389,
+      "timeouts": 14811,
+      "failed": 0,
+      "decisions": 186093,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "Online H-DAS": {
+      "requests": 19200,
+      "on_time": 4310,
+      "timeouts": 14890,
+      "failed": 0,
+      "decisions": 186264,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "No EFT prior": {
+      "requests": 19200,
+      "on_time": 4152,
+      "timeouts": 15048,
+      "failed": 0,
+      "decisions": 182952,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "No DAG features": {
+      "requests": 19200,
+      "on_time": 4367,
+      "timeouts": 14833,
+      "failed": 0,
+      "decisions": 186008,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "No candidate screen": {
+      "requests": 19200,
+      "on_time": 4313,
+      "timeouts": 14887,
+      "failed": 0,
+      "decisions": 186309,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "Update every 128": {
+      "requests": 19200,
+      "on_time": 4336,
+      "timeouts": 14864,
+      "failed": 0,
+      "decisions": 186163,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "Update every 512": {
+      "requests": 19200,
+      "on_time": 4344,
+      "timeouts": 14856,
+      "failed": 0,
+      "decisions": 186211,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "LR 1e-5": {
+      "requests": 19200,
+      "on_time": 4352,
+      "timeouts": 14848,
+      "failed": 0,
+      "decisions": 186178,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    },
+    "LR 3e-4": {
+      "requests": 19200,
+      "on_time": 4360,
+      "timeouts": 14840,
+      "failed": 0,
+      "decisions": 186397,
+      "budget_breaches": 0,
+      "hard_violations": 0
+    }
+  },
+  "stratum_counts": {
+    "stable": {
+      "Fixed EFT": [
+        2046,
+        3840
+      ],
+      "Frozen H-DAS": [
+        1305,
+        3840
+      ],
+      "State Update": [
+        1307,
+        3840
+      ],
+      "Online H-DAS": [
+        1292,
+        3840
+      ],
+      "No EFT prior": [
+        1261,
+        3840
+      ],
+      "No DAG features": [
+        1305,
+        3840
+      ],
+      "No candidate screen": [
+        1300,
+        3840
+      ],
+      "Update every 128": [
+        1297,
+        3840
+      ],
+      "Update every 512": [
+        1296,
+        3840
+      ],
+      "LR 1e-5": [
+        1302,
+        3840
+      ],
+      "LR 3e-4": [
+        1292,
+        3840
+      ]
+    },
+    "load_step": {
+      "Fixed EFT": [
+        1632,
+        3840
+      ],
+      "Frozen H-DAS": [
+        913,
+        3840
+      ],
+      "State Update": [
+        907,
+        3840
+      ],
+      "Online H-DAS": [
+        888,
+        3840
+      ],
+      "No EFT prior": [
+        865,
+        3840
+      ],
+      "No DAG features": [
+        912,
+        3840
+      ],
+      "No candidate screen": [
+        881,
+        3840
+      ],
+      "Update every 128": [
+        886,
+        3840
+      ],
+      "Update every 512": [
+        895,
+        3840
+      ],
+      "LR 1e-5": [
+        893,
+        3840
+      ],
+      "LR 3e-4": [
+        905,
+        3840
+      ]
+    },
+    "capacity_drop": {
+      "Fixed EFT": [
+        1467,
+        3840
+      ],
+      "Frozen H-DAS": [
+        866,
+        3840
+      ],
+      "State Update": [
+        868,
+        3840
+      ],
+      "Online H-DAS": [
+        856,
+        3840
+      ],
+      "No EFT prior": [
+        828,
+        3840
+      ],
+      "No DAG features": [
+        862,
+        3840
+      ],
+      "No candidate screen": [
+        859,
+        3840
+      ],
+      "Update every 128": [
+        863,
+        3840
+      ],
+      "Update every 512": [
+        867,
+        3840
+      ],
+      "LR 1e-5": [
+        866,
+        3840
+      ],
+      "LR 3e-4": [
+        874,
+        3840
+      ]
+    },
+    "link_shift": {
+      "Fixed EFT": [
+        1628,
+        3840
+      ],
+      "Frozen H-DAS": [
+        810,
+        3840
+      ],
+      "State Update": [
+        812,
+        3840
+      ],
+      "Online H-DAS": [
+        791,
+        3840
+      ],
+      "No EFT prior": [
+        747,
+        3840
+      ],
+      "No DAG features": [
+        801,
+        3840
+      ],
+      "No candidate screen": [
+        791,
+        3840
+      ],
+      "Update every 128": [
+        798,
+        3840
+      ],
+      "Update every 512": [
+        790,
+        3840
+      ],
+      "LR 1e-5": [
+        794,
+        3840
+      ],
+      "LR 3e-4": [
+        803,
+        3840
+      ]
+    },
+    "joint": {
+      "Fixed EFT": [
+        937,
+        3840
+      ],
+      "Frozen H-DAS": [
+        477,
+        3840
+      ],
+      "State Update": [
+        495,
+        3840
+      ],
+      "Online H-DAS": [
+        483,
+        3840
+      ],
+      "No EFT prior": [
+        451,
+        3840
+      ],
+      "No DAG features": [
+        487,
+        3840
+      ],
+      "No candidate screen": [
+        482,
+        3840
+      ],
+      "Update every 128": [
+        492,
+        3840
+      ],
+      "Update every 512": [
+        496,
+        3840
+      ],
+      "LR 1e-5": [
+        497,
+        3840
+      ],
+      "LR 3e-4": [
+        486,
+        3840
+      ]
+    }
+  },
+  "windows": {
+    "before": [
+      2288,
+      6400
+    ],
+    "early": [
+      949,
+      6400
+    ],
+    "after": [
+      1073,
+      6400
+    ]
+  },
+  "runtime": {
+    "Fixed EFT": {
+      "outcomes": {},
+      "reasons": {},
+      "worlds_activated": 0
+    },
+    "Frozen H-DAS": {
+      "outcomes": {},
+      "reasons": {},
+      "worlds_activated": 0
+    },
+    "State Update": {
+      "outcomes": {},
+      "reasons": {},
+      "worlds_activated": 0
+    },
+    "Online H-DAS": {
+      "outcomes": {
+        "submitted": 554,
+        "activated": 483,
+        "rejected": 71,
+        "rollback": 4
+      },
+      "reasons": {
+        "completion_rate": 53,
+        "trajectory_ended": 20,
+        "stale_active_version": 1
+      },
+      "worlds_activated": 100
+    },
+    "No EFT prior": {
+      "outcomes": {
+        "submitted": 545,
+        "activated": 483,
+        "rejected": 62,
+        "rollback": 4,
+        "rollback_unavailable": 1
+      },
+      "reasons": {
+        "completion_rate": 38,
+        "trajectory_ended": 25,
+        "stale_active_version": 1
+      },
+      "worlds_activated": 100
+    },
+    "No DAG features": {
+      "outcomes": {
+        "submitted": 555,
+        "activated": 487,
+        "rejected": 68,
+        "rollback_unavailable": 1,
+        "rollback": 3
+      },
+      "reasons": {
+        "completion_rate": 46,
+        "trajectory_ended": 24,
+        "stale_active_version": 1
+      },
+      "worlds_activated": 100
+    },
+    "No candidate screen": {
+      "outcomes": {
+        "submitted": 555,
+        "activated": 534,
+        "rejected": 21,
+        "rollback": 3
+      },
+      "reasons": {
+        "trajectory_ended": 20,
+        "stale_active_version": 1
+      },
+      "worlds_activated": 100
+    },
+    "Update every 128": {
+      "outcomes": {
+        "submitted": 951,
+        "activated": 863,
+        "rejected": 88,
+        "rollback": 1
+      },
+      "reasons": {
+        "trajectory_ended": 30,
+        "completion_rate": 58,
+        "stale_active_version": 1
+      },
+      "worlds_activated": 100
+    },
+    "Update every 512": {
+      "outcomes": {
+        "submitted": 289,
+        "activated": 252,
+        "rejected": 37,
+        "rollback_unavailable": 6,
+        "rollback": 4
+      },
+      "reasons": {
+        "completion_rate": 25,
+        "trajectory_ended": 12,
+        "stale_active_version": 1
+      },
+      "worlds_activated": 99
+    },
+    "LR 1e-5": {
+      "outcomes": {
+        "submitted": 554,
+        "activated": 524,
+        "rejected": 30,
+        "rollback": 4
+      },
+      "reasons": {
+        "trajectory_ended": 19,
+        "completion_rate": 9,
+        "stale_active_version": 2
+      },
+      "worlds_activated": 100
+    },
+    "LR 3e-4": {
+      "outcomes": {
+        "submitted": 553,
+        "activated": 462,
+        "rejected": 91,
+        "rollback": 3,
+        "rollback_unavailable": 2
+      },
+      "reasons": {
+        "completion_rate": 74,
+        "trajectory_ended": 17,
+        "stale_active_version": 1
+      },
+      "worlds_activated": 100
+    }
+  },
+  "outcome_difference_worlds": 67,
+  "development_trace_seeds_checked": 62,
+  "mean_metrics": {
+    "Fixed EFT": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.40156250000000004,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.5984375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.813024495229302,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.246199661123922,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 815.2703349357929,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.7019498260433862,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 0.10989579453598708,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 0.23133224342018366,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": null,
+          "n_trajectories": 0
+        },
+        "candidate_total_p95_ms": {
+          "mean": null,
+          "n_trajectories": 0
+        },
+        "candidate_reject_rate": {
+          "mean": null,
+          "n_trajectories": 0
+        },
+        "candidates": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 2046.95,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2430.95,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 57.80126633116448,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.54453125,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.45546875,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.506275428490141,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 3.907706785265832,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 250.09323425701325,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.32015625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.67984375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.512521465371605,
+          "n_trajectories": 98
+        },
+        "residence_mean_s": {
+          "mean": 4.445355259989714,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 284.5027366393417,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.34,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.66,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.7421117956446155,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.385536938116217,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 280.6743640394379,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "Frozen H-DAS": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.22765625000000003,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.77234375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.116903554739863,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.574080660398709,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 878.223486796552,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.6937792128916762,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 0.648953455267474,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 1.348968343809247,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": null,
+          "n_trajectories": 0
+        },
+        "candidate_total_p95_ms": {
+          "mean": null,
+          "n_trajectories": 0
+        },
+        "candidate_reject_rate": {
+          "mean": null,
+          "n_trajectories": 0
+        },
+        "candidates": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1860.66,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2244.66,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 19.75248081133641,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.35515625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.64484375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.8221987812841896,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.360502122373006,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 279.07213583187246,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.1540625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.8459375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.775799434526184,
+          "n_trajectories": 74
+        },
+        "residence_mean_s": {
+          "mean": 4.701269525510441,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 300.88124963266824,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.17375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.82625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.137262732612982,
+          "n_trajectories": 86
+        },
+        "residence_mean_s": {
+          "mean": 4.66047033331268,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 298.27010133201145,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "State Update": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.22859375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.77140625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.164859698728068,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.573748383534019,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 878.1596896385317,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.6936000619726225,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 0.6620448228204623,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 1.7574463854543865,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": null,
+          "n_trajectories": 0
+        },
+        "candidate_total_p95_ms": {
+          "mean": null,
+          "n_trajectories": 0
+        },
+        "candidate_reject_rate": {
+          "mean": null,
+          "n_trajectories": 0
+        },
+        "candidates": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1860.93,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2244.93,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 19.948430359455436,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.35875,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.64125,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.856245492349882,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.3541002382633085,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 278.6624152488517,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.14984375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.85015625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.713288932107167,
+          "n_trajectories": 70
+        },
+        "residence_mean_s": {
+          "mean": 4.7072781048764805,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 301.26579871209475,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.1771875,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.8228125,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.1277710903093325,
+          "n_trajectories": 86
+        },
+        "residence_mean_s": {
+          "mean": 4.65986680746227,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 298.23147567758525,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "Online H-DAS": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.22447916666666667,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.7755208333333333,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.116407480420387,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.576354777319544,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 878.6601172453526,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.694359497998814,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 1.037767790141515,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 26.05934289516881,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": 65.44623408140613,
+          "n_trajectories": 100
+        },
+        "candidate_total_p95_ms": {
+          "mean": 1434.141705281334,
+          "n_trajectories": 100
+        },
+        "candidate_reject_rate": {
+          "mean": 0.1194339826839827,
+          "n_trajectories": 100
+        },
+        "candidates": {
+          "mean": 5.54,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 4.83,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.04,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1862.64,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2246.64,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 19.116837574257694,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.3575,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.6425,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.847701365761558,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.354147726630759,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 278.6654545043686,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.14828125,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.85171875,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.74267640783841,
+          "n_trajectories": 73
+        },
+        "residence_mean_s": {
+          "mean": 4.710027698639364,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 301.4417727129193,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.16765625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.83234375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.113536104474814,
+          "n_trajectories": 85
+        },
+        "residence_mean_s": {
+          "mean": 4.664888906688512,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 298.5528900280648,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "No EFT prior": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.21625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.78375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.122785277465243,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.589046926362999,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 881.0970098616958,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.6924147104924504,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 1.021548537188209,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 24.26830136915669,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": 41.33608893293422,
+          "n_trajectories": 100
+        },
+        "candidate_total_p95_ms": {
+          "mean": 1374.7566320903134,
+          "n_trajectories": 100
+        },
+        "candidate_reject_rate": {
+          "mean": 0.11218470418470418,
+          "n_trajectories": 100
+        },
+        "candidates": {
+          "mean": 5.45,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 4.83,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.04,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1829.52,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2213.52,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 17.28105313125676,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.338125,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.661875,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.87628742448131,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.384120542258619,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 280.5837147045516,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.14796875,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.85203125,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.916174503028685,
+          "n_trajectories": 75
+        },
+        "residence_mean_s": {
+          "mean": 4.710267793625514,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 301.4571387920329,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.16265625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.83734375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.056551954974866,
+          "n_trajectories": 84
+        },
+        "residence_mean_s": {
+          "mean": 4.6727524432048675,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 299.0561563651116,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "No DAG features": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.22744791666666667,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.7725520833333333,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.117518504126359,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.576140172129199,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 878.6189130488062,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.6940468490174797,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 0.8263959684409196,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 22.11149818263948,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": 45.57737548172008,
+          "n_trajectories": 100
+        },
+        "candidate_total_p95_ms": {
+          "mean": 1342.8340495584998,
+          "n_trajectories": 100
+        },
+        "candidate_reject_rate": {
+          "mean": 0.13182215007215006,
+          "n_trajectories": 100
+        },
+        "candidates": {
+          "mean": 5.55,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 4.87,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.03,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1860.08,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2244.08,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 19.724872646769935,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.35765625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.64234375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.884218479623493,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.363462901214428,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 279.2616256777234,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.15359375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.84640625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.7462142449296705,
+          "n_trajectories": 75
+        },
+        "residence_mean_s": {
+          "mean": 4.7012701851092995,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 300.88129184699517,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.17109375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.82890625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.0491373527392,
+          "n_trajectories": 89
+        },
+        "residence_mean_s": {
+          "mean": 4.66368743006387,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 298.47599552408764,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "No candidate screen": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.22463541666666667,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.7753645833333332,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.09117770616727,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.576374457875493,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 878.6638959120944,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.6941898410214076,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 0.7190865935990587,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 7.3891327530145645,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": 46.806015560170636,
+          "n_trajectories": 100
+        },
+        "candidate_total_p95_ms": {
+          "mean": 51.752590148476884,
+          "n_trajectories": 100
+        },
+        "candidate_reject_rate": {
+          "mean": 0.04460714285714285,
+          "n_trajectories": 100
+        },
+        "candidates": {
+          "mean": 5.55,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 5.34,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.03,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1863.09,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2247.09,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 19.14184086162123,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.358125,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.641875,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.848239653894046,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.35334892102551,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 278.6143309456327,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.14921875,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.85078125,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.775769958968956,
+          "n_trajectories": 73
+        },
+        "residence_mean_s": {
+          "mean": 4.70841274989315,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 301.3384159931616,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.1665625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.8334375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.028467107956395,
+          "n_trajectories": 84
+        },
+        "residence_mean_s": {
+          "mean": 4.667361702707817,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 298.7111489733003,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "Update every 128": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.22583333333333336,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.7741666666666669,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.150043988281371,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.576217932056492,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 878.6338429548466,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.6941234743964473,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 1.6845842537004494,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 35.71893996326253,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": 25.076847516815178,
+          "n_trajectories": 100
+        },
+        "candidate_total_p95_ms": {
+          "mean": 1444.903427216108,
+          "n_trajectories": 100
+        },
+        "candidate_reject_rate": {
+          "mean": 0.08959735130710361,
+          "n_trajectories": 100
+        },
+        "candidates": {
+          "mean": 9.51,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 8.63,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.01,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1861.63,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2245.63,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 19.363630599283564,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.35921875,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.64078125,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.891049907896898,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.355456003298977,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 278.74918421113455,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.149375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.850625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.74815532932292,
+          "n_trajectories": 71
+        },
+        "residence_mean_s": {
+          "mean": 4.706810081609529,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 301.23584522300985,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.16890625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.83109375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.158991139367491,
+          "n_trajectories": 87
+        },
+        "residence_mean_s": {
+          "mean": 4.666387711260972,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 298.6488135207022,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "Update every 512": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.22625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.77375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.092924002541678,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.576063223334963,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 878.6041388803129,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.6946436305092355,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 0.7137924155686051,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 12.051384865771979,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": 66.82485394540709,
+          "n_trajectories": 100
+        },
+        "candidate_total_p95_ms": {
+          "mean": 1392.3250196187291,
+          "n_trajectories": 100
+        },
+        "candidate_reject_rate": {
+          "mean": 0.12483333333333334,
+          "n_trajectories": 100
+        },
+        "candidates": {
+          "mean": 2.89,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 2.52,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.04,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1862.11,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2246.11,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 19.47533192945532,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.359375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.640625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.860768751781027,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.35591228821427,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 278.7783864457133,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.1484375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.8515625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.664478940084665,
+          "n_trajectories": 71
+        },
+        "residence_mean_s": {
+          "mean": 4.706751076841989,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 301.23206891788726,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.1709375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.8290625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.006481185653767,
+          "n_trajectories": 87
+        },
+        "residence_mean_s": {
+          "mean": 4.665526304948632,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 298.5936835167124,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "LR 1e-5": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.22666666666666668,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.7733333333333333,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.15256816007921,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.575566369598458,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 878.5087429629037,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.6931924283295053,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 1.0735112135298543,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 25.719119189307094,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": 43.77562251279596,
+          "n_trajectories": 100
+        },
+        "candidate_total_p95_ms": {
+          "mean": 1429.4929765625857,
+          "n_trajectories": 100
+        },
+        "candidate_reject_rate": {
+          "mean": 0.056707431457431456,
+          "n_trajectories": 100
+        },
+        "candidates": {
+          "mean": 5.54,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 5.24,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.04,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1861.78,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2245.78,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 19.54936346900464,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.35859375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.64140625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.858463758037111,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.355363346993939,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 278.74325420761215,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.14984375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.85015625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.734343046765594,
+          "n_trajectories": 70
+        },
+        "residence_mean_s": {
+          "mean": 4.707296754883128,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 301.2669923125202,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.1715625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.8284375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.111432038370928,
+          "n_trajectories": 85
+        },
+        "residence_mean_s": {
+          "mean": 4.664039006918306,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 298.49849644277157,
+          "n_trajectories": 100
+        }
+      }
+    },
+    "LR 3e-4": {
+      "full": {
+        "requests": {
+          "mean": 192.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.22708333333333336,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.7729166666666666,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.106851146279898,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.570580261288173,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 877.5514101673292,
+          "n_trajectories": 100
+        },
+        "utilization": {
+          "mean": 0.6940182821856647,
+          "n_trajectories": 100
+        },
+        "decision_p95_ms": {
+          "mean": 1.0196518442826341,
+          "n_trajectories": 100
+        },
+        "decision_max_ms": {
+          "mean": 26.770413648337126,
+          "n_trajectories": 100
+        },
+        "update_p95_ms": {
+          "mean": 46.29851162887644,
+          "n_trajectories": 100
+        },
+        "candidate_total_p95_ms": {
+          "mean": 1425.0089575842721,
+          "n_trajectories": 100
+        },
+        "candidate_reject_rate": {
+          "mean": 0.156511544011544,
+          "n_trajectories": 100
+        },
+        "candidates": {
+          "mean": 5.53,
+          "n_trajectories": 100
+        },
+        "switches": {
+          "mean": 4.62,
+          "n_trajectories": 100
+        },
+        "rollbacks": {
+          "mean": 0.03,
+          "n_trajectories": 100
+        },
+        "eft_fallbacks": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "hard_violations": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_budget_breaches": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "decision_events": {
+          "mean": 1863.97,
+          "n_trajectories": 100
+        },
+        "wait_events": {
+          "mean": 2247.97,
+          "n_trajectories": 100
+        },
+        "total_reward": {
+          "mean": 19.66504403858754,
+          "n_trajectories": 100
+        }
+      },
+      "before": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.3584375,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.6415625,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.817832427415987,
+          "n_trajectories": 100
+        },
+        "residence_mean_s": {
+          "mean": 4.354321848213507,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 278.67659828566445,
+          "n_trajectories": 100
+        }
+      },
+      "early": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.15515625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.84484375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 4.6290732456515356,
+          "n_trajectories": 75
+        },
+        "residence_mean_s": {
+          "mean": 4.69649314266069,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 300.57556113028414,
+          "n_trajectories": 100
+        }
+      },
+      "after": {
+        "requests": {
+          "mean": 64.0,
+          "n_trajectories": 100
+        },
+        "on_time_rate": {
+          "mean": 0.16765625,
+          "n_trajectories": 100
+        },
+        "failure_rate": {
+          "mean": 0.83234375,
+          "n_trajectories": 100
+        },
+        "execution_failure_rate": {
+          "mean": 0.0,
+          "n_trajectories": 100
+        },
+        "delivery_p95_s": {
+          "mean": 5.102167214629942,
+          "n_trajectories": 84
+        },
+        "residence_mean_s": {
+          "mean": 4.660925792990322,
+          "n_trajectories": 100
+        },
+        "residence_total_s": {
+          "mean": 298.2992507513806,
+          "n_trajectories": 100
+        }
+      }
+    }
+  },
+  "primary_effect_by_regime": {
+    "all": {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.004114583333333331,
+      "ci95": [
+        -0.0060416666666666665,
+        -0.00223958333333333
+      ]
+    },
+    "stable": {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 20,
+      "delta": -0.00390625,
+      "ci95": [
+        -0.008854166666666665,
+        0.0005208333333333326
+      ]
+    },
+    "load_step": {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 20,
+      "delta": -0.004947916666666665,
+      "ci95": [
+        -0.009374999999999991,
+        -0.0010416666666666623
+      ]
+    },
+    "capacity_drop": {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 20,
+      "delta": -0.0031249999999999932,
+      "ci95": [
+        -0.008593749999999989,
+        0.00208333333333334
+      ]
+    },
+    "link_shift": {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 20,
+      "delta": -0.005468749999999998,
+      "ci95": [
+        -0.00989583333333333,
+        -0.0013020833333333326
+      ]
+    },
+    "joint": {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 20,
+      "delta": -0.0031249999999999993,
+      "ci95": [
+        -0.006250000000000003,
+        -0.0002604166666666685
+      ]
+    }
+  },
+  "main_and_variant_effects": [
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.17708333333333331,
+      "ci95": [
+        -0.20119791666666667,
+        -0.15364583333333334
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": 0.17708333333333331,
+      "ci95": [
+        0.15364583333333334,
+        0.20119791666666664
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": 0.30338298519108414,
+      "ci95": [
+        0.2098853071542408,
+        0.40067143411063955
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": 0.3301551161956235,
+      "ci95": [
+        0.27725829476972386,
+        0.3887494310360297
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": 63.389782309559706,
+      "ci95": [
+        53.233592595787016,
+        74.63989075891764
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": -0.007590328044572247,
+      "ci95": [
+        -0.017122034831315434,
+        0.00260375962014826
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": 0.9278719956055279,
+      "ci95": [
+        0.8784174084168622,
+        0.9818474975734712
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": 25.828010651748627,
+      "ci95": [
+        21.700827865919564,
+        30.237917420512527
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": 5.54,
+      "ci95": [
+        5.05,
+        6.03
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": 4.83,
+      "ci95": [
+        4.39,
+        5.29
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": 0.04,
+      "ci95": [
+        0.01,
+        0.08
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": -184.31,
+      "ci95": [
+        -211.94325,
+        -158.74
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": -184.31,
+      "ci95": [
+        -211.94325,
+        -158.74
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": -38.68442875690679,
+      "ci95": [
+        -43.75137697903362,
+        -33.7537362571623
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.18703125,
+      "ci95": [
+        -0.2165625,
+        -0.15858984375000007
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.171875,
+      "ci95": [
+        -0.19796875,
+        -0.1471875
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Fixed EFT",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.17234375,
+      "ci95": [
+        -0.19687890624999999,
+        -0.14921484375000008
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.0031770833333333317,
+      "ci95": [
+        -0.006406249999999999,
+        0.00010416666666666742
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0031770833333333317,
+      "ci95": [
+        -0.00010416666666666521,
+        0.006406250000000006
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": -0.0004960743194761231,
+      "ci95": [
+        -0.07443974905700114,
+        0.08151112054463665
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": 0.0022741169208359713,
+      "ci95": [
+        -0.001316363912804561,
+        0.006076698373760088
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": 0.4366304488004812,
+      "ci95": [
+        -0.2527418712584506,
+        1.1667260877618923
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": 0.000580285107137688,
+      "ci95": [
+        -0.00045858709123417006,
+        0.0016436681760269606
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": 0.38881433487404093,
+      "ci95": [
+        0.33849545392440616,
+        0.4429961495188759
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": 24.710374551359564,
+      "ci95": [
+        20.609736334823538,
+        29.090774570591748
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": 5.54,
+      "ci95": [
+        5.05,
+        6.03
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": 4.83,
+      "ci95": [
+        4.39,
+        5.29
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": 0.04,
+      "ci95": [
+        0.01,
+        0.08
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": 1.98,
+      "ci95": [
+        -0.58,
+        4.58
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": 1.98,
+      "ci95": [
+        -0.58,
+        4.58
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": -0.6356432370787196,
+      "ci95": [
+        -1.2942780214773315,
+        0.031051467107345975
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.00234375,
+      "ci95": [
+        -0.0021875,
+        0.0075
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.00578125,
+      "ci95": [
+        -0.01171875,
+        0.0003125
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "Frozen H-DAS",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.00609375,
+      "ci95": [
+        -0.01296875,
+        0.0009375
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.004114583333333331,
+      "ci95": [
+        -0.0060416666666666665,
+        -0.00223958333333333
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": 0.004114583333333328,
+      "ci95": [
+        0.002239583333333327,
+        0.0060416666666666665
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": -0.048452218307680706,
+      "ci95": [
+        -0.09994188124804432,
+        0.0029571515549437735
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": 0.0026063937855257935,
+      "ci95": [
+        -0.0009616245884393464,
+        0.006462410218967818
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": 0.5004276068209618,
+      "ci95": [
+        -0.18463192098032627,
+        1.240782762041861
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": 0.0007594360261915711,
+      "ci95": [
+        -7.231806104583598e-05,
+        0.0015706741570093035
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": 0.3757229673210527,
+      "ci95": [
+        0.3256488166982303,
+        0.4298745441163186
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": 24.301896509714425,
+      "ci95": [
+        20.154824935249053,
+        28.72288973344256
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": 5.54,
+      "ci95": [
+        5.05,
+        6.03
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": 4.83,
+      "ci95": [
+        4.39,
+        5.29
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": 0.04,
+      "ci95": [
+        0.01,
+        0.08
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": 1.71,
+      "ci95": [
+        -0.54,
+        3.91
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": 1.71,
+      "ci95": [
+        -0.54,
+        3.91
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": -0.831592785197737,
+      "ci95": [
+        -1.2241646756812354,
+        -0.4507134308128725
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.00125,
+      "ci95": [
+        -0.003125,
+        0.00046875
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.0015625,
+      "ci95": [
+        -0.0046875,
+        0.00140625
+      ]
+    },
+    {
+      "variant": "Online H-DAS",
+      "reference": "State Update",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.00953125,
+      "ci95": [
+        -0.0146875,
+        -0.0040625
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.008229166666666666,
+      "ci95": [
+        -0.013438802083333338,
+        -0.0028632812500000177
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": 0.00822916666666666,
+      "ci95": [
+        0.00286328124999999,
+        0.013438802083333328
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": 0.006377797044856486,
+      "ci95": [
+        -0.08715977423920937,
+        0.09658103913533103
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": 0.0126921490434546,
+      "ci95": [
+        0.003205529473181281,
+        0.02280687421899233
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": 2.4368926163433025,
+      "ci95": [
+        0.615461658850875,
+        4.378919850046559
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": -0.0019447875063636011,
+      "ci95": [
+        -0.0034109107526592375,
+        -0.0004754102584497468
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": -0.016219252953306017,
+      "ci95": [
+        -0.07248808233707703,
+        0.04013290140428525
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": -1.7910415260121226,
+      "ci95": [
+        -6.8734984418260865,
+        3.3638812255812773
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 100,
+      "delta": -24.11014514847192,
+      "ci95": [
+        -36.440126821288125,
+        -12.500061925529728
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 100,
+      "delta": -59.38507319102063,
+      "ci95": [
+        -75.48657084068982,
+        -43.262181697564664
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 100,
+      "delta": -0.007249278499278498,
+      "ci95": [
+        -0.04398078102453103,
+        0.028962319624819606
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": -0.09,
+      "ci95": [
+        -0.1502499999999999,
+        -0.03
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        -0.16,
+        0.17
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        -0.04,
+        0.04
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": -33.12,
+      "ci95": [
+        -37.79,
+        -28.669750000000004
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": -33.12,
+      "ci95": [
+        -37.79,
+        -28.669750000000004
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": -1.83578444300094,
+      "ci95": [
+        -2.9047756194875607,
+        -0.7491479033195465
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.019375,
+      "ci95": [
+        -0.029375,
+        -0.0090625
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.0003125,
+      "ci95": [
+        -0.00828125,
+        0.0071875
+      ]
+    },
+    {
+      "variant": "No EFT prior",
+      "reference": "Online H-DAS",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.005,
+      "ci95": [
+        -0.01234375,
+        0.00234375
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0029687500000000005,
+      "ci95": [
+        -0.0007812499999999986,
+        0.006562499999999999
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": -0.0029687500000000035,
+      "ci95": [
+        -0.0065624999999999946,
+        0.0007812499999999934
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": 0.0011110237059714922,
+      "ci95": [
+        -0.06140708901750778,
+        0.06298893356764056
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": -0.00021460519034595117,
+      "ci95": [
+        -0.005512982279340238,
+        0.005074541411696821
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": -0.0412041965464465,
+      "ci95": [
+        -1.058492597633359,
+        0.9743119510457453
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": -0.0003126489813341815,
+      "ci95": [
+        -0.001547624811781856,
+        0.0008974393419327604
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": -0.21137182170059535,
+      "ci95": [
+        -0.27883702553808665,
+        -0.14604795615305247
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": -3.9478447125293314,
+      "ci95": [
+        -8.209510019572917,
+        0.40419234102591756
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 100,
+      "delta": -19.868858599686053,
+      "ci95": [
+        -32.28407881382154,
+        -8.037773756717801
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 100,
+      "delta": -91.30765572283417,
+      "ci95": [
+        -107.18884131566737,
+        -75.52426024814196
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 100,
+      "delta": 0.012388167388167387,
+      "ci95": [
+        -0.021706944444444445,
+        0.0456660173160173
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": 0.01,
+      "ci95": [
+        -0.03,
+        0.05
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": 0.04,
+      "ci95": [
+        -0.11,
+        0.2
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": -0.01,
+      "ci95": [
+        -0.03,
+        0.0
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": -2.56,
+      "ci95": [
+        -5.820250000000001,
+        0.7
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": -2.56,
+      "ci95": [
+        -5.820250000000001,
+        0.7
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": 0.6080350725122421,
+      "ci95": [
+        -0.15023918552737564,
+        1.328992706167327
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.00015625,
+      "ci95": [
+        -0.00578125,
+        0.00609375
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0053125,
+      "ci95": [
+        -0.00140625,
+        0.0121875
+      ]
+    },
+    {
+      "variant": "No DAG features",
+      "reference": "Online H-DAS",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0034375,
+      "ci95": [
+        -0.0028125,
+        0.0096875
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0001562499999999991,
+      "ci95": [
+        -0.0007812500000000007,
+        0.0010937499999999992
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": -0.0001562499999999989,
+      "ci95": [
+        -0.00109375,
+        0.0007812500000000022
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": -0.025229774253117156,
+      "ci95": [
+        -0.05808869644599172,
+        -0.0007877908801109332
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": 1.968055594748552e-05,
+      "ci95": [
+        -0.001921619810592568,
+        0.0019914595687856584
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": 0.0037786667418993145,
+      "ci95": [
+        -0.3689510036337846,
+        0.3823602372068311
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": -0.00016965697740641494,
+      "ci95": [
+        -0.0007350999080315095,
+        0.0003517859855082128
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": -0.3186811965424563,
+      "ci95": [
+        -0.3726538942806651,
+        -0.2679358979396053
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": -18.670210142154247,
+      "ci95": [
+        -23.628943522227928,
+        -13.859594909008596
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 100,
+      "delta": -18.6402185212355,
+      "ci95": [
+        -31.41417684906918,
+        -6.554449898671022
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 100,
+      "delta": -1382.3891151328571,
+      "ci95": [
+        -1498.5674789263285,
+        -1270.047342761117
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 100,
+      "delta": -0.07482683982683982,
+      "ci95": [
+        -0.09888831168831168,
+        -0.052393217893217894
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": 0.01,
+      "ci95": [
+        0.0,
+        0.03
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": 0.51,
+      "ci95": [
+        0.35,
+        0.68
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": -0.01,
+      "ci95": [
+        -0.03,
+        0.0
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": 0.45,
+      "ci95": [
+        -1.18,
+        2.0
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": 0.45,
+      "ci95": [
+        -1.18,
+        2.0
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": 0.02500328736353561,
+      "ci95": [
+        -0.16586184162474432,
+        0.21771416719715656
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.000625,
+      "ci95": [
+        0.0,
+        0.00140625
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0009375,
+      "ci95": [
+        -0.000625,
+        0.00265625
+      ]
+    },
+    {
+      "variant": "No candidate screen",
+      "reference": "Online H-DAS",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": -0.00109375,
+      "ci95": [
+        -0.004375,
+        0.00203125
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0013541666666666684,
+      "ci95": [
+        -0.0011979166666666635,
+        0.003958333333333331
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": -0.001354166666666673,
+      "ci95": [
+        -0.003958333333333334,
+        0.001197916666666652
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": 0.03363650786098368,
+      "ci95": [
+        -0.014643685401145258,
+        0.08152324651253122
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": -0.00013684526305217216,
+      "ci95": [
+        -0.004982326402898882,
+        0.004889468172083335
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": -0.026274290506032683,
+      "ci95": [
+        -0.9566066693565728,
+        0.9387778890399915
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": -0.00023602360236662734,
+      "ci95": [
+        -0.0010562612300728839,
+        0.0005798268973685571
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": 0.6468164635589345,
+      "ci95": [
+        0.5785366752214031,
+        0.713749359443318
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": 9.659597068093717,
+      "ci95": [
+        3.794419751036912,
+        15.684261674352454
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 100,
+      "delta": -40.36938656459096,
+      "ci95": [
+        -52.722028918997935,
+        -28.752771739018492
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 100,
+      "delta": 10.76172193477396,
+      "ci95": [
+        -6.098380572255696,
+        27.851030694667116
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 100,
+      "delta": -0.02983663137687905,
+      "ci95": [
+        -0.06528208460356293,
+        0.003272930142183232
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": 3.97,
+      "ci95": [
+        3.65,
+        4.3
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": 3.8,
+      "ci95": [
+        3.45,
+        4.16
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": -0.03,
+      "ci95": [
+        -0.07,
+        0.01
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": -1.01,
+      "ci95": [
+        -3.31025,
+        1.3802499999999962
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": -1.01,
+      "ci95": [
+        -3.31025,
+        1.3802499999999962
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": 0.2467930250258712,
+      "ci95": [
+        -0.26774743862386,
+        0.7655997454185892
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.00171875,
+      "ci95": [
+        -0.00109375,
+        0.00484375
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.00109375,
+      "ci95": [
+        -0.00234375,
+        0.00484375
+      ]
+    },
+    {
+      "variant": "Update every 128",
+      "reference": "Online H-DAS",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.00125,
+      "ci95": [
+        -0.00453125,
+        0.00703125
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0017708333333333328,
+      "ci95": [
+        -0.0006770833333333338,
+        0.004166666666666663
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": -0.0017708333333333315,
+      "ci95": [
+        -0.004166666666666659,
+        0.0006770833333333337
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": -0.02348347787870757,
+      "ci95": [
+        -0.08430547503580628,
+        0.02874062403701453
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": -0.0002915539845816184,
+      "ci95": [
+        -0.004458782047880999,
+        0.0037508457742353
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": -0.055978365039692335,
+      "ci95": [
+        -0.8560861531932088,
+        0.7201623886531776
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": 0.00028413251042147205,
+      "ci95": [
+        -0.000593521340401268,
+        0.0011810922907836872
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": -0.32397537457291004,
+      "ci95": [
+        -0.3779750144982242,
+        -0.2746817233040926
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": -14.007958029396832,
+      "ci95": [
+        -19.04306045267731,
+        -9.054646713193508
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 100,
+      "delta": 1.3786198640009502,
+      "ci95": [
+        -11.09456166677991,
+        13.251952440038442
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 100,
+      "delta": -41.81668566260486,
+      "ci95": [
+        -58.696897591830925,
+        -24.77409169457971
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 100,
+      "delta": 0.005399350649350655,
+      "ci95": [
+        -0.04182152777777778,
+        0.05459669913419906
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": -2.65,
+      "ci95": [
+        -2.89,
+        -2.41
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": -2.31,
+      "ci95": [
+        -2.57,
+        -2.08
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        -0.05,
+        0.05
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": -0.53,
+      "ci95": [
+        -3.02,
+        1.9
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": -0.53,
+      "ci95": [
+        -3.02,
+        1.9
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": 0.35849435519762657,
+      "ci95": [
+        -0.13714218755027385,
+        0.8455427651151677
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.001875,
+      "ci95": [
+        0.0003125,
+        0.00359375
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.00015625,
+      "ci95": [
+        -0.003125,
+        0.00359375
+      ]
+    },
+    {
+      "variant": "Update every 512",
+      "reference": "Online H-DAS",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.00328125,
+      "ci95": [
+        -0.0025,
+        0.00890625
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.002187499999999998,
+      "ci95": [
+        5.208333333333277e-05,
+        0.004427083333333329
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": -0.0021874999999999954,
+      "ci95": [
+        -0.004427083333333324,
+        -5.208333333333148e-05
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": 0.03616067965882339,
+      "ci95": [
+        -0.00736028269213791,
+        0.08244727071203597
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": -0.0007884077210874008,
+      "ci95": [
+        -0.005173418890790307,
+        0.0034429694530935476
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": -0.15137428244877982,
+      "ci95": [
+        -0.993296427031758,
+        0.661050134993967
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": -0.0011670696693086824,
+      "ci95": [
+        -0.0019314272202380538,
+        -0.000413956301583933
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": 0.0357434233883394,
+      "ci95": [
+        -0.039074772357708135,
+        0.10869733833824269
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": -0.34022370586171746,
+      "ci95": [
+        -5.027980579587165,
+        4.562441287678662
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 100,
+      "delta": -21.670611568610173,
+      "ci95": [
+        -34.027561893931114,
+        -10.111635297178895
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 100,
+      "delta": -4.648728718748308,
+      "ci95": [
+        -21.610187473072422,
+        11.674557461863161
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 100,
+      "delta": -0.06272655122655123,
+      "ci95": [
+        -0.08828772546897547,
+        -0.0392053841991342
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        -0.03,
+        0.03
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": 0.41,
+      "ci95": [
+        0.25,
+        0.58
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        -0.03,
+        0.03
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": -0.86,
+      "ci95": [
+        -3.01,
+        1.2102499999999963
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": -0.86,
+      "ci95": [
+        -3.01,
+        1.2102499999999963
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": 0.4325258947469435,
+      "ci95": [
+        0.0019760850325994572,
+        0.8826049390211033
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.00109375,
+      "ci95": [
+        -0.00078125,
+        0.003125
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0015625,
+      "ci95": [
+        -0.00140625,
+        0.0046875
+      ]
+    },
+    {
+      "variant": "LR 1e-5",
+      "reference": "Online H-DAS",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.00390625,
+      "ci95": [
+        -0.00171875,
+        0.00953125
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.002604166666666666,
+      "ci95": [
+        -0.00010416666666666577,
+        0.005416666666666665
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "failure_rate",
+      "n_pairs": 100,
+      "delta": -0.002604166666666661,
+      "ci95": [
+        -0.005416666666666658,
+        0.00010416666666667407
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "execution_failure_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "delivery_p95_s",
+      "n_pairs": 100,
+      "delta": -0.009556334140487706,
+      "ci95": [
+        -0.06345824897246652,
+        0.04497999889318896
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_mean_s",
+      "n_pairs": 100,
+      "delta": -0.005774516031372223,
+      "ci95": [
+        -0.009676866772915335,
+        -0.0021091548351586118
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "residence_total_s",
+      "n_pairs": 100,
+      "delta": -1.1087070780234387,
+      "ci95": [
+        -1.8579584203997088,
+        -0.4049577283503983
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "utilization",
+      "n_pairs": 100,
+      "delta": -0.0003412158131491627,
+      "ci95": [
+        -0.0012822758573427739,
+        0.0005638498055195789
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_p95_ms",
+      "n_pairs": 100,
+      "delta": -0.018115945858880968,
+      "ci95": [
+        -0.08784295394143542,
+        0.049840200593462156
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_max_ms",
+      "n_pairs": 100,
+      "delta": 0.7110707531683147,
+      "ci95": [
+        -4.65578342351364,
+        6.078843565366691
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "update_p95_ms",
+      "n_pairs": 100,
+      "delta": -19.147722452529695,
+      "ci95": [
+        -31.60905775568097,
+        -7.417667123090365
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_total_p95_ms",
+      "n_pairs": 100,
+      "delta": -9.132747697061854,
+      "ci95": [
+        -24.53949231551668,
+        5.819933816982667
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidate_reject_rate",
+      "n_pairs": 100,
+      "delta": 0.03707756132756133,
+      "ci95": [
+        0.004471428571428572,
+        0.06989265873015871
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "candidates",
+      "n_pairs": 100,
+      "delta": -0.01,
+      "ci95": [
+        -0.03,
+        0.0
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "switches",
+      "n_pairs": 100,
+      "delta": -0.21,
+      "ci95": [
+        -0.4,
+        -0.02
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "rollbacks",
+      "n_pairs": 100,
+      "delta": -0.01,
+      "ci95": [
+        -0.04,
+        0.02
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "eft_fallbacks",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "hard_violations",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_budget_breaches",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "decision_events",
+      "n_pairs": 100,
+      "delta": 1.33,
+      "ci95": [
+        -1.48,
+        4.310249999999996
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "wait_events",
+      "n_pairs": 100,
+      "delta": 1.33,
+      "ci95": [
+        -1.48,
+        4.310249999999996
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "full",
+      "metric": "total_reward",
+      "n_pairs": 100,
+      "delta": 0.5482064643298407,
+      "ci95": [
+        -0.0016383140639330408,
+        1.116996405486407
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "before",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0009375,
+      "ci95": [
+        -0.001875,
+        0.00390625
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "early",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.006875,
+      "ci95": [
+        0.00109375,
+        0.0128125
+      ]
+    },
+    {
+      "variant": "LR 3e-4",
+      "reference": "Online H-DAS",
+      "window": "after",
+      "metric": "on_time_rate",
+      "n_pairs": 100,
+      "delta": 0.0,
+      "ci95": [
+        -0.00625,
+        0.0059375
+      ]
+    }
+  ],
+  "trajectory_effects": [
+    {
+      "world": 0,
+      "seed": [
+        7010201,
+        4,
+        0
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 1,
+      "seed": [
+        7010201,
+        4,
+        1
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.00520833333333337
+    },
+    {
+      "world": 2,
+      "seed": [
+        7010201,
+        4,
+        2
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.02604166666666663
+    },
+    {
+      "world": 3,
+      "seed": [
+        7010201,
+        4,
+        3
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.005208333333333343
+    },
+    {
+      "world": 4,
+      "seed": [
+        7010201,
+        4,
+        4
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.015625
+    },
+    {
+      "world": 5,
+      "seed": [
+        7010201,
+        4,
+        5
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 6,
+      "seed": [
+        7010201,
+        4,
+        6
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.005208333333333332
+    },
+    {
+      "world": 7,
+      "seed": [
+        7010201,
+        4,
+        7
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 8,
+      "seed": [
+        7010201,
+        4,
+        8
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.01041666666666674
+    },
+    {
+      "world": 9,
+      "seed": [
+        7010201,
+        4,
+        9
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.010416666666666685
+    },
+    {
+      "world": 10,
+      "seed": [
+        7010201,
+        4,
+        10
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666657
+    },
+    {
+      "world": 11,
+      "seed": [
+        7010201,
+        4,
+        11
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.005208333333333336
+    },
+    {
+      "world": 12,
+      "seed": [
+        7010201,
+        4,
+        12
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666657
+    },
+    {
+      "world": 13,
+      "seed": [
+        7010201,
+        4,
+        13
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 14,
+      "seed": [
+        7010201,
+        4,
+        14
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.010416666666666657
+    },
+    {
+      "world": 15,
+      "seed": [
+        7010201,
+        4,
+        15
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.00520833333333337
+    },
+    {
+      "world": 16,
+      "seed": [
+        7010201,
+        4,
+        16
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 17,
+      "seed": [
+        7010201,
+        4,
+        17
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.03125
+    },
+    {
+      "world": 18,
+      "seed": [
+        7010201,
+        4,
+        18
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 19,
+      "seed": [
+        7010201,
+        4,
+        19
+      ],
+      "regime": "stable",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "stable",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 20,
+      "seed": [
+        7010201,
+        4,
+        20
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 21,
+      "seed": [
+        7010201,
+        4,
+        21
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 22,
+      "seed": [
+        7010201,
+        4,
+        22
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.005208333333333343
+    },
+    {
+      "world": 23,
+      "seed": [
+        7010201,
+        4,
+        23
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.015625000000000007
+    },
+    {
+      "world": 24,
+      "seed": [
+        7010201,
+        4,
+        24
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.01041666666666663
+    },
+    {
+      "world": 25,
+      "seed": [
+        7010201,
+        4,
+        25
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.00520833333333337
+    },
+    {
+      "world": 26,
+      "seed": [
+        7010201,
+        4,
+        26
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.010416666666666664
+    },
+    {
+      "world": 27,
+      "seed": [
+        7010201,
+        4,
+        27
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.005208333333333336
+    },
+    {
+      "world": 28,
+      "seed": [
+        7010201,
+        4,
+        28
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.00520833333333337
+    },
+    {
+      "world": 29,
+      "seed": [
+        7010201,
+        4,
+        29
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 30,
+      "seed": [
+        7010201,
+        4,
+        30
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666668
+    },
+    {
+      "world": 31,
+      "seed": [
+        7010201,
+        4,
+        31
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666668
+    },
+    {
+      "world": 32,
+      "seed": [
+        7010201,
+        4,
+        32
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.005208333333333329
+    },
+    {
+      "world": 33,
+      "seed": [
+        7010201,
+        4,
+        33
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.005208333333333315
+    },
+    {
+      "world": 34,
+      "seed": [
+        7010201,
+        4,
+        34
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.005208333333333336
+    },
+    {
+      "world": 35,
+      "seed": [
+        7010201,
+        4,
+        35
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.005208333333333315
+    },
+    {
+      "world": 36,
+      "seed": [
+        7010201,
+        4,
+        36
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 37,
+      "seed": [
+        7010201,
+        4,
+        37
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.020833333333333343
+    },
+    {
+      "world": 38,
+      "seed": [
+        7010201,
+        4,
+        38
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 39,
+      "seed": [
+        7010201,
+        4,
+        39
+      ],
+      "regime": "load_step",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "load_step",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.03125
+    },
+    {
+      "world": 40,
+      "seed": [
+        7010201,
+        4,
+        40
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 41,
+      "seed": [
+        7010201,
+        4,
+        41
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.02604166666666674
+    },
+    {
+      "world": 42,
+      "seed": [
+        7010201,
+        4,
+        42
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.005208333333333343
+    },
+    {
+      "world": 43,
+      "seed": [
+        7010201,
+        4,
+        43
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 44,
+      "seed": [
+        7010201,
+        4,
+        44
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.03645833333333326
+    },
+    {
+      "world": 45,
+      "seed": [
+        7010201,
+        4,
+        45
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 46,
+      "seed": [
+        7010201,
+        4,
+        46
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.015624999999999997
+    },
+    {
+      "world": 47,
+      "seed": [
+        7010201,
+        4,
+        47
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 48,
+      "seed": [
+        7010201,
+        4,
+        48
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.015625
+    },
+    {
+      "world": 49,
+      "seed": [
+        7010201,
+        4,
+        49
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.015625
+    },
+    {
+      "world": 50,
+      "seed": [
+        7010201,
+        4,
+        50
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 51,
+      "seed": [
+        7010201,
+        4,
+        51
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 52,
+      "seed": [
+        7010201,
+        4,
+        52
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 53,
+      "seed": [
+        7010201,
+        4,
+        53
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.010416666666666657
+    },
+    {
+      "world": 54,
+      "seed": [
+        7010201,
+        4,
+        54
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 55,
+      "seed": [
+        7010201,
+        4,
+        55
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666685
+    },
+    {
+      "world": 56,
+      "seed": [
+        7010201,
+        4,
+        56
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 57,
+      "seed": [
+        7010201,
+        4,
+        57
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666657
+    },
+    {
+      "world": 58,
+      "seed": [
+        7010201,
+        4,
+        58
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 59,
+      "seed": [
+        7010201,
+        4,
+        59
+      ],
+      "regime": "capacity_drop",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "capacity_drop",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 60,
+      "seed": [
+        7010201,
+        4,
+        60
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 61,
+      "seed": [
+        7010201,
+        4,
+        61
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.00520833333333337
+    },
+    {
+      "world": 62,
+      "seed": [
+        7010201,
+        4,
+        62
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.015625
+    },
+    {
+      "world": 63,
+      "seed": [
+        7010201,
+        4,
+        63
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.005208333333333336
+    },
+    {
+      "world": 64,
+      "seed": [
+        7010201,
+        4,
+        64
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.020833333333333315
+    },
+    {
+      "world": 65,
+      "seed": [
+        7010201,
+        4,
+        65
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 66,
+      "seed": [
+        7010201,
+        4,
+        66
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 67,
+      "seed": [
+        7010201,
+        4,
+        67
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 68,
+      "seed": [
+        7010201,
+        4,
+        68
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.02604166666666663
+    },
+    {
+      "world": 69,
+      "seed": [
+        7010201,
+        4,
+        69
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.015625
+    },
+    {
+      "world": 70,
+      "seed": [
+        7010201,
+        4,
+        70
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666664
+    },
+    {
+      "world": 71,
+      "seed": [
+        7010201,
+        4,
+        71
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 72,
+      "seed": [
+        7010201,
+        4,
+        72
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 73,
+      "seed": [
+        7010201,
+        4,
+        73
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 74,
+      "seed": [
+        7010201,
+        4,
+        74
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666657
+    },
+    {
+      "world": 75,
+      "seed": [
+        7010201,
+        4,
+        75
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.02083333333333337
+    },
+    {
+      "world": 76,
+      "seed": [
+        7010201,
+        4,
+        76
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 77,
+      "seed": [
+        7010201,
+        4,
+        77
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666657
+    },
+    {
+      "world": 78,
+      "seed": [
+        7010201,
+        4,
+        78
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 79,
+      "seed": [
+        7010201,
+        4,
+        79
+      ],
+      "regime": "link_shift",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "link_shift",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.01041666666666663
+    },
+    {
+      "world": 80,
+      "seed": [
+        7010201,
+        4,
+        80
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 81,
+      "seed": [
+        7010201,
+        4,
+        81
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.005208333333333315
+    },
+    {
+      "world": 82,
+      "seed": [
+        7010201,
+        4,
+        82
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.005208333333333329
+    },
+    {
+      "world": 83,
+      "seed": [
+        7010201,
+        4,
+        83
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 84,
+      "seed": [
+        7010201,
+        4,
+        84
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.005208333333333315
+    },
+    {
+      "world": 85,
+      "seed": [
+        7010201,
+        4,
+        85
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666657
+    },
+    {
+      "world": 86,
+      "seed": [
+        7010201,
+        4,
+        86
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 87,
+      "seed": [
+        7010201,
+        4,
+        87
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 88,
+      "seed": [
+        7010201,
+        4,
+        88
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.026041666666666685
+    },
+    {
+      "world": 89,
+      "seed": [
+        7010201,
+        4,
+        89
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 90,
+      "seed": [
+        7010201,
+        4,
+        90
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 1.2,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666664
+    },
+    {
+      "world": 91,
+      "seed": [
+        7010201,
+        4,
+        91
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "general",
+        "load": 1.2,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 92,
+      "seed": [
+        7010201,
+        4,
+        92
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.005208333333333336
+    },
+    {
+      "world": 93,
+      "seed": [
+        7010201,
+        4,
+        93
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.9,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 94,
+      "seed": [
+        7010201,
+        4,
+        94
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 1.2,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 95,
+      "seed": [
+        7010201,
+        4,
+        95
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 8,
+        "structure": "general",
+        "load": 0.6,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.010416666666666657
+    },
+    {
+      "world": 96,
+      "seed": [
+        7010201,
+        4,
+        96
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.9,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 97,
+      "seed": [
+        7010201,
+        4,
+        97
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 20,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.9,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 98,
+      "seed": [
+        7010201,
+        4,
+        98
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 8,
+        "nodes": 4,
+        "structure": "pipeline",
+        "load": 0.6,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": 0.0
+    },
+    {
+      "world": 99,
+      "seed": [
+        7010201,
+        4,
+        99
+      ],
+      "regime": "joint",
+      "scenario": {
+        "tasks": 14,
+        "nodes": 8,
+        "structure": "fork_join",
+        "load": 0.6,
+        "regime": "joint",
+        "requests": 192,
+        "deadline_multiple": 2.0,
+        "arrival_step": 1.3333333333333333,
+        "link_step": 0.5
+      },
+      "online_minus_state_on_time": -0.005208333333333315
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "mode": "smoke",
+  "seed": 7010101,
+  "offline_updates": 2,
+  "offline_events": 256,
+  "bootstrap_draws": 2000,
+  "scenario": {
+    "requests": 112,
+    "deadline_multiple": 2.5,
+    "arrival_step": 1.5,
+    "link_step": 0.5
+  },
+  "objective": {"residence": 0.05, "transfer": 0.02, "failure": 0.1},
+  "offline_learning": {"lr": 0.0003, "epochs": 2, "batch_size": 64, "knowledge_weight": 0.02},
+  "online_learning": {"lr": 0.0001, "epochs": 2, "batch_size": 64, "knowledge_weight": 0.02},
+  "control": {
+    "decision_ms": 150,
+    "update_ms": 30000,
+    "quality_floor": 0.05,
+    "quality_window": 30,
+    "quality_strikes": 2,
+    "screen_requests": 12,
+    "publication_events": 64,
+    "update_events": 256,
+    "max_kl": 0.02,
+    "max_drop": 0.01
+  }
+}

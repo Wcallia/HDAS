@@ -1,0 +1,51 @@
+{
+  "mode": "test",
+  "seed": 7010201,
+  "design": "balanced",
+  "trajectories_per_regime": 20,
+  "bootstrap_draws": 5000,
+  "objective": {
+    "residence": 0.025,
+    "transfer": 0.200699,
+    "failure": 0.05
+  },
+  "scenario": {
+    "requests": 192,
+    "deadline_multiple": 2.0,
+    "arrival_step": 1.3333333333333333,
+    "link_step": 0.5
+  },
+  "offline_updates": 8,
+  "offline_events": 512,
+  "offline_learning": {
+    "lr": 0.0003,
+    "epochs": 2,
+    "batch_size": 64,
+    "knowledge_weight": 0.02
+  },
+  "estimator_alpha": 0.1,
+  "control": {
+    "decision_ms": 115,
+    "update_ms": 3500,
+    "quality_floor": 0.041666666666666664,
+    "quality_window": 24,
+    "quality_strikes": 4,
+    "screen_requests": 50,
+    "publication_events": 64,
+    "update_events": 256,
+    "max_kl": 0.02,
+    "max_drop": 0.01,
+    "screen": true
+  },
+  "online_learning": {
+    "lr": 0.0001,
+    "epochs": 2,
+    "batch_size": 64,
+    "knowledge_weight": 0.02,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "value_weight": 0.5,
+    "max_grad_norm": 0.5
+  }
+}
